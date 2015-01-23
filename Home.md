@@ -6,6 +6,7 @@ Welcome to the Mintisan's wiki!
 - [Artificial Bee Colony](https://github.com/mintisan/mintisan.github.io/wiki/Artificial-Bee-Colony)
 - [Differential Evolution](https://github.com/mintisan/mintisan.github.io/wiki/Differential-Evolution)
 - [No Free Lunch Theorem](https://github.com/mintisan/mintisan.github.io/wiki/No-Free-Lunch-Theorem)
+- [Benchmark Functions](https://github.com/mintisan/mintisan.github.io/wiki/Benchmark-Functions)
 
 
 ## Utilities
