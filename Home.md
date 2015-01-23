@@ -1,1 +1,6 @@
-Welcome to the mintisan.github.io wiki!
+Welcome to the Mintisan's wiki!
+
+
+This wiki record my favor resources.
+
+- [Computational Intelligence Books](https://github.com/mintisan/mintisan.github.io/wiki/Computational-Intelligence-Books)
