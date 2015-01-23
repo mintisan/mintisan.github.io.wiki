@@ -8,3 +8,4 @@ This wiki record my favor resources.
 - [PPT Materials](https://github.com/mintisan/mintisan.github.io/wiki/PPT-Materials)
 - [Markdown Resources](https://github.com/mintisan/mintisan.github.io/wiki/PPT-Materials)
 - [Git Index](https://github.com/mintisan/mintisan.github.io/wiki/Git-Index)
+- [Sublime Text](https://github.com/mintisan/mintisan.github.io/wiki/Sublime-Text)
