@@ -4,7 +4,8 @@ Welcome to the Mintisan's wiki!
 This wiki record my favor resources.
 
 - [Computational Intelligence Books](https://github.com/mintisan/mintisan.github.io/wiki/Computational-Intelligence-Books)
-- [Artificial Bee Colony](https://github.com/mintisan/mintisan.github.io/wiki/Artificial-Bee-Colony.md)
+- [Artificial Bee Colony](https://github.com/mintisan/mintisan.github.io/wiki/Artificial-Bee-Colony)
+- [Differential Evolution](https://github.com/mintisan/mintisan.github.io/wiki/Differential-Evolution)
 - [Windows Softwares](https://github.com/mintisan/mintisan.github.io/wiki/Windows-Softwares)
 - [PPT](https://github.com/mintisan/mintisan.github.io/wiki/PPT)
 - [Markdown](https://github.com/mintisan/mintisan.github.io/wiki/Markdown)
