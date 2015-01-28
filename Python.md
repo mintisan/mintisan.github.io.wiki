@@ -16,6 +16,8 @@
 - [The Python tutorial Python 入门指南][8]
 - [Python快速教程][9]
 - [博客：hujiaweibujidao][10]
+- [老王Python](http://www.cnpythoner.com/)
+- [W3CSchool Python](http://www.w3cschool.cc/python/python-tutorial.html)
 
 
 ## 在线
@@ -248,7 +250,6 @@ Acronyms used:
   [53]: http://pydev.org/index.html
   [54]: https://pytools.codeplex.com/
   [55]: http://aptanaols.codeplex.com/
-
 
 
 
