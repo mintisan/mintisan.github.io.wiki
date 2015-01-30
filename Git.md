@@ -2,7 +2,7 @@
 ## 官方网站
 http://git-scm.com/
 
-
+> Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 ## 教程
 - [官方教程][1]
@@ -20,6 +20,7 @@ http://git-scm.com/
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [实用 GIT 工作流](http://yedingding.com/2013/09/11/practical-git-flow-for-startups.html)
 - [Git Tutorial](http://www.tutorialspoint.com/git/)
+- [GitHowTo](http://githowto.com/)
 
 ## 托管
 - [Github][11]
