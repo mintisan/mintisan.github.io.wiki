@@ -1,8 +1,7 @@
+> Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 ## 官方网站
 http://git-scm.com/
-
-> Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 ## 教程
 - [官方教程][1]
@@ -52,12 +51,11 @@ http://git-scm.com/
 ## 书籍
 
 - [Git Community Book 中文版](http://gitbook.liuhui998.com/index.html)
-- Git Magic
-- Git Pocket Guide
+- [Git Magic](http://www-cs-students.stanford.edu/~blynn/gitmagic/)
+- [Git Pocket Guide](http://www.gitpocketguide.com/)
 - Git Recipes
 - Git Succinctly
 - Git 使用指南
-- Git 魔法
 - Git- Version Control for Everyone
 - Gitolite Essentials
 - Git使用体会
