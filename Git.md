@@ -5,6 +5,7 @@ http://git-scm.com/
 
 ## 教程
 - [官方教程][1]
+- [GotGitHub](http://www.worldhello.net/gotgithub/)
 - [Easy Version Control with Git][2]
 - [猴子都能懂 Git 的入门](http://backlogtool.com/git-guide/cn/)
 - [A Visual Git Reference][3]
