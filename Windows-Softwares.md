@@ -11,6 +11,7 @@
 ## 文件查找
 - [Everything](http://www.voidtools.com/)([Listary](http://www.listary.com/)) : 极快速硬盘文件查找
 - [Launchy](http://www.launchy.net/)([ALTRun](http://xbeta.info/altrun.htm)) : 快速启动安装的应用程序
+- [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
 
 ## 笔记记录
@@ -35,6 +36,7 @@
 - [Vector Magic](http://vectormagic.com/home) ：将非矢量图转换为矢量图的神器
 - [ShareX](https://getsharex.com/)：截图、注释、上传，复制 URL 一条龙
 - [f.lux](https://justgetflux.com/)：屏幕色温调节软件
+- [Focus Writer](http://gottcode.org/focuswriter/)：给你一张白纸，最少的干扰，更纯粹的写作
 
 
 ## 下载网站
