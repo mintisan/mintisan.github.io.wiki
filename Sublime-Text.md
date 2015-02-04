@@ -1,6 +1,8 @@
+![Sublime Text](http://upload-images.jianshu.io/upload_images/26219-29e0b5a286d79092.png)
 
 ## 官网
 - http://www.sublimetext.com/
+
 ## 插件
 - https://packagecontrol.io
 
