@@ -1,7 +1,8 @@
 
 ## 官网
 - http://www.sublimetext.com/
-- https://sublime.wbond.net/
+## 插件
+- https://packagecontrol.io
 
 
 ## 教程
