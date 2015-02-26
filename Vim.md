@@ -6,8 +6,36 @@
 
 http://www.vim.org/
 
+## 插件
+
+- http://vimawesome.com/
+- [Vundle, the plug-in manager for Vim](https://github.com/gmarik/Vundle.vim)
+- [vim中的杀手级插件: vundle](http://zuyunfei.com/2013/04/12/killer-plugin-of-vim-vundle/)
+- [使用 Vundle 管理 Vim 插件](http://blog.log4d.com/2012/04/vundle/)
+- [VIM常用插件](http://edyfox.codecarver.org/html/vimplugins.html)
+- [Vim Plugins for Node](https://github.com/joyent/node/wiki/Vim-Plugins)
+
+## 配置
+
+- https://github.com/ma6174/vim
+- https://github.com/spf13/spf13-vim
+- https://github.com/wklken/k-vim
+- https://github.com/square/maximum-awesome
+- https://github.com/robbyrussell/oh-my-zsh
+
 
 ## 教程
+- [所需即所获：像 IDE 一样使用 vim](https://github.com/yangyangwithgnu/use_vim_as_ide)
+- [Vim as an IDE](https://github.com/jez/vim-as-an-ide)
+- [Vimer的程序世界](http://www.vimer.cn/)
+- [把VIM打造成一个真正的IDE(1)](www.vimer.cn/2009/10/把vim打造成一个真正的ide1.html)
+- [把VIM打造成一个真正的IDE(2)](www.vimer.cn/2009/10/把vim打造成一个真正的ide2.html)
+- [把VIM打造成一个真正的IDE(3)](www.vimer.cn/2009/10/把vim打造成一个真正的ide3.html)
+- [手把手教你把Vim改装成一个IDE编程环境(图文)](http://blog.csdn.net/wooin/article/details/1858917)
+- [跟我一起学习VIM](http://feihu.me/blog/2014/intro-to-vim/)
+- [Git时代的VIM不完全使用教程](http://beiyuu.com/git-vim-tutorial/)
+- [VIM CheatSheet](http://overapi.com/vim/)
+- [The Vim Beginners’ Site](http://vim.begin-site.org/)
 - [Vim Introduction and Tutorial](https://blog.interlinked.org/tutorials/vim_tutorial.html)
 - [官方文档](http://www.vim.org/docs.php)
 - [简明 Vim 练级攻略](http://coolshell.cn/articles/5426.html)
@@ -32,6 +60,11 @@ http://www.vim.org/
 - [Vi Improved - Vim](http://www.truth.sk/vim/vimbook-OPL.pdf)
 - Vim 7 - GE-PACKT
 - Mastering Regular Expressions
+- [The Vim Book](ftp://ftp.vim.org/pub/vim/doc/book/vimbook-OPL.pdf)
+- [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
+- [O’Reilly’s Learning the vi and Vim Editors](http://shop.oreilly.com/product/9780596529833.do)
+
+
 
 ## 资讯
 - [**Vim Awesome**](http://vimawesome.com/)
