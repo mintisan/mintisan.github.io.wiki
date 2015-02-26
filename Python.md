@@ -65,7 +65,7 @@
 - [The Art and Craft of Programming Python Edition][42]
 - [Python Programming][43]
 - [Neural Networks and Deep Learning][49]
-
+- [Problem Solving with Algorithms and Data Structures Using Python](http://interactivepython.org/runestone/static/pythonds/index.html)
 
 
 ## 开源库
