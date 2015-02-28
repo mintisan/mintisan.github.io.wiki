@@ -5,8 +5,8 @@
 - [最美应用](http://zuimeia.com/)：一起发现好用、好看、好玩的应用
 
 ## 社区
-[V2EX](https://www.v2ex.com/)：Way 2 Explore
-[Reddit](http://www.reddit.com/)：
+- [V2EX](https://www.v2ex.com/)：Way 2 Explore
+- [Reddit](http://www.reddit.com/)：
 
 ## 协作
 - [工作台][1]：一款免费、好用的团队协同工具，让你的团队随时随地一起工作
