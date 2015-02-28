@@ -6,6 +6,7 @@
 
 ## 社区
 [V2EX](https://www.v2ex.com/)：Way 2 Explore
+[Reddit](http://www.reddit.com/)：
 
 ## 协作
 - [工作台][1]：一款免费、好用的团队协同工具，让你的团队随时随地一起工作
