@@ -37,7 +37,9 @@
 
 [Lucida](http://zh.lucida.me/)
 > Google｜English
-[]()
+
+[李笑来](http://xiaolai.li/)
+> English | 比特币 | 思考
 []()
 []()
 []()
