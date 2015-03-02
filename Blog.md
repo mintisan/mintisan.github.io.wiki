@@ -40,7 +40,10 @@
 
 [李笑来](http://xiaolai.li/)
 > English | 比特币 | 思考
-[]()
+
+[AlBlue's Blog](http://alblue.bandlem.com/)
+> Git | Swift
+
 []()
 []()
 []()
