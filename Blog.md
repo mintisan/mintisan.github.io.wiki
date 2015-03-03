@@ -44,7 +44,9 @@
 [AlBlue's Blog](http://alblue.bandlem.com/)
 > Git | Swift
 
-[]()
+[Linux Kernel Networking and Useful Tips for Real-Time Work](http://amsekharkernel.blogspot.com/)
+> C | Linux Kernel | Real-Time
+
 []()
 []()
 []()
