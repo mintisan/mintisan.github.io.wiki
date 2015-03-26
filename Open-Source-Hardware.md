@@ -9,8 +9,6 @@
 - 极客工坊：http://www.geek-workshop.com/forum.php
 - Arduino Reddit：http://www.reddit.com/r/arduino/
 - Arduino Github：https://github.com/arduino
-
-## 教程
 - [Arduino Tutorial](http://www.ladyada.net/learn/arduino/)
 
 ## Raspbeery Pi
@@ -34,10 +32,6 @@
 - 官网：http://www.pcduino.com/
 - pcDuino爱好者论坛：http://www.pcduino.org/forum.php
 - Github：https://github.com/pcduino
-
-
-### 教程
-
 - [pcDuino OS Installation Guide](https://s3.amazonaws.com/pcduino/User+Guide/pcDuino+OS+Installation+Guide.pdf)
 - [Introduction to pcDuino](https://s3.amazonaws.com/pcduino/book/Introduction+to+pcDuino.pdf)
 
