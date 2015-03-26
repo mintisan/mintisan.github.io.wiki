@@ -4,11 +4,11 @@
 
 
 
-官网：http://www.arduino.cc/
-Arduino中文社区：http://www.arduino.cn/
-极客工坊：http://www.geek-workshop.com/forum.php
-Arduino Reddit：http://www.reddit.com/r/arduino/
-Arduino Github：https://github.com/arduino
+- 官网：http://www.arduino.cc/
+- Arduino中文社区：http://www.arduino.cn/
+- 极客工坊：http://www.geek-workshop.com/forum.php
+- Arduino Reddit：http://www.reddit.com/r/arduino/
+- Arduino Github：https://github.com/arduino
 
 ## 教程
 - [Arduino Tutorial](http://www.ladyada.net/learn/arduino/)
@@ -19,10 +19,10 @@ Arduino Github：https://github.com/arduino
 
 
 
-官网：http://www.raspberrypi.org/
-台湾：http://www.raspberrypi.com.tw/
-Github：https://github.com/raspberrypi
-树莓派论坛：http://shumeipai.net/forum.php
+- 官网：http://www.raspberrypi.org/
+- 台湾：http://www.raspberrypi.com.tw/
+- Github：https://github.com/raspberrypi
+- 树莓派论坛：http://shumeipai.net/forum.php
 
 ## pcDuino
 
@@ -31,9 +31,9 @@ Github：https://github.com/raspberrypi
 
 ### 网站
 
-官网：http://www.pcduino.com/
-pcDuino爱好者论坛：http://www.pcduino.org/forum.php
-Github：https://github.com/pcduino
+- 官网：http://www.pcduino.com/
+- pcDuino爱好者论坛：http://www.pcduino.org/forum.php
+- Github：https://github.com/pcduino
 
 
 ### 教程
