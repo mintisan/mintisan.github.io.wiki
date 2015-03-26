@@ -1,0 +1,46 @@
+## Arduino
+
+> Arduino is an open-source electronics platform based on easy-to-use hardware and software. It's intended for anyone making interactive projects.
+
+
+
+官网：http://www.arduino.cc/
+Arduino中文社区：http://www.arduino.cn/
+极客工坊：http://www.geek-workshop.com/forum.php
+Arduino Reddit：http://www.reddit.com/r/arduino/
+Arduino Github：https://github.com/arduino
+
+## 教程
+- [Arduino Tutorial](http://www.ladyada.net/learn/arduino/)
+
+## Raspbeery Pi
+
+> The Raspberry Pi is a low cost, credit-card sized computer that plugs into a computer monitor or TV, and uses a standard keyboard and mouse. It is a capable little device that enables people of all ages to explore computing, and to learn how to program in languages like Scratch and Python. It’s capable of doing everything you’d expect a desktop computer to do, from browsing the internet and playing high-definition video, to making spreadsheets, word-processing, and playing games.
+
+
+
+官网：http://www.raspberrypi.org/
+台湾：http://www.raspberrypi.com.tw/
+Github：https://github.com/raspberrypi
+树莓派论坛：http://shumeipai.net/forum.php
+
+## pcDuino
+
+> pcDuino is a mini PC platform that runs PC like OS such as Ubuntu and Android ICS. It outputs screen to HDMI. Moreover, it has hardware headers interface compatible with Arduino (TM). pcDuino can be used to teach Python, C and more interesting stuff.
+
+
+### 网站
+
+官网：http://www.pcduino.com/
+pcDuino爱好者论坛：http://www.pcduino.org/forum.php
+Github：https://github.com/pcduino
+
+
+### 教程
+
+- [pcDuino OS Installation Guide](https://s3.amazonaws.com/pcduino/User+Guide/pcDuino+OS+Installation+Guide.pdf)
+- [Introduction to pcDuino](https://s3.amazonaws.com/pcduino/book/Introduction+to+pcDuino.pdf)
+
+
+
+
