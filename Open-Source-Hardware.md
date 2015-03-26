@@ -27,8 +27,6 @@
 > pcDuino is a mini PC platform that runs PC like OS such as Ubuntu and Android ICS. It outputs screen to HDMI. Moreover, it has hardware headers interface compatible with Arduino (TM). pcDuino can be used to teach Python, C and more interesting stuff.
 
 
-### 网站
-
 - 官网：http://www.pcduino.com/
 - pcDuino爱好者论坛：http://www.pcduino.org/forum.php
 - Github：https://github.com/pcduino
