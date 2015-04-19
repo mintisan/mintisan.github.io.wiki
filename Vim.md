@@ -9,7 +9,8 @@ http://www.vim.org/
 ## IDE
 - GVim
 - [yavide](https://github.com/JBakamovic/yavide):Modern C/C++ integrated development environment
-
+- [VimR](http://vimr.org/)
+- [MacVim](https://github.com/b4winckler/macvim)
 
 ## 插件
 
