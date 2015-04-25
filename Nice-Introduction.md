@@ -5,3 +5,5 @@
 - [多核编程入门](http://shentar.qiniudn.com/wp-content/uploads/2014/04/%E5%A4%9A%E6%A0%B8%E7%BC%96%E7%A8%8B%E5%85%A5%E9%97%A8.pdf)
 - [Linux Cgroups 详解](http://files.cnblogs.com/files/lisperl/cgroups%E4%BB%8B%E7%BB%8D.pdf)
 - [Writing a Simple Operating System — from Scratch](http://www.cs.bham.ac.uk/~exr/lectures/opsys/10_11/lectures/os-dev.pdf)
+- [Distributed systems for fun and profit](http://book.mixu.net/distsys/single-page.html)
+- [The Fourier Transform, explained in one sentence](http://blog.revolutionanalytics.com/2014/01/the-fourier-transform-explained-in-one-sentence.html)
