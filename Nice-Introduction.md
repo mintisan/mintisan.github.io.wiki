@@ -1,2 +1,3 @@
 - [A Tiny Intro to Database Systems](http://blog.dancrisan.com/a-tiny-intro-to-database-systems)
 - [Minimal Linux Live](http://minimal.linux-bg.org/)
+- [A Brief Overview of Deep Learning](http://yyue.blogspot.ca/2015/01/a-brief-overview-of-deep-learning.html)
