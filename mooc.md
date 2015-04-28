@@ -1,0 +1,35 @@
+
+
+[MOOC学院](http://mooc.guokr.com/)
+
+[我爱公开课](http://52opencourse.com/)：公开课推荐网站
+
+## 国内平台(IT)
+- [慕课网](http://www.imooc.com/)：国内最大的IT技能学习平台
+- [开课吧](http://www.kaikeba.com/)
+- [好奇猫](http://haoqicat.com/)
+- [泡面吧](http://123.paomianba.com/)
+- [计算客](http://www.jisuanke.com/)
+- [极客学院](http://www.jikexueyuan.com/)
+- [麦子学院](http://www.maiziedu.com/)
+- [多领国](https://www.duolingo.com/)：外语学习
+- [100留学](http://www.100.com/)
+- [学堂在线](http://www.xuetangx.com/)
+
+## 国内平台(杂七杂八)
+- [网易公开课](http://open.163.com/)
+- [网易云课堂](http://study.163.com/)
+- [百度传课](http://www.chuanke.com/)
+
+## 国外平台
+- [edX](https://www.edx.org/)
+- [Udacity](https://www.udacity.com/)
+- [Lynda](http://www.lynda.com/)
+- [CodeCademy](http://www.codecademy.com/)
+- [Math for College](http://mathforcollege.com/)
+- [Learn to Code](https://www.codeschool.com/)
+- [Tuts+](http://tutsplus.com/)
+
+
+## 个人
+- 
