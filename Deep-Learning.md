@@ -17,8 +17,12 @@
 - http://blog.csdn.net/zouxy09
 
 
-## 
-
+## 大牛主页
+- [Geoffrey Hinton](http://www.cs.toronto.edu/~hinton/)
+- [Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)
+- [Yann LeCun](http://yann.lecun.com/)
+- [Andrew Ng](http://cs.stanford.edu/people/ang/)
+- [Toronto Deep Learning](http://deeplearning.cs.toronto.edu/people)
 ## 
 
 ## 
