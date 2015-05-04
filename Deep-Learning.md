@@ -5,6 +5,7 @@
 
 ## 书籍
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
+- [DEEP LEARNING](http://www.iro.umontreal.ca/~bengioy/dlbook/)
 - [The Data Science Handbook](http://www.thedatasciencehandbook.com/)
 
 
@@ -18,11 +19,13 @@
 
 
 ## 大牛主页
-- [Geoffrey Hinton](http://www.cs.toronto.edu/~hinton/)
-- [Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)
+- [Geoffrey Hinton](http://www.cs.toronto.edu/~hinton/):[Students](http://www.cs.toronto.edu/~hinton/gradstuphd.html)
+- [Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html):[Students](http://www.iro.umontreal.ca/~bengioy/yoshua_en/students.html)
 - [Yann LeCun](http://yann.lecun.com/)
 - [Andrew Ng](http://cs.stanford.edu/people/ang/)
 - [Toronto Deep Learning](http://deeplearning.cs.toronto.edu/people)
+
+
 ## 
 
 ## 
