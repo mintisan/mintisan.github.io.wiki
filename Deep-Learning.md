@@ -13,6 +13,8 @@
 
 ## 博客
 - http://colah.github.io/
+- http://blog.csdn.net/abcjennifer
+
 
 ## 
 
