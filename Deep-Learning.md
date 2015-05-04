@@ -12,6 +12,15 @@
 ## 代码
 - [Deep Learning (Python, C/C++, Java, Scala, Go)](https://github.com/yusugomori/DeepLearning)
 
+## 框架
+- [Caffe](https://github.com/BVLC/caffe): a fast open framework for deep learning. 
+http://caffe.berkeleyvision.org/
+- [Theano](https://github.com/Theano/Theano)
+- [Mocha.jl](https://github.com/pluskid/Mocha.jl):Deep Learning framework for Julia
+- [convnet](https://github.com/TorontoDeepLearning/convnet):A GPU implementation of Convolutional Neural Nets in C++
+- http://deeplearning4j.org/
+- [100 Best GitHub: Deep Learning](http://meta-guide.com/software-meta-guide/100-best-github-deep-learning/)
+
 ## 博客
 - http://colah.github.io/
 - http://blog.csdn.net/abcjennifer
