@@ -40,7 +40,7 @@
 
 
 ## 下载网站
-
+- [Chocolatey](https://chocolatey.org/)
 - [小众软件](http://www.appinn.com/)
 - [软件小品](http://www.appcheers.com/)
 - [软件盒子](http://www.itopdog.cn/index.php)
