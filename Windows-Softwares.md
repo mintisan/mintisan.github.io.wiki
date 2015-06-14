@@ -38,6 +38,11 @@
 - [f.lux](https://justgetflux.com/)：屏幕色温调节软件
 - [Focus Writer](http://gottcode.org/focuswriter/)：给你一张白纸，最少的干扰，更纯粹的写作
 
+## 影音
+- [PotPlayer](http://www.potplayer.org/)
+- [AirPlay](http://www.airplay3.com/index.html)
+- [AIMP3](http://www.aimp.ru/index.php)
+- [Foobar2000](http://www.foobar2000.org/)
 
 ## 下载网站
 - [Chocolatey](https://chocolatey.org/)
