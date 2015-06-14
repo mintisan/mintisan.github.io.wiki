@@ -56,3 +56,7 @@
 - [异次元软件世界](http://www.iplaysoft.com/)
 - [PortableApps](http://portableapps.com/)
 - [绿色软件](http://www.portablesoft.org/)
+- [吾乐吧软件](http://www.wuleba.com/)
+- []()
+- []()
+- []()
