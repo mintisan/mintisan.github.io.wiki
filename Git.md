@@ -21,6 +21,7 @@ http://git-scm.com/
 - [实用 GIT 工作流](http://yedingding.com/2013/09/11/practical-git-flow-for-startups.html)
 - [Git Tutorial](http://www.tutorialspoint.com/git/)
 - [GitHowTo](http://githowto.com/)
+- [Git Rocks](http://git.rocks/getting-started)
 
 ## 托管
 - [Github][11]

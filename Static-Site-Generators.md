@@ -1,0 +1,14 @@
+## 导航
+- [StaticGen](https://www.staticgen.com/)
+- [Static Site Generators](https://staticsitegenerators.net/)
+
+## 知名
+- [Hexo](https://hexo.io/) : Hexo is a fast, simple & powerful blog framework powered by Node.js.
+- [Jekyll](http://jekyllrb.com/) : Simple, blog-aware, static sites
+- [Octopress](http://octopress.org/) : A blogging framework for hackers.
+- [Hugo](http://gohugo.io/) : A fast and modern static website engine
+- [Pelican](http://blog.getpelican.com/) : Static Site Generator, Powered by Python
+
+
+## 文档
+- [nanoc](http://nanoc.ws/) : nanoc is a static site generator, fit for building anything from a small personal blog to a large corporate web site.

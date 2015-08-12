@@ -15,6 +15,7 @@
 - [多领国](https://www.duolingo.com/)：外语学习
 - [100留学](http://www.100.com/)
 - [学堂在线](http://www.xuetangx.com/)
+- [1KE](http://www.1ke.co/)
 
 ## 国内平台(杂七杂八)
 - [网易公开课](http://open.163.com/)
@@ -29,6 +30,8 @@
 - [Math for College](http://mathforcollege.com/)
 - [Learn to Code](https://www.codeschool.com/)
 - [Tuts+](http://tutsplus.com/)
+- [Tutorial Spoint](http://www.tutorialspoint.com/index.htm)
+- [Unix School](http://www.theunixschool.com/)
 
 
 ## 个人

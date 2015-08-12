@@ -26,10 +26,12 @@
     - [Plugins Part 2][15]
 - [Working With Code Snippets In Sublime Text][16]
 - [The Best Plugins for Sublime Text][21]
+- [Some things beginners might not know about Sublime Text](http://blog.alainmeier.com/post/27255145114/some-things-beginners-might-not-know-about-sublime)
 
 
 ## 书籍
 - [Sublime Text 手冊][17]
+- [Sublime Text 3 文档](http://feliving.github.io/Sublime-Text-3-Documentation/index.html)
 - [Sublime Text Unofficial Documentation][18]
 - [Sublime Text Power User][19]
 - Instant Sublime Text Starter

@@ -35,7 +35,8 @@ http://caffe.berkeleyvision.org/
 - [Toronto Deep Learning](http://deeplearning.cs.toronto.edu/people)
 
 
-## 
+## 课程
+- [MACHINE LEARNING CLASS](http://www.computervisiontalks.com/tag/machine-learning-class-10-701/)
 
 ## 
 

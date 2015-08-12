@@ -2,6 +2,8 @@
 ## 官网
 - https://www.python.org/
 
+## 导航
+- http://awesome-python.com/
 
 ## 社区
 - [Python 中文社区][1]
@@ -9,6 +11,7 @@
 - [Python China][3]
 - [Reddit Python][4]
 - [Python学习平台][5]
+- [啄木鸟社区](http://wiki.woodpecker.org.cn/moin/)
 
 ## 教程
 - [廖学锋的Python教程][6]
@@ -18,6 +21,7 @@
 - [博客：hujiaweibujidao][10]
 - [老王Python](http://www.cnpythoner.com/)
 - [W3CSchool Python](http://www.w3cschool.cc/python/python-tutorial.html)
+- [Learning Django web development](http://ratancs.github.io/learning-django-web-development/)
 
 
 ## 在线
@@ -34,6 +38,7 @@
 
 
 ## 书籍
+- [Learn Python, Break Python](http://learnpythonbreakpython.com/)
 - [用Python做科学计算](http://sebug.net/paper/books/scipydoc/index.html)
 - [Python Scientific Lecture Notes](http://scipy-lectures.github.io/)
 - [PythonBooks][16]

@@ -14,7 +14,7 @@ http://www.vim.org/
 
 ## 插件
 
-- http://vimawesome.com/
+- [**Vim Awesome**](http://vimawesome.com/)
 - [Vundle, the plug-in manager for Vim](https://github.com/gmarik/Vundle.vim)
 - [vim中的杀手级插件: vundle](http://zuyunfei.com/2013/04/12/killer-plugin-of-vim-vundle/)
 - [使用 Vundle 管理 Vim 插件](http://blog.log4d.com/2012/04/vundle/)
@@ -45,6 +45,8 @@ http://www.vim.org/
 - [Vim Introduction and Tutorial](https://blog.interlinked.org/tutorials/vim_tutorial.html)
 - [官方文档](http://www.vim.org/docs.php)
 - [简明 Vim 练级攻略](http://coolshell.cn/articles/5426.html)
+- [Learn Vim Progressively](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)
+- [Vim as IDE](http://yannesposito.com/Scratch/en/blog/Vim-as-IDE/)
 - [VIM Adventures](http://vim-adventures.com/) : Learning VIM while playing a game
 - [Learning Vim in 2014](http://benmccormick.org/learning-vim-in-2014/)
 - [VimTips](http://vim-tips.com/)：Vim的技巧点滴与分享
@@ -73,13 +75,6 @@ http://www.vim.org/
 
 
 ## 资讯
-- [**Vim Awesome**](http://vimawesome.com/)
 - [Reddit Vim](http://www.reddit.com/r/vim/)
 - [Vimer 的程序世界](http://www.vimer.cn/category/vim)
 
-##
-
-##
-
-
-##

@@ -1,23 +1,52 @@
 Welcome to the Mintisan's wiki!
 
+## Embedded Tech-Stack
+- [Electronic](./Electronic)：嵌入式以及电子设计相关的社区及网站
+- [Linux Driver & Kernel](./Linux-Driver-Kernel) ： 关于 Linux 内核以及驱动相关
+- [ARM Cortex M Serials](./ARM-Cortex-M-Serials)：现今 MCU 的主流
 
-## Machine Learning
-- [Computational Intelligence Books](https://github.com/mintisan/mintisan.github.io/wiki/Computational-Intelligence-Books)
-- [Artificial Bee Colony](https://github.com/mintisan/mintisan.github.io/wiki/Artificial-Bee-Colony)
-- [Differential Evolution](https://github.com/mintisan/mintisan.github.io/wiki/Differential-Evolution)
-- [No Free Lunch Theorem](https://github.com/mintisan/mintisan.github.io/wiki/No-Free-Lunch-Theorem)
-- [Benchmark Functions](https://github.com/mintisan/mintisan.github.io/wiki/Benchmark-Functions)
+## Tech
+- [Python](./Python)
+- [Lua](./Lua)
+- [Golang](./Golang)
+- [Docker](./Docker)
+- [Encoding](./Encoding)：关于编码的一些好文章
+- [Design](./Design)：作为程序员，还是懂点设计的好
 
+
+# Study
+- [Introduction](./Introduction)
+- [Mooc](./Mooc)
+- [Blog](./Blog)
+- [Books Platform](./Books-Platform)
+
+## Amuse
+- [Podcast](./Podcast)
+- [Film](./Film)
 
 ## Utilities
+- [Markdown](./Markdown)
+- [Git](./Git)
+- [Tmux](./Tmux)
+- [Zsh](./Zsh)
+- [Vim](./Vim)
+- [Sublime Text](./Sublime-Text)
+- [Chrome](./Chrome)
+- [Atom](./Atom)
+- [Document Generator](./Document-Generator)
+- [Static Site Generators](./Static-Site-Generators)
 
-- [Windows Softwares](https://github.com/mintisan/mintisan.github.io/wiki/Windows-Softwares)
-- [PPT](https://github.com/mintisan/mintisan.github.io/wiki/PPT)
-- [Markdown](https://github.com/mintisan/mintisan.github.io/wiki/Markdown)
-- [Git](https://github.com/mintisan/mintisan.github.io/wiki/Git)
-- [Sublime Text](https://github.com/mintisan/mintisan.github.io/wiki/Sublime-Text)
-- [Document Generator](https://github.com/mintisan/mintisan.github.io/wiki/Document-Generator)
+## Apps
+- [Windows Softwares](./Windows-Softwares)
+- [Mac Apps](./Mac-Apps)
+- [Linux Pakages](./Linux-Packages)
 
-## Lang
+## Machine Learning
+- [Computational Intelligence Books](./Computational-Intelligence-Books)
+- [Artificial Bee Colony](./Artificial-Bee-Colony)
+- [Differential Evolution](./Differential-Evolution)
+- [No Free Lunch Theorem](./No-Free-Lunch-Theorem)
+- [Benchmark Functions](./Benchmark-Functions)
+- [Deep Learning](./Deep-Learning)
 
-- [Python](https://github.com/mintisan/mintisan.github.io/wiki/Python)
+

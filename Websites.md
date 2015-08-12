@@ -3,6 +3,9 @@
 - [NEXT](http://next.36kr.com/posts)：不错过任何一个新产品
 - [Mind](http://mindstore.io/)：在这里找到最好的产品和想法
 - [最美应用](http://zuimeia.com/)：一起发现好用、好看、好玩的应用
+- [WeChatHunt](http://wechathunt.com/)：探索微信，反鸡汤
+- [Hacker News](https://news.ycombinator.com/news)
+- [Product Hunt](http://www.producthunt.com/)
 
 ## 社区
 - [V2EX](https://www.v2ex.com/)：Way 2 Explore
