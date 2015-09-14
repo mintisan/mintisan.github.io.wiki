@@ -1,6 +1,7 @@
 
 ##
--http://explainshell.com/
+- http://explainshell.com/
+- http://extractit.mawalabs.de/
 
 
 ## 教程
