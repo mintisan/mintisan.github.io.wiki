@@ -38,7 +38,8 @@
 - [Pixel Sloth](http://pixelsloth.com/) : Collecting Daily Design Freebies From Awesome Places
 - [NOW UI KIT](http://www.invisionapp.com/now) : A beautiful cross-platform UI kit. Yours free.
 - [NicePSD](http://www.nicepsd.com/)
-
+- [Designers Tools](http://tools.subtraction.com/)
+- [Medialoot](http://medialoot.com/) : Thousands of fonts, icons, graphics, templates, interfaces, and more.
 
 ### Pic
 - [500px](500px.com)
