@@ -1,0 +1,12 @@
+
+
+
+## GC
+- [Memory Efficient Hard Real-Time Garbage Collection](http://liu.diva-portal.org/smash/get/diva2:20899/FULLTEXT01.pdf)
+- [Google工程师教你编写垃圾回收器](http://blog.jobbole.com/53376/)
+- [用 C 语言编写一个简单的垃圾回收器](http://blog.jobbole.com/77248/)
+- [推荐！可视化垃圾回收算法](http://blog.jobbole.com/77280/)
+
+
+## Xalloc
+- [实现和调试 Malloc、Free、Calloc 和 Realloc 的快速教程](http://blog.jobbole.com/82511/)

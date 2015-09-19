@@ -18,3 +18,7 @@
 - [A Unified Theory of Garbage Collection](http://www.cs.virginia.edu/~cs415/reading/bacon-garbage.pdf)
 - [An Introduction to the Linux Kernel](http://opensourceforu.efytimes.com/2015/06/an-introduction-to-the-linux-kernel/)
 - [The Linux Kernel Module Programming Guide](http://www.tldp.org/LDP/lkmpg/2.6/lkmpg.pdf)
+- [Makefiles in Linux: An Overview](http://www.codeproject.com/Articles/31488/Makefiles-in-Linux-An-Overview)
+- [The Bash Guide](http://guide.bash.academy/)
+- [Linear Algebra Review and Reference](http://cs229.stanford.edu/section/cs229-linalg.pdf)
+- [A Children’s Picture-book Introduction to Quantum Field Theory](http://www.ribbonfarm.com/2015/08/20/qft/)

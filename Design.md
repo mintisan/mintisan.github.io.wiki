@@ -26,14 +26,18 @@
 - [Material Design](http://design.1sters.com/)
 - [TemplateStash](http://www.templatestash.com/)
 - [Designers:Watch](http://designers.watch/) : The Must-See Documentaries for Designers & Artists.
+- [UI Movement](http://uimovement.com/)
 
 
+## 辅助工具
+- [PP鸭](http://ppduck.com/)
 
 ## Schetch
 
 ## 素材
 - [Pixel Sloth](http://pixelsloth.com/) : Collecting Daily Design Freebies From Awesome Places
 - [NOW UI KIT](http://www.invisionapp.com/now) : A beautiful cross-platform UI kit. Yours free.
+- [NicePSD](http://www.nicepsd.com/)
 
 
 ### Pic
@@ -72,6 +76,13 @@
 - [Font CDN](http://fontcdn.org/)
 - [Type Wolf](http://www.typewolf.com/)
 - [Font Finder](http://www.fontfinder.io/)
+- [Font Spring](http://www.fontspring.com/)
+- [Font Flame](http://fontflame.com/)
+
+#### Programming Font
+- [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)
+- [新时代编程字体推荐](https://www.v2ex.com/t/217878)
+- [Hack](http://sourcefoundry.org/hack)
 
 
 ### Color

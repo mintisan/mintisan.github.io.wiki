@@ -26,6 +26,7 @@
 - [Simple CD](http://simplecd.me/)
 - [迅雷影视](http://www.xiamp4.com/)
 - [迅雷港](http://www.xunleigang.com/)
+- [盘百度论坛](http://www.panbaidu.net/)
 
 ## 字幕
 - [字幕库](http://www.zimuku.net/)

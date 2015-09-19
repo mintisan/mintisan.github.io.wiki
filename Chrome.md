@@ -8,6 +8,7 @@
 ## 插件
 - 新标签
     - [Infinity](http://infinitynewtab.com/)
+- [Grt FireShot](http://getfireshot.com/)
 
 - [HN Comments](http://fullweb.io/hn-comments/) : A Chrome extension telling you if the page you’re visiting has been commented on HN.
 

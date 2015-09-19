@@ -1,7 +1,15 @@
 
-##
--http://explainshell.com/
+## 索引
+- [Explain Shell](http://explainshell.com/) : write down a command-line to see the help text that matches each argument
+
 
 
 ## 教程
 - [命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)
+- [Stronger Shell](http://m.odul.us/blog/2015/8/12/stronger-shell)
+- [The Bash Guide](http://guide.bash.academy/)
+
+
+##  集合
+- [Awesome Shell](https://github.com/alebcay/awesome-shell)
+

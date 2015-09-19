@@ -13,6 +13,7 @@
 - [我爱Mac](http://www.52mac.com/)
 - [iSoft](http://www.isofts.org/)
 - [MacGG](http://www.macgg.com/)
+- [七度苹果](http://www.7do.net/)
 
 
 ## 输入法

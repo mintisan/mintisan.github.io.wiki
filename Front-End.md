@@ -3,6 +3,7 @@
 ## 学习
 - http://marksheet.io/
 - http://www.1ke.co/
+- [Thimble](https://thimble.mozilla.org/) : Thimble is an online code editor that makes it easy to create and publish your own web pages while learning HTML, CSS & JavaScript.
 
 
 ## 框架－BootStrap
@@ -11,11 +12,13 @@
 
 ## 工具
 - [Protein](http://theprotein.io/) : New front-end development workflow
+- [HTML Color Codes](http://htmlcolorcodes.com/)
 
 
 ## JS库
 - [JSpreadSheets](http://jspreadsheets.com/) : JavaScript Open-Source Spreadsheets and Data Grids
 - [Fort.js](https://github.com/idriskhenchil/Fort.js)
+- [jQuery 库](http://www.jqueryrain.com/)
 
 
 ## 视频

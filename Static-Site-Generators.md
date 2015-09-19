@@ -9,6 +9,11 @@
 - [Hugo](http://gohugo.io/) : A fast and modern static website engine
 - [Pelican](http://blog.getpelican.com/) : Static Site Generator, Powered by Python
 
+## 辅助
+- [xpos](http://www.xpos.it/) : Make your HTML files editable and dynamic without writing code, right out of the box. A truly flexible open-source CMS.
+- [wiselike](https://wiselike.com/) : Your one page for people to ask you questions.
+
+
 
 ## 文档
 - [nanoc](http://nanoc.ws/) : nanoc is a static site generator, fit for building anything from a small personal blog to a large corporate web site.

@@ -16,6 +16,8 @@
 - [100留学](http://www.100.com/)
 - [学堂在线](http://www.xuetangx.com/)
 - [1KE](http://www.1ke.co/)
+- [好学网](http://www.haoxue.com/)
+- [51CTO 学院](http://edu.51cto.com/)
 
 ## 国内平台(杂七杂八)
 - [网易公开课](http://open.163.com/)
