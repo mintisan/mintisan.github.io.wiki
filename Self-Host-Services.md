@@ -9,6 +9,8 @@
 - [HumHub](https://www.humhub.org/en/overview) : The flexible Open Source Social Network Kit
 - [Restyaboard](http://restya.com/board/) : Open source. Trello like kanban board. Based on Restya platform.
 - [Lavagna](http://lavagna.io/) : Lavagna is an open-source issue/project management tool designed for small teams. Lightweight, pure Java, easy to install, easy to use.
+- [Zulip](https://www.zulip.org/) : Powerful open source group chat
+
 
 ## Storage
 - [Seafile](http://seafile.com/home/)
@@ -20,3 +22,4 @@
 
 ## Wiki
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)
+- [MDWiki](https://github.com/Dynalon/mdwiki/)

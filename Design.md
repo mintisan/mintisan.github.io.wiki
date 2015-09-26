@@ -16,6 +16,7 @@
 
 ## 灵感
 
+- [Muzli](http://muz.li/) : Muzli is a new-tab chrome extension, it will replace your default tab, it will become your home page, so you don’t miss anything.
 - [TOPYS](http://www.topys.cn/)
 - [花瓣](http://huaban.com/)
 - [LOFTER](http://www.lofter.com/)
@@ -32,7 +33,9 @@
 ## 辅助工具
 - [PP鸭](http://ppduck.com/)
 
-## Schetch
+## Sketch
+- [Sketch Repo](http://sketchrepo.com/) : Sketch Repo is a great place to discover Sketch App resources for your next design project.
+
 
 ## 素材
 - [Pixel Sloth](http://pixelsloth.com/) : Collecting Daily Design Freebies From Awesome Places
@@ -70,6 +73,8 @@
 - [超赞！帮你发掘高素质图标的50个优质网站](http://www.uisdc.com/50-free-icons-websites)
 - [Prestashop](http://build.prestashop.com/icon-pack/) : An open source icon pack made with love by the PrestaShop design team.You can use everywhere to make your designs and websites look awsome.
 - [Oct Icons](https://octicons.github.com/)
+- [Fontastic](http://fontastic.me/) : Add Vector Icons  to Your Website
+
 
 
 ### Font
@@ -93,7 +98,9 @@
 - [Web Colour Data](http://webcolourdata.com/)
 - [FlatColors](http://flatcolors.co/)
 - [Color Hunt](http://www.colorhunt.co/)
+- [UI Palette](http://www.uipalette.net/) : UI colors, tools & trends all in one place
+
 
 ### Layout
-
+- [Style Sheets](https://stylesheets.co/)
 

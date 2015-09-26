@@ -1,3 +1,25 @@
 
+## Utilities
+- [oh-my-zsh](http://ohmyz.sh/) ： curl/wget/zsh/autojump
+- [Tmux](http://tmux.github.io/)
+- [Vim](http://www.vim.org/)
+- [Git](http://www.git-scm.com/)
 
+## Apps
+- [Ubuntu Tweak](http://ubuntu-tweak.com/)
 - [Simple Screen Recorder](http://www.maartenbaert.be/simplescreenrecorder/)
+- [Double Commander](http://doublecmd.sourceforge.net/) : [安装](http://imcn.me/html/y2014/18932.html)
+
+
+## Themes
+- [Gnome Look](http://gnome-look.org/)
+- [Numix](https://numixproject.org/) : Make your Linux desktop and Android beautiful.Make your Linux desktop and Android beautiful.
+- [Flatabulous](https://github.com/anmoljagetia/Flatabulous)
+- [Paper](http://snwh.org/paper/)
+- [Moka](http://snwh.org/moka/)
+- [Arc-theme](https://github.com/horst3180/Arc-theme)
+- [Minimalism](https://github.com/xenlism/minimalism)
+
+## 参考
+- [Ubuntu软件与主题推介](http://www.jianshu.com/p/617e4388d814)
+- [国产桌面 Linux 软件](https://qdan.me/list/VU8cvZao0ytTz0T8)

@@ -16,3 +16,5 @@ a secure tunnel directly to your computer.
 
 ## 
 - http://www.midomi.com/
+- http://mfavisa.com/ : 直达各国签证网站
+
