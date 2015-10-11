@@ -22,6 +22,13 @@ http://git-scm.com/
 - [Git Tutorial](http://www.tutorialspoint.com/git/)
 - [GitHowTo](http://githowto.com/)
 - [Git Rocks](http://git.rocks/getting-started)
+- [Pro Git教程系列](http://acoder.cc/git.html)
+
+## 增强
+- [Git Colony](https://www.gitcolony.com/) : THE NEXT GENERATION OF PULL REQUESTS With the most advanced peer code review tool out there.
+- [Zube](https://zube.io/) : Zube is virtual task board for your software development team. Zube ❤'s GitHub so your GitHub issues are automatically pulled into Zube, and your Zube data is synchronized with GitHub in real-time.
+- [Git Town](http://www.git-town.com/) : Git Town is an open-source Git plugin.It adds Git commands that make collaborative software development more efficient and safe.
+
 
 ## 托管
 - [Github][11]

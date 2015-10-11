@@ -4,6 +4,9 @@
 - [QQ设计导航](http://idesign.qq.com/)
 - [UI Design](http://uxdesign.cc/)
 - [UX Project Checklist](http://uxchecklist.github.io/)
+- [Learn Design Priciples](http://learndesignprinciples.com/) : Learn about design principles and see how they can be applied from architecture to product design.
+
+
 
 ## 作品
 - https://dribbble.com/
@@ -28,10 +31,15 @@
 - [TemplateStash](http://www.templatestash.com/)
 - [Designers:Watch](http://designers.watch/) : The Must-See Documentaries for Designers & Artists.
 - [UI Movement](http://uimovement.com/)
+- [100 Days UI](http://www.100daysui.com/)
+- [cliprr](http://www.cliprr.com/home/)
+- [iosup](http://www.ios.uplabs.io/)
 
 
 ## 辅助工具
 - [PP鸭](http://ppduck.com/)
+- [Folio](http://folioformac.com/) : Simple version control for Designers
+
 
 ## Sketch
 - [Sketch Repo](http://sketchrepo.com/) : Sketch Repo is a great place to discover Sketch App resources for your next design project.
@@ -43,13 +51,17 @@
 - [NicePSD](http://www.nicepsd.com/)
 - [Designers Tools](http://tools.subtraction.com/)
 - [Medialoot](http://medialoot.com/) : Thousands of fonts, icons, graphics, templates, interfaces, and more.
+- [Facebook Design Resources](http://facebook.github.io/design/index.html)
 
 ### Pic
+- [LibreStock](http://librestock.com/) : search through 30,788 high quality do-what-ever-you-want stock photos
 - [500px](500px.com)
 - [1x](http://1x.com/)
 - [Unsplash](https://unsplash.com/)
 - [懒人图库](http://www.lanrentuku.com/)
 - [全景图片](http://quanjing.com/)
+- [图片库](http://www.123rf.com.cn/)
+- [多搜搜](http://duososo.com/)：图片搜索引擎
 
 ### Logo
 - [Logopond](http://logopond.com/)
@@ -84,6 +96,7 @@
 - [Font Finder](http://www.fontfinder.io/)
 - [Font Spring](http://www.fontspring.com/)
 - [Font Flame](http://fontflame.com/)
+- [爱字体](http://www.ifont.cn/)
 
 #### Programming Font
 - [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)

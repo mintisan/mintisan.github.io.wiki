@@ -1,8 +1,11 @@
 
 
-## 下载
+## Brew
 - [Homebrew](http://brew.sh/)
+    + [Autojump](https://github.com/wting/autojump) : autojump is a faster way to navigate your filesystem. It works by maintaining a database of the directories you use the most from the command line.
 - [Homebrew Cask](http://caskroom.io/)
+
+## 下载
 - [CNET Mac](http://download.cnet.com/mac/)
 - [异次元软件Mac](http://www.iplaysoft.com/os/mac-platform)
 - [反斗限免](http://free.apprcn.com/category/mac/)
@@ -33,6 +36,7 @@
 - [CotEditor](http://coteditor.com/)
 - [Zeal](http://zealdocs.org/) : Zeal is an offline documentation browser inspired by Dash, available for Linux and Windows.
 - [Dash](https://kapeli.com/dash) : Dash gives your Mac instant offline access to 150+ API documentation sets.
+- [iTerms](http://www.iterm2.com/) : iTerm2 is a replacement for Terminal and the successor to iTerm. It works on Macs with OS 10.5 (Leopard) or newer. iTerm2 brings the terminal into the modern age with features you never knew you always wanted.
 
 
 ## 编辑器
@@ -45,9 +49,18 @@
 - [TypeCase](http://typecaseapp.com/) : TypeCase is a simple Mac utility for previewing and comparing your fonts
 - [Image2icon](http://www.img2icnsapp.com/)
 
+Mail
+- [Nylas N1](https://nylas.com/N1/) : N1 is an open-source mail client built on the modern web with Electron, React, and Flux. It is designed to be extensible, so it's easy to create new experiences and workflows around email. N1 is built on the Nylas Sync Engine which is also open source free software.
+- Foxmail
+- Outlook
 
 ## RRS
 - [WeReader](http://zrey.com/app/wereader)
+- [Leaf]
+- [Reeder](http://reederapp.com/mac/)
+- [ReadKit](http://readkitapp.com/)
+- [NetNewWire](http://netnewswireapp.com/)
+- [RSS Followers](http://beta.aperio-lux.com/Products/Mac-Apps/)
 
 ## File Share
 - http://demonsaw.com/
@@ -55,6 +68,7 @@
 
 ## 其他
 - [Fluid](http://www.fluidapp.com/) : Turn Your Favorite Web Apps into Real Mac Apps.
+- [Tickeys](http://www.yingdev.com/projects/tickeys)
 
 
 

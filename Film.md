@@ -11,6 +11,7 @@
 
 ## 下载
 - [蓝影网](http://www.lanyingwang.com/)
+- [MP4 吧](http://www.mp4ba.com/)
 - [泡饭网](http://www.chapaofan.com/)
 - [电影天堂1](http://www.dy2018.com/)
 - [电影天堂2](http://www.dygod.net/index.html)
@@ -27,10 +28,12 @@
 - [迅雷影视](http://www.xiamp4.com/)
 - [迅雷港](http://www.xunleigang.com/)
 - [盘百度论坛](http://www.panbaidu.net/)
+- [电影首发站](http://www.dysfz.net/)
 
 ## 字幕
 - [字幕库](http://www.zimuku.net/)
 - [Fix字幕侠](http://www.fixsub.com/)
+- [MAET字幕组]
 
 ## 搜索
 - [酷鸦影视搜索](http://k5ya.com/)
@@ -39,8 +42,14 @@
 - [Magnet & Torrent](http://magnet-torrent.com/)
 - [BT Kitty](http://btkitty.la/)
 - [胖次网盘搜索](http://www.panc.cc/)
+- [网盘搜索引擎](http://so.baiduyun.me/)
+- [西林街网盘搜索](http://www.xilinjie.com/)
+- [爱挖盘](http://www.iwapan.com/)
+- [找文件](http://www.zhaofile.com/)
+- [呆木瓜](http://md5.daimugua.com/)
 - [Bit Snoop](http://bitsnoop.com/)
 - [Rarbg](http://rarbg.to/torrents.php)
+- [靠谱搜索](http://kaopu.so/)
 
 ## 论坛
 - [HD Time](http://hdtime.org/)
