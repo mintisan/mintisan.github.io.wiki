@@ -5,3 +5,5 @@
 ## 教程
 - [A PAINLESS GUIDE TO CRC ERROR DETECTION ALGORITHMS](http://www.repairfaq.org/filipg/LINK/F_crc_v31.html)
 - [循环冗余校验（CRC）算法入门引导](http://blog.csdn.net/liyuanbhu/article/details/7882789)
+
+## 实现
