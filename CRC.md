@@ -12,6 +12,7 @@
 
 ## 在线
 - [http://www.lammertbies.nl/comm/info/crc-calculation.html](http://www.lammertbies.nl/comm/info/crc-calculation.html)
+- [https://ghsi.de/CRC/](https://ghsi.de/CRC/)
 - [http://www.zorc.breitbandkatze.de/crc.html](http://www.zorc.breitbandkatze.de/crc.html)
 
 ## 实现
