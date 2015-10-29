@@ -10,5 +10,9 @@
 - [【脑冻结】CRC我就拿下了](http://www.cnblogs.com/poiu-elab/archive/2012/10/22/2734715.html)
 - [CRC算法原理及C语言实现](http://blog.chinaunix.net/uid-20321537-id-1966721.html)
 
+## 在线
+- [http://www.lammertbies.nl/comm/info/crc-calculation.html](http://www.lammertbies.nl/comm/info/crc-calculation.html)
+- [http://www.zorc.breitbandkatze.de/crc.html](http://www.zorc.breitbandkatze.de/crc.html)
+
 ## 实现
 - [STM32内置CRC模块的使用](http://bbs.21ic.com/icview-111321-1-1.html)
