@@ -11,3 +11,4 @@
 - [CRC算法原理及C语言实现](http://blog.chinaunix.net/uid-20321537-id-1966721.html)
 
 ## 实现
+- [STM32内置CRC模块的使用](http://bbs.21ic.com/icview-111321-1-1.html)
