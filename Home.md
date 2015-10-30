@@ -5,8 +5,12 @@ Welcome to the Mintisan's wiki!
 - [Linux Driver & Kernel](./Linux-Driver-Kernel) ： 关于 Linux 内核以及驱动相关
 - [ARM Cortex M Serials](./ARM-Cortex-M-Serials)：现今 MCU 的主流
 - [Development Board](./Development-Board)
+- [CRC](./CRC)：高效的数据传输检验方法
+- [Tiny Encryption Algorithm](./Tiny-Encryption-Algorithm)：简单的对称加密算法
+
 
 ## Tech
+- [C](./C)
 - [Python](./Python)
 - [Lua](./Lua)
 - [Golang](./Golang)
@@ -16,7 +20,7 @@ Welcome to the Mintisan's wiki!
 
 
 # Study
-- [Introduction](./Introduction)
+- [Introduction](./Introduction)：经典的知识入门文章
 - [Mooc](./Mooc)
 - [Blog](./Blog)
 - [Books Platform](./Books-Platform)
@@ -28,6 +32,7 @@ Welcome to the Mintisan's wiki!
 ## Utilities
 - [Markdown](./Markdown)
 - [Git](./Git)
+- [Shell](./Shell)
 - [Tmux](./Tmux)
 - [Zsh](./Zsh)
 - [Vim](./Vim)

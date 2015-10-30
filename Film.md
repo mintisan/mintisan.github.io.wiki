@@ -4,12 +4,14 @@
 
 ## 导航
 - [人人影视大全](http://www.allyingshi.com/)
+- [去哪下](http://www.qunarxia.com/)
 
 ## 点评
 - [电影 FM](http://dianying.fm/)
 - [指影](http://zhiying.me/)
 
 ## 下载
+- [KAT](https://kickass.unblocked.la/)
 - [蓝影网](http://www.lanyingwang.com/)
 - [MP4 吧](http://www.mp4ba.com/)
 - [泡饭网](http://www.chapaofan.com/)
@@ -29,6 +31,9 @@
 - [迅雷港](http://www.xunleigang.com/)
 - [盘百度论坛](http://www.panbaidu.net/)
 - [电影首发站](http://www.dysfz.net/)
+
+## 在线
+- [Popcorn Time](https://browserpopcorn.xyz/)
 
 ## 字幕
 - [字幕库](http://www.zimuku.net/)

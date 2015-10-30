@@ -34,6 +34,8 @@
 - [100 Days UI](http://www.100daysui.com/)
 - [cliprr](http://www.cliprr.com/home/)
 - [iosup](http://www.ios.uplabs.io/)
+- [jaymo](http://300ui.jaymo.me/) : 300 UI Designs in 300 Days
+
 
 
 ## 辅助工具
@@ -43,6 +45,8 @@
 
 ## Sketch
 - [Sketch Repo](http://sketchrepo.com/) : Sketch Repo is a great place to discover Sketch App resources for your next design project.
+- [Sketch News](http://sketchnews.co/) : YOUR DAILY SKETCH
+
 
 
 ## 素材
@@ -52,9 +56,17 @@
 - [Designers Tools](http://tools.subtraction.com/)
 - [Medialoot](http://medialoot.com/) : Thousands of fonts, icons, graphics, templates, interfaces, and more.
 - [Facebook Design Resources](http://facebook.github.io/design/index.html)
+- [Freebiesjedi](http://freebiesjedi.com/) : Discover & Download Useful Freebies Today
+- [Rain Drop](https://raindrop.io/) : 你喜爱的网站，触手可及
+- [Web Design Stash](http://www.webdesignstash.com/)
+
+
 
 ### Pic
 - [LibreStock](http://librestock.com/) : search through 30,788 high quality do-what-ever-you-want stock photos
+- [Stock Up](http://www.sitebuilderreport.com/stock-up) : Search 26 high-quality, free stock photo websites in one place.
+- [PixaBay](https://pixabay.com/)
+- [MyStock Photos](http://mystock.photos/): All photos on this blog are under creative commons CC0 license.That means you can edit, copy, distribute or use the photos for commercial purposes. Not everything in life has a price. Just enjoy!
 - [500px](500px.com)
 - [1x](http://1x.com/)
 - [Unsplash](https://unsplash.com/)
@@ -62,6 +74,8 @@
 - [全景图片](http://quanjing.com/)
 - [图片库](http://www.123rf.com.cn/)
 - [多搜搜](http://duososo.com/)：图片搜索引擎
+- [旅游日记](http://travelcoffeebook.com/)
+- [汇图网](http://www.huitu.com/)
 
 ### Logo
 - [Logopond](http://logopond.com/)
@@ -86,7 +100,8 @@
 - [Prestashop](http://build.prestashop.com/icon-pack/) : An open source icon pack made with love by the PrestaShop design team.You can use everywhere to make your designs and websites look awsome.
 - [Oct Icons](https://octicons.github.com/)
 - [Fontastic](http://fontastic.me/) : Add Vector Icons  to Your Website
-
+- [Material Design Icons](http://www.materialui.co/icons)
+- [Pixel Love](http://www.pixellove.com/) : 1100 iOS tab bar and toolbar icons for iPhone and iPad apps.
 
 
 ### Font
@@ -97,11 +112,20 @@
 - [Font Spring](http://www.fontspring.com/)
 - [Font Flame](http://fontflame.com/)
 - [爱字体](http://www.ifont.cn/)
+- [FontLab](http://www.fontlab.com/font-editor/fontlab-vi/) : CRAFTED FOR TYPE DESIGNERS & FONT GEEKS
+- [FontReach](http://www.fontreach.com/) : FontReach scans the top million sites to show font usage across the web.
+- [FontForge](http://fontforge.github.io/en-US/) : Free (libre) font editor for Windows, Mac OS X and GNU+Linux
+- [Font in Use](http://fontsinuse.com/) : An independent archive of typography.
+- [Font Reach](http://www.fontreach.com/) : FontReach scans the top million sites to show font usage across the web. 
+- [Arciform](https://www.behance.net/gallery/30453085/Arciform-Free-Typeface)
+
 
 #### Programming Font
 - [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)
 - [新时代编程字体推荐](https://www.v2ex.com/t/217878)
 - [Hack](http://sourcefoundry.org/hack)
+- [Code Face](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
+
 
 
 ### Color
@@ -112,8 +136,15 @@
 - [FlatColors](http://flatcolors.co/)
 - [Color Hunt](http://www.colorhunt.co/)
 - [UI Palette](http://www.uipalette.net/) : UI colors, tools & trends all in one place
+- [Swiss Colors](http://swisscolors.net/) : swiss style color picker
+
 
 
 ### Layout
 - [Style Sheets](https://stylesheets.co/)
+- [Landing](http://www.landingfolio.com/) : The best landing page designs for your inspiration.
+
+## Others
+- [Slogan Generator](https://gospaces.com/tools/slogan-maker)
+- [Asky](https://www.asky.io/) : ASCII Art as a Service
 

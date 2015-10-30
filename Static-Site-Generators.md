@@ -8,6 +8,7 @@
 - [Octopress](http://octopress.org/) : A blogging framework for hackers.
 - [Hugo](http://gohugo.io/) : A fast and modern static website engine
 - [Pelican](http://blog.getpelican.com/) : Static Site Generator, Powered by Python
+- [GitBlog](http://www.gitblog.cn/index.html) : Gitblog是一个简单，易用，高效的Markdown博客系统
 
 ## 辅助
 - [xpos](http://www.xpos.it/) : Make your HTML files editable and dynamic without writing code, right out of the box. A truly flexible open-source CMS.

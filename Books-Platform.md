@@ -12,6 +12,8 @@
 - [炼数成金](http://f.dataguru.cn/forum.php?mod=forumdisplay&fid=46&page=1)
 - [Legally Free Computer Books](http://www.onlineprogrammingbooks.com/?utm_source=qdan.me#/)
 - [DevFreeBooks](http://devfreebooks.org/)
+- [书格](https://shuge.org/)：书格致力于开放式分享、介绍、推荐古本（四九以前的影像本）PDF 
+- [读远](http://readcolor.com/)
 
 ## 出版社
 - [Packt Pub](https://www.packtpub.com/)

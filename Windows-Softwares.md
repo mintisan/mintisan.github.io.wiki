@@ -13,11 +13,14 @@
 - [Launchy](http://www.launchy.net/)([ALTRun](http://xbeta.info/altrun.htm)) : 快速启动安装的应用程序
 - [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
+- [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
 
 ## 笔记记录
 - [Evernote](https://www.evernote.com/)([有道云笔记](https://note.youdao.com/)/[为知笔记Wiz](http://wiz.cn/))
 - [Pocket](https://getpocket.com/)([Instapaper](https://www.instapaper.com/)) : 文章临时缓冲区
 
+## pdf
+- [iStylePDF](http://www.istylepdf.com/index.html)
 
 ## 编程开发
 - [Sublime Text](http://www.sublimetext.com/) : 号称史上最性感的编辑器

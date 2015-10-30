@@ -1,9 +1,29 @@
 
 
 ## Brew
-- [Homebrew](http://brew.sh/)
+- [Homebrew](http://brew.sh/):The missing package manager for OS X
     + [Autojump](https://github.com/wting/autojump) : autojump is a faster way to navigate your filesystem. It works by maintaining a database of the directories you use the most from the command line.
-- [Homebrew Cask](http://caskroom.io/)
+    + [ncdu](http://dev.yorhel.nl/ncdu) : Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire gaphical setup available, but it is a useful tool even on regular desktop systems. Ncdu aims to be fast, simple and easy to use, and should be able to run in any minimal POSIX-like environment with ncurses installed.([ohmu](https://github.com/paul-nechifor/ohmu))
+- [Homebrew Cask](http://caskroom.io/):Homebrew Cask extends Homebrew and brings its elegance, simplicity, and speed to OS X applications and large binaries alike.It only takes 1 line in your shell to reach 2100 Casks maintained by 1000 contributors.
+    + [commander-one](http://mac.eltima.com/file-manager.html)
+    + [raindrop](https://raindrop.io/) : 从网站和应用程序上截取文章、照片、视频和网页。
+    + [FontForge](http://fontforge.github.io/en-US/) : Free (libre) font editor for Windows, Mac OS X and GNU+Linux
+    + [the-unarchiver](http://unarchiver.c3.cx/) : A set of applications for Mac OS X, iOS and other systems that can extract and inspect the contents of archive files in nearly any format.
+    + [obs(Open Broadcaster Software)](https://obsproject.com/index):Free, open source software for live streaming and recording
+    + [qq]()
+    + [line]()
+    + [skype]()
+    + [thunder]()
+    + [mplayerx]()
+    + [evernote]()
+    + [skitch]()
+    + [dropbox]()
+    + [google-chrome]()
+    + [mou]()
+    + [iterm2]()
+    + [sublime-text3]()
+    + [virtualbox]()
+
 
 ## 下载
 - [CNET Mac](http://download.cnet.com/mac/)
@@ -48,8 +68,9 @@
 - [Zoommy](http://zoommyapp.com/) : Zoommy helps you find awesome free stock photos for your creative product or inspiration.
 - [TypeCase](http://typecaseapp.com/) : TypeCase is a simple Mac utility for previewing and comparing your fonts
 - [Image2icon](http://www.img2icnsapp.com/)
+- [Inpaint](http://www.theinpaint.com/):Magically Remove Elements From Your Photos!
 
-Mail
+## Mail
 - [Nylas N1](https://nylas.com/N1/) : N1 is an open-source mail client built on the modern web with Electron, React, and Flux. It is designed to be extensible, so it's easy to create new experiences and workflows around email. N1 is built on the Nylas Sync Engine which is also open source free software.
 - Foxmail
 - Outlook
@@ -65,6 +86,9 @@ Mail
 ## File Share
 - http://demonsaw.com/
 
+
+## 影音
+- [Bilibili](http://bilimac.eqoe.cn/)
 
 ## 其他
 - [Fluid](http://www.fluidapp.com/) : Turn Your Favorite Web Apps into Real Mac Apps.

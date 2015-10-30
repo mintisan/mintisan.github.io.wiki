@@ -2,6 +2,7 @@
 
 ## APP
 - [GifCam](http://blog.bahraniapps.com/gifcam/)
+- [GifMaker](http://giphy.com/create/gifmaker)
 
 
 ## Online
