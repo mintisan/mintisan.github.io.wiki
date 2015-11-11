@@ -24,6 +24,7 @@
 - [Linux 内核之旅](http://www.kerneltravel.net/)
 - [释义 Linux 内核](http://blog.csdn.net/linuxkerneltravel/article/category/624159)
 - [Linux 内核学习](http://blog.csdn.net/qb_2008/article/category/896982)
+- [嵌入式Linux驱动开发 by gqb_driver](http://blog.csdn.net/column/details/gqbdriver.html)
 
 ## 教程
 - [A Simple Driver for Linux OS](http://www.codeproject.com/Articles/112474/A-Simple-Driver-for-Linux-OS)
