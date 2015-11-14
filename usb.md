@@ -1,5 +1,6 @@
 ## 官网
 - http://www.usb.org/home
+- http://libusb.info/
 
 
 ## 教程
