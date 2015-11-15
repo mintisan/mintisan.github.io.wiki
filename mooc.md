@@ -27,6 +27,8 @@
 - [百度传课](http://www.chuanke.com/)
 
 ## 国外平台
+- [Site Point](http://www.sitepoint.com/)
+- [Recurse Center](https://www.recurse.com/) : Join the best programming community in the world
 - [edX](https://www.edx.org/)
 - [Udacity](https://www.udacity.com/)
 - [Lynda](http://www.lynda.com/)

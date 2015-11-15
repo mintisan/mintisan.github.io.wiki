@@ -11,16 +11,36 @@
 - [Lavagna](http://lavagna.io/) : Lavagna is an open-source issue/project management tool designed for small teams. Lightweight, pure Java, easy to install, easy to use.
 - [Zulip](https://www.zulip.org/) : Powerful open source group chat
 - [Phabricator](http://phabricator.org/) : Phabricator, an open source, software development platform
+- [RocketChat](https://rocket.chat/) : RocketChat is a polished, extensible Slack alternative. It supports video and audio conferencing (which Slack lacks), link previews and file sharing, and has native clients for Windows, OS X, Linux, Android and iOS.
+
+
+## RSS
+- [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
+
+## Blog / Docs
+- [Ghost](https://ghost.org/) : Ghost is a simple, powerful publishing platform that allows you to share your stories with the world.
+- [MkDocs](http://www.mkdocs.org/) : Project documentation with Markdown.
+
+
+
+ 
+## Media
+- [Ampache](http://ampache.org/) : A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
+- [Kodi](http://kodi.tv/) : Kodi® (formerly known as XBMC™) is an award-winning free and open source (GPL) software media center for playing videos, music, pictures, games, and more. Kodi runs on Linux, OS X, Windows, iOS, and Android, featuring a 10-foot user interface for use with televisions and remote controls. It allows users to play and view most videos, music, podcasts, and other digital media files from local and network storage media and the internet. Our forums and Wiki are bursting with knowledge and help for the new user right up to the application developer. We also have helpful Facebook, Google+, Twitter and Youtube pages.
 
 
 
 ## Storage
 - [Seafile](http://seafile.com/home/)
+- [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
+
 
 ## Git
 - Gogs
 - Gerrit
-- Gitlab
+- [Gitlab](https://about.gitlab.com/) : GitLab is great for self-hosting both public and private Git projects. It has a robust permission system, supports merge requests, works well with continuous integration servers, and includes a per-project wiki and issue tracker. It's not as social as GitHub, but it's just as powerful. Tiny Tiny RSS (above) is hosted on GitLab.
+
+
 
 ## Wiki
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)

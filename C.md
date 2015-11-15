@@ -1,4 +1,29 @@
 
 
-## 
+## Library
+- [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
+
+## Faq
+- http://c-faq.com/
+
+## Project
+- http://www.buildyourownlisp.com/contents
+
+
+## Learn
+- [C Programming](http://www.cprogramming.com/)
+- [Learn C The Hard Way](http://c.learncodethehardway.org/book/)
+
+
+## Tool
+- [GDB](http://web.archive.org/web/20140910051410/http://www.dirac.org/linux/gdb/)
+- [Valgrind](http://www.cprogramming.com/debugging/valgrind.html)
+
+## OOC
+- [[交流][微知识]模块的封装（一）：C语言类的封装](http://www.amobbs.com/thread-5505499-1-1.html)
+- [[交流][微知识]模块的封装（二）：C语言类的继承和派生](http://www.amobbs.com/thread-5539888-1-1.html)
+- [[交流][微知识]模块的封装（三）：无伤大雅的形式主义](http://www.amobbs.com/thread-5582609-1-1.html)
+- [Objekt-orientierte Programmierung mit ANSI-C](https://www.cs.rit.edu/~ats/books/ooc.pdf)
+- [Embedded OOC Series](http://www.embedded.com/collections/4397931/Object-oriented-C)
+- [Object-Oriented Programming In C](http://www.drdobbs.com/object-oriented-programming-in-c/184402190)

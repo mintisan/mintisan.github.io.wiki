@@ -1,5 +1,6 @@
 ## GitHub
 - [Dotfiles](https://dotfiles.github.io/)
+- [](https://github.com/jcouyang/dotfiles) : Jichao Ouyang's awesome dotfiles
 
 
 ## 教程

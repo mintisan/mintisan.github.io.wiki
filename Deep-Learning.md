@@ -2,6 +2,8 @@
 - [A Brief Overview of Deep Learning](http://yyue.blogspot.com/2015/01/a-brief-overview-of-deep-learning.html) 
 - [A Deep Learning Tutorial: From Perceptrons to Deep Networks](http://www.toptal.com/machine-learning/an-introduction-to-deep-learning-from-perceptrons-to-deep-networks)
 - [DeepLearningTutorials](https://github.com/lisa-lab/DeepLearningTutorials)
+- [dive-into-machine-learning](https://github.com/hangtwenty/dive-into-machine-learning) : Dive into Machine Learning with Jupyter and scikit-learn
+
 
 ## 书籍
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)

@@ -2,11 +2,15 @@
 
 ## 系统管理
 - [Clover](http://cn.ejie.me/) : 给资源管理器加上类似Chrome的标签
+- [QTTabBar](http://qttabbar.wikidot.com/) : 相比于Clover，多了个分栏，很实用
 - [Fence](http://www.stardock.com/products/fences/) : 桌面图标管理
 - [Winpatrol](http://www.winpatrol.com/) : 管理启动项和服务小工具
 - [CCleaner](https://www.piriform.com/CCLEANER) : 清除注册表和程序小工具
 - [TuneUp Utilities](http://www.tune-up.com/) : 系统管理瑞士军刀
 - [Goodsync](http://www.goodsync.com/) : 同步文件好帮手
+- [Seer](http://sourceforge.net/projects/ccseer/) : Seer 是一款 Windows 下的文件预览工具，可以无需打开图片、音乐、视频、压缩包等文件就能预览到内容，只需点一下空格。
+
+
 
 ## 文件查找
 - [Everything](http://www.voidtools.com/)([Listary](http://www.listary.com/)) : 极快速硬盘文件查找
@@ -14,6 +18,11 @@
 - [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
 - [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
+- [grepWin](http://stefanstools.sourceforge.net/grepWin.html) : grepWin is a simple search and replace tool which can use regular expressions to do its job. This allows to do much more powerful searches and replaces.
+
+## 下载工具
+- [PicoTorrent](http://www.picotorrent.org/) : PicoTorrent is designed to be a tiny, easy-to-use BitTorrent client with low memory usage.(Open Source)
+- [EagleGet](http://www.eagleget.com/) : free, simple, video-download
 
 ## 笔记记录
 - [Evernote](https://www.evernote.com/)([有道云笔记](https://note.youdao.com/)/[为知笔记Wiz](http://wiz.cn/))

@@ -27,6 +27,8 @@
 - [嵌入式Linux驱动开发 by gqb_driver](http://blog.csdn.net/column/details/gqbdriver.html)
 
 ## 教程
+- [使用 /proc 文件系统来访问 Linux 内核的内容](http://www.ibm.com/developerworks/cn/linux/l-proc.html)
+- [Access the Linux kernel using the /proc filesystem](http://www.ibm.com/developerworks/linux/library/l-proc/index.html)
 - [A Simple Driver for Linux OS](http://www.codeproject.com/Articles/112474/A-Simple-Driver-for-Linux-OS)
 - [Writing device drivers in Linux: A brief tutorial](http://www.freesoftwaremagazine.com/articles/drivers_linux)
 - [Linux Kernel Driver Tutorial](http://tali.admingilde.org/dhwk/vorlesung.pdf)

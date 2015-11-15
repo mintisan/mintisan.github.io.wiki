@@ -11,6 +11,7 @@ http://www.vim.org/
 - [yavide](https://github.com/JBakamovic/yavide):Modern C/C++ integrated development environment
 - [VimR](http://vimr.org/)
 - [MacVim](https://github.com/b4winckler/macvim)
+- [Kakoune](http://kakoune.org/) : mawww's experiment for a better code editor
 
 ## 插件
 

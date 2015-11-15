@@ -9,6 +9,7 @@
 - [Stronger Shell](http://m.odul.us/blog/2015/8/12/stronger-shell)
 - [The Bash Guide](http://guide.bash.academy/)
 - [awesome-osx-command-line](https://github.com/herrbischoff/awesome-osx-command-line)
+- [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
 
 
 ##  集合

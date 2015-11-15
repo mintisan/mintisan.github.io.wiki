@@ -27,8 +27,13 @@
 - [MarkdowntoPDF][15]
 - [简书][16]
 - [小书匠][17]
+- [Classeur](https://classeur.io/):Markdown can blog & collabration
+
 
 ## 软件
+- ** All-Platform **
+  + [MarkRight](https://github.com/dvcrn/markright) : ➡ Electron powered markdown editor with live preview
+  + [Markdown Plus](https://tylingsoft.com/mdp) : A markdown editor with extra features.
 - **Windows**
     - [MarkdownPad][18]
     - [MdCharm][19]

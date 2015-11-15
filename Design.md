@@ -35,6 +35,8 @@
 - [cliprr](http://www.cliprr.com/home/)
 - [iosup](http://www.ios.uplabs.io/)
 - [jaymo](http://300ui.jaymo.me/) : 300 UI Designs in 300 Days
+- [InspiriZone](http://inspirizone.com/)：看尽世界上好看的网站
+- [App Animations](http://www.appanimations.com/) : a collection of iOS animations to inspire your next project.
 
 
 
@@ -76,6 +78,7 @@
 - [多搜搜](http://duososo.com/)：图片搜索引擎
 - [旅游日记](http://travelcoffeebook.com/)
 - [汇图网](http://www.huitu.com/)
+- [ZeroSpace](http://zerospace.asika.tw/)
 
 ### Logo
 - [Logopond](http://logopond.com/)
@@ -102,9 +105,14 @@
 - [Fontastic](http://fontastic.me/) : Add Vector Icons  to Your Website
 - [Material Design Icons](http://www.materialui.co/icons)
 - [Pixel Love](http://www.pixellove.com/) : 1100 iOS tab bar and toolbar icons for iPhone and iPad apps.
+- [Icons Book](http://iconsbook.co/) : 150 LINE VECTOR ICONS
+- [Glyhps](https://glyphs.co/) : A platform for beautiful icons.
+
+
 
 
 ### Font
+- [Adobe TypeKit](https://typekit.com/)
 - [Dafont](http://www.dafont.com/)
 - [Font CDN](http://fontcdn.org/)
 - [Type Wolf](http://www.typewolf.com/)
@@ -118,13 +126,25 @@
 - [Font in Use](http://fontsinuse.com/) : An independent archive of typography.
 - [Font Reach](http://www.fontreach.com/) : FontReach scans the top million sites to show font usage across the web. 
 - [Arciform](https://www.behance.net/gallery/30453085/Arciform-Free-Typeface)
+- [Get the Font](http://www.getthefont.com/) : search & download Font form GitHub
+- [Google Roboto & Noto fonts](https://www.google.com/design/spec/resources/roboto-noto-fonts.html) : The latest version of Roboto is designed for both mobile and web usage.
 
 
 #### Programming Font
 - [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)
 - [新时代编程字体推荐](https://www.v2ex.com/t/217878)
+- [新时代编程字体推荐](http://iconmoon.com/blog2/modern-coding-fonts/)
 - [Hack](http://sourcefoundry.org/hack)
 - [Code Face](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
+- [M+](http://mplus-fonts.osdn.jp/)
+- [Input](http://input.fontbureau.com/) : Fonts for Code, from Font Bureau
+- [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro) : Monospaced font family for user interface and coding environments
+- [Mozilla FiraCode](https://github.com/tonsky/FiraCode) : Monospaced font with programming ligatures
+- [Monoid](http://larsenwork.com/monoid/) : Open Source Coding Font, Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt.
+- [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : 
+
+
+
 
 
 
@@ -137,6 +157,10 @@
 - [Color Hunt](http://www.colorhunt.co/)
 - [UI Palette](http://www.uipalette.net/) : UI colors, tools & trends all in one place
 - [Swiss Colors](http://swisscolors.net/) : swiss style color picker
+- [HexWalk](http://hexwalk.in/)
+- []Color Tab(http://colorhunt.co/tab/)
+- [Kromatic](http://kromatic.thoughtbot.com/) : A standalone Mac utility that helps you come up with names for the colors you use in your design and development projects using the built-in OS X color picker.
+
 
 
 

@@ -10,7 +10,8 @@
     + [FontForge](http://fontforge.github.io/en-US/) : Free (libre) font editor for Windows, Mac OS X and GNU+Linux
     + [the-unarchiver](http://unarchiver.c3.cx/) : A set of applications for Mac OS X, iOS and other systems that can extract and inspect the contents of archive files in nearly any format.
     + [obs(Open Broadcaster Software)](https://obsproject.com/index):Free, open source software for live streaming and recording
-    + [qq]()
+    + [qq](http://im.qq.com/macqq/index.shtml)
+    + [snip](http://snip.qq.com/)
     + [line]()
     + [skype]()
     + [thunder]()
@@ -37,6 +38,7 @@
 - [iSoft](http://www.isofts.org/)
 - [MacGG](http://www.macgg.com/)
 - [七度苹果](http://www.7do.net/)
+- [Noizio]
 
 
 ## 输入法

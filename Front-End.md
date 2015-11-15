@@ -26,3 +26,4 @@
 
 ## 视频
 - [Must-watch videos about javascript](https://github.com/bolshchikov/js-must-watch)
+- [React for Begginners](https://reactforbeginners.com/)
