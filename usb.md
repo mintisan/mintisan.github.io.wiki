@@ -17,7 +17,7 @@
 
 ### 国外
 - [Embedded USB - a brief tutorial](http://www.computer-solutions.co.uk/info/Embedded_tutorials/usb_tutorial.htm)
-- [USB in a NutShell](http://www.beyondlogic.org/usbnutshell/usb1.shtml)
+- [USB in a NutShell](http://www.beyondlogic.org/usbnutshell/usb1.shtml) | [pdf](http://www.gwpckgn.nic.in/PdfData/USBD.pdf)
 - [USB Made Simple](http://www.usbmadesimple.co.uk/index.html) : This series of articles on USB is being actively expanded. If you find the information useful, you may wish to come back to this page in the future to check for newly added parts.
 - [The Universal Serial Bus : How it Works and What it Does](http://www.geoffknagge.com/uni/elec101/essay.shtm)
 - [Universal Serial Bus Wiki](http://wiki.osdev.org/Universal_Serial_Bus)
