@@ -14,4 +14,7 @@
 
 ##  集合
 - [Awesome Shell](https://github.com/alebcay/awesome-shell)
+- [CommandLineFu](http://www.commandlinefu.com/commands/browse) : commandlinefu.com is the place to record those command-line gems that you return to again and again.
+
+
 
