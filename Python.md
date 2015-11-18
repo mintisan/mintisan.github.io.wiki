@@ -111,6 +111,7 @@
 - [IPython][44]
 - [PortablePython](http://portablepython.com/)
 - [Aptana](http://www.aptana.com/)
+- [bPython](https://github.com/bpython/bpython) : A fancy curses interface to the Python interactive interpreter
 
 下面是来自StackOverFlow的[终结贴](http://stackoverflow.com/questions/81584/what-ide-to-use-for-python)
 
@@ -255,6 +256,5 @@ Acronyms used:
   [53]: http://pydev.org/index.html
   [54]: https://pytools.codeplex.com/
   [55]: http://aptanaols.codeplex.com/
-
 
 
