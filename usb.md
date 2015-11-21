@@ -16,6 +16,8 @@
 
 ### 国内
 - [**圈圈：如何修改STM32的USB例程为自己所用**](http://bbs.ednchina.com/BLOG_ARTICLE_143918.HTM)
+- [图解USB总线枚举过程](http://read.pudn.com/downloads162/doc/comm/739866/%E5%9B%BE%E8%A7%A3USB%E6%80%BB%E7%BA%BF%E6%9E%9A%E4%B8%BE%E8%BF%87%E7%A8%8B.doc)
+- [基于STM32的USB枚举过程学习笔记](http://blog.csdn.net/qq236106303/article/details/8176994)
 - [对 USB 协议层的深层分析](http://read.pudn.com/downloads62/ebook/217953/USB_Indide.pdf)
 - [官网STM32 USB资料汇总 + USB培训资料（6月20日更新）](http://bbs.21ic.com/icview-583006-1-1.html)
 - [离奇的bulk in传输，求高人指点](http://bbs.21ic.com/icview-332470-1-1.html)
