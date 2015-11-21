@@ -1,5 +1,13 @@
 ## 官网
 - http://www.usb.org/home
+
+
+## 手册
+- [Universal Serial Bus Specification Revision 1.1](http://esd.cs.ucr.edu/webres/usb11.pdf)
+- [Universal Serial Bus Revision 2.0 specification](http://www.usb.org/developers/docs/usb20_docs/usb_20_0702115.zip)
+- [Universal Serial Bus Revision 3.1 Specification](http://www.usb.org/developers/docs/usb_31_102015.zip)
+
+## 库
 - http://libusb.info/
 
 
