@@ -14,6 +14,7 @@
 - [STM32自定义USB设备开发详细流程讲解及全套资料源码下载（基于libusb）](http://www.embed-net.com/thread-18-1-1.html)
 - [STM32-USBLib解读（1） 接口定义](http://openexz.sinaapp.com/2011/02/22/stm32-usblib%E8%A7%A3%E8%AF%BB%EF%BC%881%EF%BC%89-%E6%8E%A5%E5%8F%A3%E5%AE%9A%E4%B9%89/)
 - [关于STM32F102/103的USB模块和USB库函数](http://bbs.21ic.com/icview-208240-1-1.html)
+- [STM32F105实现的USB转双串口](http://www.embed-net.com/thread-95-1-1.html)
 
 ### 国外
 - [Embedded USB - a brief tutorial](http://www.computer-solutions.co.uk/info/Embedded_tutorials/usb_tutorial.htm)

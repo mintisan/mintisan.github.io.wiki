@@ -79,6 +79,8 @@
 - [旅游日记](http://travelcoffeebook.com/)
 - [汇图网](http://www.huitu.com/)
 - [ZeroSpace](http://zerospace.asika.tw/)
+- [别样](http://www.bieyang.info/)：图片共享，每日有景，一起感受
+
 
 ### Logo
 - [Logopond](http://logopond.com/)
@@ -107,6 +109,9 @@
 - [Pixel Love](http://www.pixellove.com/) : 1100 iOS tab bar and toolbar icons for iPhone and iPad apps.
 - [Icons Book](http://iconsbook.co/) : 150 LINE VECTOR ICONS
 - [Glyhps](https://glyphs.co/) : A platform for beautiful icons.
+- [Fav Iconer](http://www.faviconer.co/) : Change your options to find the favicon image that suits your needs. Then just download and convert to your need!
+
+
 
 
 

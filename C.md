@@ -3,6 +3,9 @@
 ## Library
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
+- [Libmill](http://libmill.org/index.html) : Go-style concurrency in C
+
+
 
 ## Faq
 - http://c-faq.com/

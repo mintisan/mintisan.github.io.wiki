@@ -24,6 +24,9 @@
     + [iterm2]()
     + [sublime-text3]()
     + [virtualbox]()
+    + [syncthing](https://syncthing.net/) : Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
+    + [BitTorrent Sync](https://www.getsync.com/) : Fast, simple, and secure file syncing for IT and individuals.
+
 
 
 ## 下载
@@ -50,6 +53,7 @@
 
 ## 主题
 - [Flavour 2](http://flavours.interacto.net/) : Change the look of your Mac! A fine selection of 128 themes (+ variants) for OS X Yosemite.
+- [Beautiful Eart]():1,500+ Earth Desktop Pictures
 
 ## 开发
 - [IDEA Color Themes](http://www.ideacolorthemes.org/home/)

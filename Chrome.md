@@ -3,13 +3,26 @@
 
 ## 网址
 - https://chrome.google.com/webstore/category/extensions?hl=zh-CN
-- http://chromecj.com/
+
+## 下载
+- [Chrome Extension Downloader](http://chrome-extension-downloader.com/)c
+- [Chrome 插件](http://chromecj.com/)
 
 ## 插件
 - 新标签
     - [Infinity](http://infinitynewtab.com/)
 - [Grt FireShot](http://getfireshot.com/)
 - [HN Comments](http://fullweb.io/hn-comments/) : A Chrome extension telling you if the page you’re visiting has been commented on HN.
+- [Black Menu for Google](https://carlosjeurissen.com/black-menu-for-google) : All the best of Google in one elegant Chrome extension. Google 全家桶
+- [WordNote](http://wordnote.net/)
+- [usedelight](http://usedelight.com/) : Mini screensavers for the browser. Replace the new tab with breathtaking HD videos. Including weather and time.
+- [Fetch](https://getfetch.net/)
+- [Kifi](https://www.kifi.com/) : information collection & sharing
+- [whatfont](http://chengyinliu.com/whatfont.html) : What is the easiest way to find out the fonts used in a webpage? Firebug or Webkit Inspector? No, that's too complicated. It should be just a click away.
+
+
+
+
 
 
 

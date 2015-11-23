@@ -27,6 +27,7 @@
 ## 在线
 - [Online Python Tutor][11] 
 - [LeetCode Problem][12]
+- [Python Knowledge Base](https://www.quantifiedcode.com/knowledge-base/)
 
 
 ## 资讯
