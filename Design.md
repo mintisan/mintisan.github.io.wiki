@@ -5,6 +5,8 @@
 - [UI Design](http://uxdesign.cc/)
 - [UX Project Checklist](http://uxchecklist.github.io/)
 - [Learn Design Priciples](http://learndesignprinciples.com/) : Learn about design principles and see how they can be applied from architecture to product design.
+- [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources) : A collection of links for free stock photography, video and Illustration websites.
+
 
 
 
@@ -80,6 +82,7 @@
 - [汇图网](http://www.huitu.com/)
 - [ZeroSpace](http://zerospace.asika.tw/)
 - [别样](http://www.bieyang.info/)：图片共享，每日有景，一起感受
+- [Visual Hunt](http://visualhunt.com/) : 354,191,553 Creative Commons Photos, 15,213 CC0 - 100% Free High Quality Photos
 
 
 ### Logo
@@ -136,11 +139,11 @@
 
 
 #### Programming Font
+- [codeface](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
 - [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)
 - [新时代编程字体推荐](https://www.v2ex.com/t/217878)
 - [新时代编程字体推荐](http://iconmoon.com/blog2/modern-coding-fonts/)
 - [Hack](http://sourcefoundry.org/hack)
-- [Code Face](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
 - [M+](http://mplus-fonts.osdn.jp/)
 - [Input](http://input.fontbureau.com/) : Fonts for Code, from Font Bureau
 - [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro) : Monospaced font family for user interface and coding environments
@@ -172,6 +175,10 @@
 ### Layout
 - [Style Sheets](https://stylesheets.co/)
 - [Landing](http://www.landingfolio.com/) : The best landing page designs for your inspiration.
+
+## 教程
+
+- [doyoudo](http://doyoudo.com/) : 视频教程
 
 ## Others
 - [Slogan Generator](https://gospaces.com/tools/slogan-maker)

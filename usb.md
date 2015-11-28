@@ -10,6 +10,18 @@
 ## 库
 - http://libusb.info/
 
+## 工具
+- [Free USB Analyzer](http://freeusbanalyzer.com/) : monitor and analyze usb data flows
+- [USBPcap](http://desowin.org/usbpcap/) : USB Packet capture for Windows
+- [Bushound](http://www.perisoft.net/bushound/details.htm) : Bus Hound is a software product for capturing device data transfers and protocol. Bus Hound can also be used to build and submit commands to devices including bus resets.
+- [BusTrace](http://www.sysnucleus.com/) : USB Protocol Analyzer Software for Windows
+- [Buslyzer](http://www.usblyzer.com/) : USBlyzer is an easy to use software-based USB Analyzer and USB Data Traffic Sniffer for Windows, which provides a complete yet simple to understand view for monitoring and analyzing USB Host Controllers, USB Hubs and USB Devices activity.
+- [busTRACE](http://www.bustrace.com/) : 
+- [USB Analyzer](http://www.eltima.com/products/usb-port-monitor/) : Monitor USB ports and analyze USB activity
+- [USB Monitor](http://www.hhdsoftware.com/usb-monitor) : USB Monitor is a basic tool for monitoring and analyzing USB devices and any kind of application working with them on Windows platform.
+- [Advanced USB Port Monitor](http://www.aggsoft.com/usb-port-monitor.htm) : Advanced USB Port Monitor is USB bus, USB device and protocol analyzer software. Advanced USB Port Monitor packs the robust functionality that customers have come to capture, view and process USB traffic. It offers sophisticated viewing and intelligent searching to accurately and efficiently debug and test High (480Mbps), Full (12Mbps) and Low (1.5Mbps) speed USB devices and software.
+
+
 
 ## 教程
 

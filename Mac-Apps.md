@@ -63,6 +63,7 @@
 - [Zeal](http://zealdocs.org/) : Zeal is an offline documentation browser inspired by Dash, available for Linux and Windows.
 - [Dash](https://kapeli.com/dash) : Dash gives your Mac instant offline access to 150+ API documentation sets.
 - [iTerms](http://www.iterm2.com/) : iTerm2 is a replacement for Terminal and the successor to iTerm. It works on Macs with OS 10.5 (Leopard) or newer. iTerm2 brings the terminal into the modern age with features you never knew you always wanted.
+    + [iTerm2 Material Design](https://github.com/MartinSeeler/iterm2-material-colors) : A color scheme for iTerm2 based on Google's Material Design Color Palette
 
 
 ## 编辑器
