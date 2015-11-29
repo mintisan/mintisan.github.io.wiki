@@ -40,6 +40,7 @@
 - [SecureCRT](http://www.vandyke.com/products/securecrt/) : 不仅仅是一个串口助手
 - [PowerCMD](http://www.powercmd.com/)： A Better Command Prompt Replacement Tool
 - [Cmder](http://bliker.github.io/cmder/) ：同上强大好用
+- [Babun](http://babun.github.io/) : 嗯，可以用 `oh-my-zh`。
 - [Git for Windows](http://msysgit.github.io/)：打包好了，直接用
 - [Replace Studio](http://www.funduc.com/replace_studio_pro.htm)：文本替换
 
