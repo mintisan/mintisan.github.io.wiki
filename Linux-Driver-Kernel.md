@@ -34,5 +34,7 @@
 - [Linux Kernel Driver Tutorial](http://tali.admingilde.org/dhwk/vorlesung.pdf)
 - [Writing a Linux device driver module for kernels 3.0 or 2.6 with udev](http://pete.akeo.ie/2011/08/writing-linux-device-driver-for-kernels.html)
 - [Linux device driver design](http://www.embedded.com/design/mcus-processors-and-socs/4006640/Linux-device-driver-design)
+- [Understanding Modern Device Drivers](http://pages.cs.wisc.edu/~kadav/study/study.pdf)
+- [Linux Kernel and Driver Development Training](http://free-electrons.com/doc/training/linux-kernel/)
 
 ## 视屏
