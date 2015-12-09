@@ -16,6 +16,8 @@
 - [Cyclic Redundancy Code (CRC) Polynomial Selection for Embedded Networks](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1672&context=isr)
 - [The Effectiveness of Checksums for Embedded Control Networks](http://users.ece.cmu.edu/~koopman/pubs/maxino09_checksums.pdf)
 
+## 牛人
+- [Phil Koopman](http://users.ece.cmu.edu/~koopman) : http://betterembsw.blogspot.jp/
 
 ## 漏检率
 
