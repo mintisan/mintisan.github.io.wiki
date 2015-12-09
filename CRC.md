@@ -9,6 +9,8 @@
 - 我学习CRC32、CRC16、CRC原理和算法的总结（与WinRAR结果一致）
 - [【脑冻结】CRC我就拿下了](http://www.cnblogs.com/poiu-elab/archive/2012/10/22/2734715.html)
 - [CRC算法原理及C语言实现](http://blog.chinaunix.net/uid-20321537-id-1966721.html)
+- [CRC Series, Part 1: Additive Checksums](http://www.barrgroup.com/Embedded-Systems/How-To/Additive-Checksums)
+- [CRC Series, Part 2: CRC Mathematics and Theory](http://www.barrgroup.com/Embedded-Systems/How-To/CRC-Math-Theory)
 - [CRC Series, Part 3: CRC Implementation Code in C/C++](http://www.barrgroup.com/Embedded-Systems/How-To/CRC-Calculation-C-Code)
 
 ## 分析
