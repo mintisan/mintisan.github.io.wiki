@@ -15,6 +15,7 @@
 - [Tutorial:Checksum and CRC Data Integrity Techniques for Aviation](http://users.ece.cmu.edu/~koopman/pubs/KoopmanCRCWebinar9May2012.pdf)
 - [32-Bit Cyclic Redundancy Codes for Internet Applications](http://users.ece.cmu.edu/~koopman/networks/dsn02/dsn02_koopman.pdf)
 - [Cyclic Redundancy Code (CRC) Polynomial Selection for Embedded Networks](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1672&context=isr)
+- [Efficient High Hamming Distance CRCs for Embedded Applications](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1663&context=isr)
 - [The Effectiveness of Checksums for Embedded Control Networks](http://users.ece.cmu.edu/~koopman/pubs/maxino09_checksums.pdf)
 
 ## 牛人
