@@ -10,6 +10,14 @@
 - [【脑冻结】CRC我就拿下了](http://www.cnblogs.com/poiu-elab/archive/2012/10/22/2734715.html)
 - [CRC算法原理及C语言实现](http://blog.chinaunix.net/uid-20321537-id-1966721.html)
 
+## 漏检率
+
+CRC-16(x16+x15+x2+1) and CRC-CCITT(x16+x12+x5+1) catch all
+- Single and double errors
+- Odd number of bit errors
+- Bursts of length 16 or less
+- 99.997% of 17-bit error bursts
+- 99.998% of 18-bit and longer error bursts
 ## 在线
 - [http://www.lammertbies.nl/comm/info/crc-calculation.html](http://www.lammertbies.nl/comm/info/crc-calculation.html)
 - [https://ghsi.de/CRC/](https://ghsi.de/CRC/)
