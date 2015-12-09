@@ -10,6 +10,12 @@
 - [【脑冻结】CRC我就拿下了](http://www.cnblogs.com/poiu-elab/archive/2012/10/22/2734715.html)
 - [CRC算法原理及C语言实现](http://blog.chinaunix.net/uid-20321537-id-1966721.html)
 
+## 分析
+- [Performance of Checksums and CRCs over Real Data](ftp://ftp.cis.upenn.edu/pub/mbgreen/papers/ton98.pdf)
+- [Tutorial:Checksum and CRC Data Integrity Techniques for Aviation](http://users.ece.cmu.edu/~koopman/pubs/KoopmanCRCWebinar9May2012.pdf)
+
+
+
 ## 漏检率
 
 CRC-16(x16+x15+x2+1) and CRC-CCITT(x16+x12+x5+1) catch all
