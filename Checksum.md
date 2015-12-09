@@ -7,9 +7,12 @@
 - [MD5]
 - [SHA1]
 - [CRC]
-- [XOR]
-- [Sum]
-- [Parity]
+- [ATN-32]
+- ~~[Adler]~~
+- [Fletcher] : HD = 3
+- [XOR] : HD = 2
+- [Sum] : HD = 2
+- [Parity] : HD = 2
 
 
 ## Tools
