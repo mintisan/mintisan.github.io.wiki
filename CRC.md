@@ -22,7 +22,11 @@
 - [When the CRC and TCP Checksum  Disagree](http://www.ir.bbn.com/documents/articles/crc-sigcomm00.pdf)
 
 ## 牛人
-- [Phil Koopman](http://users.ece.cmu.edu/~koopman) : http://betterembsw.blogspot.jp/
+- [Phil Koopman](http://users.ece.cmu.edu/~koopman)
+
+## 博客
+- [Checksum and CRC Central](http://checksumcrc.blogspot.jp/)
+- [Better Embedded System SW](http://betterembsw.blogspot.jp/)
 
 ## 漏检率
 
