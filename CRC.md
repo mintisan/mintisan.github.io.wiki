@@ -12,7 +12,8 @@
 
 ## 分析
 - [Performance of Checksums and CRCs over Real Data](ftp://ftp.cis.upenn.edu/pub/mbgreen/papers/ton98.pdf)
-- [Tutorial:Checksum and CRC Data Integrity Techniques for Aviation](http://users.ece.cmu.edu/~koopman/pubs/KoopmanCRCWebinar9May2012.pdf)
+- [Selection of Cyclic Redundancy Code and Checksum Algorithms to Ensure Critical Data Integrity](http://users.ece.cmu.edu/~koopman/pubs/faa15_tc-14-49.pdf)
+- [**Tutorial:Checksum and CRC Data Integrity Techniques for Aviation**](http://users.ece.cmu.edu/~koopman/pubs/KoopmanCRCWebinar9May2012.pdf)
 - [32-Bit Cyclic Redundancy Codes for Internet Applications](http://users.ece.cmu.edu/~koopman/networks/dsn02/dsn02_koopman.pdf)
 - [Coverage and Use of Cyclic Redundancy Codes in Ultra-Dependable Systems](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1667&context=isr)
 - [Cyclic Redundancy Code (CRC) Polynomial Selection for Embedded Networks](http://repository.cmu.edu/cgi/viewcontent.cgi?article=1672&context=isr)
