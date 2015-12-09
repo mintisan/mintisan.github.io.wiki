@@ -13,7 +13,7 @@
 ## 分析
 - [Performance of Checksums and CRCs over Real Data](ftp://ftp.cis.upenn.edu/pub/mbgreen/papers/ton98.pdf)
 - [Tutorial:Checksum and CRC Data Integrity Techniques for Aviation](http://users.ece.cmu.edu/~koopman/pubs/KoopmanCRCWebinar9May2012.pdf)
-
+- [The Effectiveness of Checksums for Embedded Control Networks](http://users.ece.cmu.edu/~koopman/pubs/maxino09_checksums.pdf)
 
 
 ## 漏检率
