@@ -38,6 +38,7 @@ CRC-16(x16+x15+x2+1) and CRC-CCITT(x16+x12+x5+1) catch all
 - 99.997% of 17-bit error bursts
 - 99.998% of 18-bit and longer error bursts
 
+
 ## 在线
 - [http://www.lammertbies.nl/comm/info/crc-calculation.html](http://www.lammertbies.nl/comm/info/crc-calculation.html)
 - [https://ghsi.de/CRC/](https://ghsi.de/CRC/)
