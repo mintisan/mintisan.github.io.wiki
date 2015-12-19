@@ -59,6 +59,7 @@
 - [EDA Board](http://www.edaboard.com/forum.php)
 
 ## 门户
+- [eLinux](http://elinux.org/Main_Page)
 - [Embedded](http://www.embedded.com/)
 - [Embedded Related](http://www.embeddedrelated.com/)
 - [DDPGuru](http://www.dspguru.com/) : dspGuru provides a wide variety of DSP information to help you master the complex domain of Digital Signal Processing
