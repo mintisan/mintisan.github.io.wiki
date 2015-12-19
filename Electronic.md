@@ -44,6 +44,7 @@
 - [与非网](http://www.eefocus.com/)
 
 ## 门户
+- [Embedded](http://www.embedded.com/)
 - [Embedded Related](http://www.embeddedrelated.com/)
 - [DDPGuru](http://www.dspguru.com/) : dspGuru provides a wide variety of DSP information to help you master the complex domain of Digital Signal Processing
 
@@ -51,4 +52,4 @@
 
 
 ## 教程
--[**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)
+- [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)
