@@ -84,7 +84,7 @@
 
 ## 大牛
 
-- []
+- [何小庆](http://weibo.com/allanhe) : 实时操作系统专家
 
 ## 教程
 - [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)：商店，论坛，教程于一体，非常赞的模式
@@ -92,4 +92,4 @@
 
 ## 标准
 
-- [MISRA](http://www.misra.org.uk/MISRAHome/tabid/55/Default.aspx) : 为汽车行业的软件定义 C 语言规范
+- [MISRA](http://www.misra.org.uk/MISRAHome/tabid/55/Default.aspx) : 为汽车行业的软件定义 C 语言规范;
