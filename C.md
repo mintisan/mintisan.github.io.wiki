@@ -1,5 +1,16 @@
 
 
+## Standard
+- [C89] : 
+- [C99 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf) 
+- [C11 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
+
+## Compiler
+- [8cc C Compiler](https://github.com/rui314/8cc) : 8cc is a compiler for the C programming language. It's intended to support all C11 language features while keeping the code as small and simple as possible.
+
+
+
+
 ## Library
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)

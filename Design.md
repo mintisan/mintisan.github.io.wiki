@@ -63,6 +63,8 @@
 - [Freebiesjedi](http://freebiesjedi.com/) : Discover & Download Useful Freebies Today
 - [Rain Drop](https://raindrop.io/) : 你喜爱的网站，触手可及
 - [Web Design Stash](http://www.webdesignstash.com/)
+- [Pixe Den](http://www.pixeden.com/) : Pixeden is hard at work providing quality web resources.
+
 
 
 
@@ -83,6 +85,8 @@
 - [ZeroSpace](http://zerospace.asika.tw/)
 - [别样](http://www.bieyang.info/)：图片共享，每日有景，一起感受
 - [Visual Hunt](http://visualhunt.com/) : 354,191,553 Creative Commons Photos, 15,213 CC0 - 100% Free High Quality Photos
+- [Bar Images](http://barnimages.com/) : Barn Images offers you a collection of free high-resolution non-stock photography.
+- [Stock Up](http://www.sitebuilderreport.com/stock-up)
 
 
 ### Logo
@@ -113,6 +117,11 @@
 - [Icons Book](http://iconsbook.co/) : 150 LINE VECTOR ICONS
 - [Glyhps](https://glyphs.co/) : A platform for beautiful icons.
 - [Fav Iconer](http://www.faviconer.co/) : Change your options to find the favicon image that suits your needs. Then just download and convert to your need!
+- [Free ICON shop](https://freeiconshop.com/) : Beautiful Premium Icons.. Free!
+- [UIReady](https://uiready.io/) : Ready to use ui resources like templates
+- [StudioLayers](http://www.studiolayers.com/) : 1000s of free vectors
+- [Slice Berry](http://sliceberry.com/product/uicons/)
+
 
 
 
@@ -168,6 +177,7 @@
 - [HexWalk](http://hexwalk.in/)
 - []Color Tab(http://colorhunt.co/tab/)
 - [Kromatic](http://kromatic.thoughtbot.com/) : A standalone Mac utility that helps you come up with names for the colors you use in your design and development projects using the built-in OS X color picker.
+- [Pltts](http://pltts.me/)
 
 
 

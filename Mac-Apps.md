@@ -21,7 +21,7 @@
     + [dropbox]()
     + [google-chrome]()
     + [mou]()
-    + [iterm2]()
+    + [iterm2](https://www.iterm2.com/) : iTerm2 is a replacement for Terminal and the successor to iTerm. It works on Macs with OS 10.5 (Leopard) or newer. iTerm2 brings the terminal into the modern age with features you never knew you always wanted.
     + [sublime-text3]()
     + [virtualbox]()
     + [syncthing](https://syncthing.net/) : Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
@@ -92,6 +92,10 @@
 
 ## File Share
 - http://demonsaw.com/
+
+## 系统
+- [Clean My Drive](http://macpaw.com/cleanmydrive) : A lightweight drive manager for Mac
+
 
 
 ## 影音
