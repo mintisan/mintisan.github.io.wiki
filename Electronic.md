@@ -11,12 +11,16 @@
 - [NuvoTon](http://www.nuvoton.com/hq/?__locale=zh)
 - [GigaDevice](http://www.gigadevice.com/index.html?locale=zh_CN)
 
+## 实时操作系统
+
+- [SMX RTOS](http://www.smxrtos.com/index.html) : SMX® RTOS is a full-source, royalty-free, modular, multitasking RTOS for embedded systems, developed by Micro Digital.
 
 ## 开发环境
 
 - [MDK](http://www.keil.com/arm/mdk.asp)
 - [IAR](https://www.iar.com/iar-embedded-workbench/arm/)
 - [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded)
+- [OpenEmbedded](http://openembedded.org/wiki/Main_Page) : OpenEmbedded offers a best-in-class cross-compile environment. It allows developers to create a complete Linux Distribution for embedded systems.
 - [CooCox](http://www.coocox.org/)
 - [emIDE](http://www.emide.org/)
 
@@ -37,19 +41,45 @@
 
 
 ## 社区
+
+### 国内
+
 - [AmoBBS](http://www.amobbs.com/)
+- [我爱模型网](http://bbs.5imx.com/bbs/forum.php)
+- [Arduino中文社区](http://www.arduino.cn/)
+- [第九单片机网](http://www.9mcu.com/9mcubbs/index.php)
+- [OpenEdv](http://www.openedv.com/forums/list.htm) : 原子
 - [安富莱电子](http://bbs.armfly.com/)
 - [秉火论坛](http://www.chuxue123.com/forum.php)
 - [21IC中国电子网](http://www.21ic.com/)
 - [与非网](http://www.eefocus.com/)
+
+### 国外
+
+- [EDA Board](http://www.edaboard.com/forum.php)
 
 ## 门户
 - [Embedded](http://www.embedded.com/)
 - [Embedded Related](http://www.embeddedrelated.com/)
 - [DDPGuru](http://www.dspguru.com/) : dspGuru provides a wide variety of DSP information to help you master the complex domain of Digital Signal Processing
 
+## 数据手册
+
+- [Data Sheet Archive](http://www.datasheetarchive.com/)
+- [Datasheet](http://www.datasheets.com/search/index.jsp)
+
+
 ## 博客
 
 
+## 大牛
+
+- []
+
 ## 教程
-- [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)
+- [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)：商店，论坛，教程于一体，非常赞的模式
+- [Feabhas](https://www.feabhas.com/) ：有一些关于嵌入式的课程，不过需要收费
+
+## 标准
+
+- [MISRA](http://www.misra.org.uk/MISRAHome/tabid/55/Default.aspx) : 为汽车行业的软件定义 C 语言规范
