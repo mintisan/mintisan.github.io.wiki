@@ -25,6 +25,8 @@
 - [释义 Linux 内核](http://blog.csdn.net/linuxkerneltravel/article/category/624159)
 - [Linux 内核学习](http://blog.csdn.net/qb_2008/article/category/896982)
 - [嵌入式Linux驱动开发 by gqb_driver](http://blog.csdn.net/column/details/gqbdriver.html)
+- [Eudyptula Challenge](http://eudyptula-challenge.org/) : The Eudyptula Challenge is a series of programming exercises for the Linux kernel, that start from a very basic "Hello world" kernel module, moving on up in complexity to getting patches accepted into the main Linux kernel source tree.
+
 
 ## 教程
 - [使用 /proc 文件系统来访问 Linux 内核的内容](http://www.ibm.com/developerworks/cn/linux/l-proc.html)
