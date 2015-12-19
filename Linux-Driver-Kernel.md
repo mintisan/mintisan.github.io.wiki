@@ -34,6 +34,8 @@
 - [Linux内核之旅](http://www.kerneltravel.net/)
 - [Linux内核学习和研究及嵌入式(ARM)学习和研究的开放文档](http://lli_njupt.0fees.net/)
 - [朱毛毛的博客](http://zhuqingcode.github.io/)
+- [Eudyptula Challenge](http://eudyptula-challenge.org/) : The Eudyptula Challenge is a series of programming exercises for the Linux kernel, that start from a very basic "Hello world" kernel module, moving on up in complexity to getting patches accepted into the main Linux kernel source tree.
+
 
 ## 教程
 - [IBM Linux 文档库](http://www.ibm.com/developerworks/cn/views/linux/libraryview.jsp)

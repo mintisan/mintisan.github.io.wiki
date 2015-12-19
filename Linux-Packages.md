@@ -12,6 +12,15 @@
 - [FeelUOwn](https://github.com/cosven/FeelUOwn) : FeelUOwn 是一款为 Linux 专门设计的音乐软件。目前相当于一个第三方版的网易云音乐。
 
 
+## Editor
+
+- [Sublime Text](http://www.sublimetext.com/)
+- [UltraEdit](http://www.ultraedit.com/downloads/uex.html)
+
+## Office
+
+- [WPS](http://linux.wps.cn/)
+
 
 ## Themes
 - [Gnome Look](http://gnome-look.org/)
