@@ -26,6 +26,16 @@
 - [U-Link](http://www2.keil.com/mdk5/ulink)
 - [ST-Link](http://www.st.com/web/catalog/tools/FM146/CL1984/SC724/SS1677/PF251168?sc=internet/evalboard/product/251168.jsp)
 
+## 开源板(平台)
+
+- [ARM mbed](https://www.mbed.com/zh-cn/) : ARM® mbed™ IoT 设备平台提供了操作系统、云服务、工具和开发人员体系，以便能够大规模创建和部署基于标准的商业 IoT 解决方案。
+- [Arduino](https://www.arduino.cc/) : Arduino is an open-source electronics platform based on easy-to-use hardware and software. It's intended for anyone making interactive projects.
+- [Raspberry Pi] : The Raspberry Pi is a low cost, credit-card sized computer that plugs into a computer monitor or TV, and uses a standard keyboard and mouse. It is a capable little device that enables people of all ages to explore computing, and to learn how to program in languages like Scratch and Python. It’s capable of doing everything you’d expect a desktop computer to do, from browsing the internet and playing high-definition video, to making spreadsheets, word-processing, and playing games.
+- [Intel Edision](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html) : 
+- [MTK LinkIt](http://labs.mediatek.com/fileMedia/download/f4cf1e02-c9d9-4fd2-baba-3dd51da3c0e2) : MediaTek LinkIt™是为穿戴式与物联网 (IoT)所量身打造的开发平台收集
+- [Node MCU] : 一款开源快速硬件原型平台，包括固件和开发板，用几行简单的Lua脚本就能开发物联网应用
+
+
 ## 社区
 - [AmoBBS](http://www.amobbs.com/)
 - [安富莱电子](http://bbs.armfly.com/)
