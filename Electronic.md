@@ -72,6 +72,15 @@
 
 ## 博客
 
+- [The Ganssle Group](http://www.ganssle.com/) : I'm Jack Ganssle (bio) and I'm on a mission to help developers produce better products faster. My weekly column on embedded.com, seminars and the 1200+ articles on this site all show better ways to build embedded products, while maximizing the fun of engineering hardware and firmware.
+- [EmbeddedGuru](http://embeddedgurus.com/) : Embedded Gurus is a blog-driven website dedicated to improving the quality and reliability of embedded software. Each of our bloggers is an expert in a different area of embedded software architecture or process, including subjects such as efficient C, embedded C++, coding standards, device drivers, FPGA design, embedded Linux, real-time operating systems, state machines, and user interface design.
+
+## 资讯
+
+- [Embedded Systems Weekly](http://embedsysweekly.com/) : Embedded Software, Hardware, Embedded Systems Design… From C programming to microcontrollers architecture. It is free and it is published every friday
+- [Hackday](http://hackaday.com/) : Hackaday serves up Fresh Hacks Every Day from around the Internet. Our playful posts are the gold-standard in entertainment for engineers and engineering enthusiasts.
+
+
 
 ## 大牛
 
