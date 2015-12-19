@@ -17,6 +17,10 @@
 - [Sublime Text](http://www.sublimetext.com/)
 - [UltraEdit](http://www.ultraedit.com/downloads/uex.html)
 
+## Office
+
+- [WPS](http://linux.wps.cn/)
+
 
 ## Themes
 - [Gnome Look](http://gnome-look.org/)
