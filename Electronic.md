@@ -20,6 +20,7 @@
 - [MDK](http://www.keil.com/arm/mdk.asp)
 - [IAR](https://www.iar.com/iar-embedded-workbench/arm/)
 - [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded)
+- [PlatformIO](http://platformio.org/) : PlatformIO is an open source ecosystem for IoT development. Cross-platform code builder. Continuous and IDE integration. Arduino and MBED compatible.
 - [OpenEmbedded](http://openembedded.org/wiki/Main_Page) : OpenEmbedded offers a best-in-class cross-compile environment. It allows developers to create a complete Linux Distribution for embedded systems.
 - [CooCox](http://www.coocox.org/)
 - [emIDE](http://www.emide.org/)
@@ -38,6 +39,7 @@
 - [Intel Edision](http://www.intel.com/content/www/us/en/do-it-yourself/edison.html) : Designed for expert makers, entrepreneurs, and some industrial IoT applications, the Intel® Edison compute module provides ease-of-development for a range of prototyping projects or commercial ventures when performance matters.
 - [MTK LinkIt](http://labs.mediatek.com/fileMedia/download/f4cf1e02-c9d9-4fd2-baba-3dd51da3c0e2) : MediaTek LinkIt™是为穿戴式与物联网 (IoT)所量身打造的开发平台收集
 - [Node MCU](http://www.nodemcu.com/index_cn.html) : 一款开源快速硬件原型平台，包括固件和开发板，用几行简单的Lua脚本就能开发物联网应用
+- [MEGA65](http://mega65.org/) : MEGA65 is an open-source new and open C65-like computer. Hardware designs and software are open-source (LGPL).
 
 
 ## 社区

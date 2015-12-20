@@ -87,6 +87,7 @@
 - [Visual Hunt](http://visualhunt.com/) : 354,191,553 Creative Commons Photos, 15,213 CC0 - 100% Free High Quality Photos
 - [Bar Images](http://barnimages.com/) : Barn Images offers you a collection of free high-resolution non-stock photography.
 - [Stock Up](http://www.sitebuilderreport.com/stock-up)
+- [Free Image](http://cn.freeimages.com/)
 
 
 ### Logo

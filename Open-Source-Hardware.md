@@ -10,6 +10,12 @@
 - Arduino Reddit：http://www.reddit.com/r/arduino/
 - Arduino Github：https://github.com/arduino
 - [Arduino Tutorial](http://www.ladyada.net/learn/arduino/)
+- [Choosing The Right Arduino IDE (And The Winner… Is Eclipse!)](http://kiguino.moos.io/2014/08/02/arduino-ide-alternatives.html)
+- ArduMap v0.1 : http://ardumap.everpi.net/
+
+### IDE
+
+
 
 ## Raspbeery Pi
 
@@ -21,6 +27,7 @@
 - 台湾：http://www.raspberrypi.com.tw/
 - Github：https://github.com/raspberrypi
 - 树莓派论坛：http://shumeipai.net/forum.php
+- RaspMap v0.2 : http://raspmap.everpi.net/
 
 ## pcDuino
 
