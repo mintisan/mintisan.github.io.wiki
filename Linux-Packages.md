@@ -14,7 +14,7 @@
 ## Util
 
 - [Beyond Compare](http://www.scootersoftware.com/download.php)
-
+- Wine + [Source Insight](http://www.sourceinsight.com/)
 
 ## Editor
 
