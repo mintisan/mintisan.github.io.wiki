@@ -49,3 +49,6 @@
 ## 参考
 - [Ubuntu软件与主题推介](http://www.jianshu.com/p/617e4388d814)
 - [国产桌面 Linux 软件](https://qdan.me/list/VU8cvZao0ytTz0T8)
+- [Vim配置和插件管理](http://blog.javachen.com/2014/01/14/vim-config-and-plugins/)
+- [重装Linux-Mint系统之后](http://blog.javachen.com/2014/01/09/after-reinstall-the-system/)
+- [更新grub](http://cookiebear.info/archives/199)
