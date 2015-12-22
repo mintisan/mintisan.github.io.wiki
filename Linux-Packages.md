@@ -8,6 +8,9 @@
 ## Apt-get
 
 - openvpn
+- docky
+- terminator
+- ctags curl vsftpd git vim tmux meld htop putty subversion  nload  iptraf iftop tree openssh-server gconf-editor gnome-tweak-tool Rhythmbox
 
 ## Apps
 - [Ubuntu Tweak](http://ubuntu-tweak.com/)
@@ -17,6 +20,7 @@
 - [搜狗拼音](http://pinyin.sogou.com/linux/?r=pinyin)
 - [Seafile](https://www.seafile.com)
 - [有道词典](http://cidian.youdao.com/index-linux.html)
+- [为知笔记](http://blog.wiz.cn/wiznote-linux.html)
 
 ## Util
 
