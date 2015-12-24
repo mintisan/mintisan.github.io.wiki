@@ -22,6 +22,7 @@
 - [Seafile](https://www.seafile.com)
 - [有道词典](http://cidian.youdao.com/index-linux.html)
 - [为知笔记](http://blog.wiz.cn/wiznote-linux.html)
+- [bcloud](https://github.com/LiuLang/bcloud) : 百度网盘的linux桌面客户端
 - [N1](https://nylas.com/N1) : An extensible mail client built on the modern web.
 
 ## Util
