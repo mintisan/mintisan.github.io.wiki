@@ -9,7 +9,7 @@
 
 - openvpn
 - docky
-- terminator
+- [terminator](https://launchpad.net/terminator) : Terminator, multiple terminals in one window.
 - ctags curl vsftpd git vim tmux meld htop putty subversion  nload  iptraf iftop tree openssh-server gconf-editor gnome-tweak-tool Rhythmbox
 
 ## Apps
