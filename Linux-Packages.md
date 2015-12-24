@@ -23,6 +23,7 @@
 - [有道词典](http://cidian.youdao.com/index-linux.html)
 - [为知笔记](http://blog.wiz.cn/wiznote-linux.html)
 - [bcloud](https://github.com/LiuLang/bcloud) : 百度网盘的linux桌面客户端
+- [坚果云](https://jianguoyun.com/)
 - [N1](https://nylas.com/N1) : An extensible mail client built on the modern web.
 - [Dukto](http://sourceforge.net/projects/dukto/) : A simple, fast and multi-platform file transfer tool for LAN users.
 
