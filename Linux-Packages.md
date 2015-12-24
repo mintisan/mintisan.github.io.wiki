@@ -10,6 +10,7 @@
 - openvpn
 - docky
 - [terminator](https://launchpad.net/terminator) : Terminator, multiple terminals in one window.
+- [Quake](http://guake-project.org/)(GNOME)/[Yakuaka](http://extragear.kde.org/apps/yakuake/)(KDE)/[Tilda](http://tilda.sourceforge.net/tildaabout.php)(GTK+) : single-key drop-down terminal
 - ctags curl vsftpd git vim tmux meld htop putty subversion  nload  iptraf iftop tree openssh-server gconf-editor gnome-tweak-tool Rhythmbox
 
 ## Apps
