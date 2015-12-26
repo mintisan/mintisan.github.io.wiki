@@ -92,6 +92,9 @@
 - [Adam Dunkels](http://dunkels.com/adam/)
 
 ## 教程
+- [All About Circuits](http://www.allaboutcircuits.com/)
+- [Electronics and You](http://www.electronicsandyou.com/index.html)
+- [Electronics Tutorials](http://www.electronics-tutorials.ws/)
 - [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)：商店，论坛，教程于一体，非常赞的模式
 - [Feabhas](https://www.feabhas.com/) ：有一些关于嵌入式的课程，不过需要收费
 
