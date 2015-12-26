@@ -11,9 +11,6 @@
 - [NuvoTon](http://www.nuvoton.com/hq/?__locale=zh)
 - [GigaDevice](http://www.gigadevice.com/index.html?locale=zh_CN)
 
-## 实时操作系统
-
-- [SMX RTOS](http://www.smxrtos.com/index.html) : SMX® RTOS is a full-source, royalty-free, modular, multitasking RTOS for embedded systems, developed by Micro Digital.
 
 ## 开发环境
 
@@ -92,6 +89,7 @@
 ## 大牛
 
 - [何小庆](http://weibo.com/allanhe) : 实时操作系统专家
+- [Adam Dunkels](http://dunkels.com/adam/)
 
 ## 教程
 - [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)：商店，论坛，教程于一体，非常赞的模式

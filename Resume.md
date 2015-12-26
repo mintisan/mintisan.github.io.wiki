@@ -8,6 +8,9 @@
 - [StiveCV](https://www.strivecv.com/zh-cn)
 - [CVMaker](http://cvmkr.com/)
 - [About Me](https://about.me/)
+- [MakerSlate](https://makerslate.io/) : A better résumé for developers and designers. Showcase your work, demonstrate your skills, and keep a nicely organized log of your projects.
+
+
 
 ## 本地
 - [MarkDown Resume](https://github.com/there4/markdown-resume)

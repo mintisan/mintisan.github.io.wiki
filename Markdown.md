@@ -28,12 +28,15 @@
 - [简书][16]
 - [小书匠][17]
 - [Classeur](https://classeur.io/):Markdown can blog & collabration
+- [Jitaku](https://jitaku.io/) : Jitaku is a simple yet powerful markdown notebook.
+
 
 
 ## 软件
 - ** All-Platform **
   + [MarkRight](https://github.com/dvcrn/markright) : ➡ Electron powered markdown editor with live preview
   + [Markdown Plus](https://tylingsoft.com/mdp) : A markdown editor with extra features.
+  + [Typora](http://www.typora.io/)
 - **Windows**
     - [MarkdownPad][18]
     - [MdCharm][19]

@@ -146,6 +146,7 @@
 - [Arciform](https://www.behance.net/gallery/30453085/Arciform-Free-Typeface)
 - [Get the Font](http://www.getthefont.com/) : search & download Font form GitHub
 - [Google Roboto & Noto fonts](https://www.google.com/design/spec/resources/roboto-noto-fonts.html) : The latest version of Roboto is designed for both mobile and web usage.
+- [Font Squirrel](http://www.fontsquirrel.com/)
 
 
 #### Programming Font

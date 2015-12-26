@@ -12,6 +12,9 @@
 - [Zulip](https://www.zulip.org/) : Powerful open source group chat
 - [Phabricator](http://phabricator.org/) : Phabricator, an open source, software development platform
 - [RocketChat](https://rocket.chat/) : RocketChat is a polished, extensible Slack alternative. It supports video and audio conferencing (which Slack lacks), link previews and file sharing, and has native clients for Windows, OS X, Linux, Android and iOS.
+- [Open Project](https://www.openproject.org/) : OpenProject is free and open source software for project management with a wide set of features and plugins and an active international community.
+
+
 
 
 ## RSS
@@ -23,6 +26,9 @@
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki#) : DokuWiki is a simple to use and highly versatile Open Source wiki software that doesn't require a database. It is loved by users for its clean and readable syntax. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in access controls and authentication connectors make DokuWiki especially useful in the enterprise context and the large number of plugins contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 - [Harp](http://harpjs.com/) : Static Site Server/Generator with built-in preprocessing
 - [Fenix](http://fenixwebserver.com/) : 使用 Node.js 开发的静态资源服务器 Fenix 
+- [lektor](https://www.getlektor.com/) : a flexible and powerful static content management system for building complex and beautiful websites out of flat files — for people who do not want to make a compromise between a CMS and a static blog engine.
+
+
 
 
  

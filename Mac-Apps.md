@@ -4,6 +4,7 @@
 - [Homebrew](http://brew.sh/):The missing package manager for OS X
     + [Autojump](https://github.com/wting/autojump) : autojump is a faster way to navigate your filesystem. It works by maintaining a database of the directories you use the most from the command line.
     + [ncdu](http://dev.yorhel.nl/ncdu) : Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire gaphical setup available, but it is a useful tool even on regular desktop systems. Ncdu aims to be fast, simple and easy to use, and should be able to run in any minimal POSIX-like environment with ncurses installed.([ohmu](https://github.com/paul-nechifor/ohmu))
+    + [tldr](https://github.com/tldr-pages/tldr) : Simplified and community-driven man pages
 - [Homebrew Cask](http://caskroom.io/):Homebrew Cask extends Homebrew and brings its elegance, simplicity, and speed to OS X applications and large binaries alike.It only takes 1 line in your shell to reach 2100 Casks maintained by 1000 contributors.
     + [commander-one](http://mac.eltima.com/file-manager.html)
     + [raindrop](https://raindrop.io/) : 从网站和应用程序上截取文章、照片、视频和网页。
@@ -64,6 +65,8 @@
 - [Dash](https://kapeli.com/dash) : Dash gives your Mac instant offline access to 150+ API documentation sets.
 - [iTerms](http://www.iterm2.com/) : iTerm2 is a replacement for Terminal and the successor to iTerm. It works on Macs with OS 10.5 (Leopard) or newer. iTerm2 brings the terminal into the modern age with features you never knew you always wanted.
     + [iTerm2 Material Design](https://github.com/MartinSeeler/iterm2-material-colors) : A color scheme for iTerm2 based on Google's Material Design Color Palette
+- [Dracula Theme](http://zenorocha.github.io/dracula-theme/) : A dark theme for Atom, Alfred, Emacs, iTerm, Slack, Sublime Text, TextMate, Terminal.app, Vim, Xcode, Zsh.
+
 
 
 ## 编辑器
