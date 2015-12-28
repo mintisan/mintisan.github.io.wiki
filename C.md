@@ -9,7 +9,10 @@
 - [8cc C Compiler](https://github.com/rui314/8cc) : 8cc is a compiler for the C programming language. It's intended to support all C11 language features while keeping the code as small and simple as possible.
 
 
+## Rules & Recommendations
 
+- [SEI CERT C Coding Standard](https://www.securecoding.cert.org/confluence/display/c/SEI+CERT+C+Coding+Standard)
+- [MISRA-C:2012](http://www.misra.org.uk/MC2012/)
 
 ## Library
 - [C Reference](http://en.cppreference.com/w/c)
@@ -41,3 +44,21 @@
 - [Objekt-orientierte Programmierung mit ANSI-C](https://www.cs.rit.edu/~ats/books/ooc.pdf)
 - [Embedded OOC Series](http://www.embedded.com/collections/4397931/Object-oriented-C)
 - [Object-Oriented Programming In C](http://www.drdobbs.com/object-oriented-programming-in-c/184402190)
+
+## Coroutine
+
+- [Coroutines in C](http://www.chiark.greenend.org.uk/~sgtatham/coroutines.html)
+- [Coroutines in one page of C](http://www.embeddedrelated.com/showarticle/455.php) : A coroutine is a function that you can jump back into after returning from it - and it remembers where it was in the code, and all the variables.
+- [Coroutines in less than 20 lines of standard C - Tony Finch](http://fanf.livejournal.com/105413.html)
+- [C COROUTINES: NO ASSEMBLY (BAD PUN) REQUIRED](http://nexus.zteo.com/blog/c-coroutines-no-assembly-bad-pun-required/)
+- [Simon Tatham/Tom Duff style coroutines](https://gist.github.com/laindir/6369535)
+
+
+## Malloc
+
+- [A Malloc Tutorial](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
+
+
+
+
+

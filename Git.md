@@ -24,6 +24,7 @@ http://git-scm.com/
 - [Git Rocks](http://git.rocks/getting-started)
 - [Pro Git教程系列](http://acoder.cc/git.html)
 - [GitHub&Git入门基础](http://www.nowcoder.com/courses/2) : GitHub官方视频教程
+- [Git CheetSheet](http://www.ndpsoftware.com/git-cheatsheet.html)
 
 ## 增强
 - [Git Colony](https://www.gitcolony.com/) : THE NEXT GENERATION OF PULL REQUESTS With the most advanced peer code review tool out there.

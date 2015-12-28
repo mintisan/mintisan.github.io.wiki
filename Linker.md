@@ -5,10 +5,13 @@
 - [Linker Scripts](http://www.delorie.com/gnu/docs/binutils/ld_6.html)
 - [The GNU linker](http://www.math.utah.edu/docs/info/ld_toc.html)
 - [Beginner's Guide to Linkers](http://www.lurklurk.org/linkers/linkers.html)
+- [A ToC of the 20 part linker essay](http://lwn.net/Articles/276782/)
+- [Day 40: 12 things I learned today about linkers.](http://jvns.ca/blog/2013/12/10/day-40-12-things-i-learned-today-about-linkers/)
 
 
 ## 课程
 - [**Embedded Programming with the GNU Tool Chain**](http://www.bravegnu.org/gnu-eprog/) : Qeme & ARM Cortx-M3
+- [Compilers by Alex Aiken](https://class.coursera.org/compilers/lecture/preview)
 
 ## 书籍
 - [Linkers and Loaders](http://www.iecc.com/linker/)

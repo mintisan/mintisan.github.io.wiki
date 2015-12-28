@@ -61,17 +61,27 @@
 ## Wiki
 - [成功大學資訊工程系(所) Wiki 系統](http://wiki.csie.ncku.edu.tw/)
 - [eLinux](http://elinux.org/Main_Page)
+- [rusEfi](http://rusefi.com/wiki/index.php?title=Main_Page) : an GPL open source DIY ECU
 
 ## 门户
 - [EDN](http://www.edn.com/)
 - [Embedded](http://www.embedded.com/)
 - [Embedded Related](http://www.embeddedrelated.com/)
 - [DDPGuru](http://www.dspguru.com/) : dspGuru provides a wide variety of DSP information to help you master the complex domain of Digital Signal Processing
+- [EETimes](http://www.eetimes.com/)
 
 ## 数据手册
-
+- [DatasheetLib](http://www.datasheetlib.com/) : A Massive Library To Find & Download Any Datasheets
+- [Datasheet](http://www.datasheet.net/) : View, snip, annotate and share information from millions of datasheets with engineers around the world.
 - [Data Sheet Archive](http://www.datasheetarchive.com/)
 - [Datasheet](http://www.datasheets.com/search/index.jsp)
+
+## 课程
+
+- [Embedded Systems - Shape The World](https://www.edx.org/course/embedded-systems-shape-world-utaustinx-ut-6-03x#!) : Build real-world embedded solutions using a bottom-up approach from simple to complex in this hands-on, lab-based course.
+- [Embedded Systems - Shape The World](http://users.ece.utexas.edu/~valvano/Volume1/E-Book/)
+- [FearOfPhysics.com](http://fearofphysics.com/Electronics/) : A free online electronics course
+
 
 
 ## 博客
@@ -85,7 +95,6 @@
 - [Hackday](http://hackaday.com/) : Hackaday serves up Fresh Hacks Every Day from around the Internet. Our playful posts are the gold-standard in entertainment for engineers and engineering enthusiasts.
 
 
-
 ## 大牛
 
 - [何小庆](http://weibo.com/allanhe) : 实时操作系统专家
@@ -96,8 +105,16 @@
 - [Electronics and You](http://www.electronicsandyou.com/index.html)
 - [Electronics Tutorials](http://www.electronics-tutorials.ws/)
 - [**Sparkfun Tutorial**](https://learn.sparkfun.com/tutorials)：商店，论坛，教程于一体，非常赞的模式
+- [Embed Journal](http://embedjournal.com/)
 - [Feabhas](https://www.feabhas.com/) ：有一些关于嵌入式的课程，不过需要收费
 
-## 标准
+## Simulator
 
-- [MISRA](http://www.misra.org.uk/MISRAHome/tabid/55/Default.aspx) : 为汽车行业的软件定义 C 语言规范;
+- [ASM80](http://www.asm80.com/) : ASM80 is an online IDE to code in 8bit microprocessors assembler (8080, 8085..). It has a compiler and a debugger built-in.
+- [Assembler Simulator](http://schweigi.github.io/assembler-simulator/) : Simple 8-bit Assembler Simulator
+
+
+
+
+
+
