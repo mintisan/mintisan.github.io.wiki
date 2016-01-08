@@ -5,6 +5,7 @@
 
 ## 插件
 - https://packagecontrol.io
+- https://rrrepo.co/repo/SublimeText
 
 
 ## 教程

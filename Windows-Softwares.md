@@ -1,4 +1,9 @@
 
+# 包管理工具
+- [Scoop](http://scoop.sh/) : A command-line installer for Windows
+- [Chocolatey Gallery](https://chocolatey.org/) : Chocolatey NuGet is a Machine Package Manager, somewhat like apt-get, but built with Windows in mind.
+
+
 
 ## 系统管理
 - [Clover](http://cn.ejie.me/) : 给资源管理器加上类似Chrome的标签
@@ -58,7 +63,6 @@
 - [Foobar2000](http://www.foobar2000.org/)
 
 ## 下载网站
-- [Chocolatey](https://chocolatey.org/)
 - [小众软件](http://www.appinn.com/)
 - [软件小品](http://www.appcheers.com/)
 - [软件盒子](http://www.itopdog.cn/index.php)

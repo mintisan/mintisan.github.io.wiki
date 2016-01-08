@@ -5,6 +5,7 @@
 - http://www.1ke.co/
 - [Thimble](https://thimble.mozilla.org/) : Thimble is an online code editor that makes it easy to create and publish your own web pages while learning HTML, CSS & JavaScript.
 - [Full Stack Web School](https://makerscabin.com/web) : Ready to become a full stack web developer?
+- [菜鸟笔记](http://www.runoob.com/)
 
 
 
@@ -16,6 +17,8 @@
 - [Protein](http://theprotein.io/) : New front-end development workflow
 - [HTML Color Codes](http://htmlcolorcodes.com/)
 - [工具集](http://www.awesomes.cn/)
+- [Syte](http://www.syte.io/) : Web authoring for the 21st century.
+
 
 
 ## JS库

@@ -1,0 +1,24 @@
+
+> Bitcoin is an experimental new digital currency that enables instant payments to anyone, anywhere in the world. Bitcoin uses peer-to-peer technology to operate with no central authority: managing transactions and issuing money are carried out collectively by the network. Bitcoin Core is the name of open source software which enables the use of this currency.
+
+
+
+## Some
+- [Bitcoin.org](https://bitcoin.org/en/)
+- [Bitcoin.com](https://www.bitcoin.com/)
+- [Bitcoin Wikipedia](https://www.wikiwand.com/en/Bitcoin)
+- [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page)
+- [WeUseCoins.com](https://www.weusecoins.com/)
+- [History of Bitcoin](http://historyofbitcoin.org/)
+
+## Community
+- [Bitcoin Reddit](https://www.reddit.com/r/Bitcoin/)
+
+
+## Tutorial
+- [What is Bitcoin?](http://www.coindesk.com/information/what-is-bitcoin/)
+
+
+## Book
+- [Mastering Bitcoin](https://www.bitcoinbook.info/)
+- [Bitcoin for Befuddled](http://www.befuddled.org/)

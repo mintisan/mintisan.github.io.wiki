@@ -5,6 +5,7 @@
     + [Autojump](https://github.com/wting/autojump) : autojump is a faster way to navigate your filesystem. It works by maintaining a database of the directories you use the most from the command line.
     + [ncdu](http://dev.yorhel.nl/ncdu) : Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire gaphical setup available, but it is a useful tool even on regular desktop systems. Ncdu aims to be fast, simple and easy to use, and should be able to run in any minimal POSIX-like environment with ncurses installed.([ohmu](https://github.com/paul-nechifor/ohmu))
     + [tldr](https://github.com/tldr-pages/tldr) : Simplified and community-driven man pages
+    + [treem]
 - [Homebrew Cask](http://caskroom.io/):Homebrew Cask extends Homebrew and brings its elegance, simplicity, and speed to OS X applications and large binaries alike.It only takes 1 line in your shell to reach 2100 Casks maintained by 1000 contributors.
     + [commander-one](http://mac.eltima.com/file-manager.html)
     + [raindrop](https://raindrop.io/) : 从网站和应用程序上截取文章、照片、视频和网页。
@@ -27,6 +28,10 @@
     + [virtualbox]()
     + [syncthing](https://syncthing.net/) : Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
     + [BitTorrent Sync](https://www.getsync.com/) : Fast, simple, and secure file syncing for IT and individuals.
+    + [OpenEmu](http://openemu.org/) : OpenEmu is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (we call them 'cores'). Currently, the following open source emulation projects are used to power OpenEmu:
+    + [mpv](https://mpv.io/) : a free, open source, and cross-platform media player
+
+
 
 
 

@@ -27,3 +27,5 @@
 
 ## 推荐
 - [Good Reads](http://www.goodreads.com/)
+- [书单](http://shudan.moadd.com/)：收录推荐全球优质书单
+

@@ -9,8 +9,14 @@
 - [CVMaker](http://cvmkr.com/)
 - [About Me](https://about.me/)
 - [MakerSlate](https://makerslate.io/) : A better résumé for developers and designers. Showcase your work, demonstrate your skills, and keep a nicely organized log of your projects.
+- [MY GITHUB RÉSUMÉ](http://resume.github.io/)
 
 
 
 ## 本地
 - [MarkDown Resume](https://github.com/there4/markdown-resume)
+- [HackMyResume](http://please.hackmyresume.com/)
+
+
+## 模版
+- [ResumeSample](https://github.com/geekcompany/ResumeSample)

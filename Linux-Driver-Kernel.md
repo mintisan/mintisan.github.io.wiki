@@ -48,6 +48,9 @@
 - [Linux device driver design](http://www.embedded.com/design/mcus-processors-and-socs/4006640/Linux-device-driver-design)
 - [Understanding Modern Device Drivers](http://pages.cs.wisc.edu/~kadav/study/study.pdf)
 - [Linux Kernel and Driver Development Training](http://free-electrons.com/doc/training/linux-kernel/)
+- [Linux Kernel Newbies](http://kernelnewbies.org/Linux_Kernel_Newbies) : Kernelnewbies is a community of aspiring Linux kernel developers who work to improve their Kernels and more experienced developers willing to share their knowledge.
+
+
 
 ## 代码
 - [linux 2.6.11.12代码注释](https://code.csdn.net/chenyu105/linux_kernel_2-6-11-12_comment) : linux 2.6.11.12代码注释。 请结合《深入理解LINUX内核第三版》、《深入理解LINUX网络内幕》、《深入理解LINUX虚拟内存管理》、存储、协议栈相关书籍阅读。

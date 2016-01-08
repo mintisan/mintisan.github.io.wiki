@@ -1,5 +1,6 @@
 
 ## 集合
+- [YunGost](https://yunohost.org/#/) : YunoHost is a server operating system aiming to make self-hosting accessible to everyone.
 - [Selfhosting](https://github.com/Kickball/awesome-selfhosted) : Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers. This is a list of Free Software network services and web applications which can be hosted locally.
 - [Reddit](https://www.reddit.com/r/selfhosted)
 
@@ -27,7 +28,7 @@
 - [Harp](http://harpjs.com/) : Static Site Server/Generator with built-in preprocessing
 - [Fenix](http://fenixwebserver.com/) : 使用 Node.js 开发的静态资源服务器 Fenix 
 - [lektor](https://www.getlektor.com/) : a flexible and powerful static content management system for building complex and beautiful websites out of flat files — for people who do not want to make a compromise between a CMS and a static blog engine.
-
+- [Trunk](https://github.com/timdavies/trunk) : a simple, web-based notes app that stores notes as Markdown.
 
 
 
@@ -45,12 +46,14 @@
 
 
 ## Git
-- Gogs
-- Gerrit
+- [Gogs](https://github.com/gogits/gogs) : Gogs (Go Git Service) is a painless self-hosted Git service.
+- [Gerrit](https://www.gerritcodereview.com/) : Gerrit provides web based code review and repository management for the Git version control system.
 - [Gitlab](https://about.gitlab.com/) : GitLab is great for self-hosting both public and private Git projects. It has a robust permission system, supports merge requests, works well with continuous integration servers, and includes a per-project wiki and issue tracker. It's not as social as GitHub, but it's just as powerful. Tiny Tiny RSS (above) is hosted on GitLab.
+- [GitBucket](https://github.com/gitbucket/gitbucket) : A GitHub clone powered by Scala which has easy installation and high extensibilityg
 
 
 
 ## Wiki
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)
 - [MDWiki](https://github.com/Dynalon/mdwiki/)
+- [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.

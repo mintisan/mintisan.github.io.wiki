@@ -39,6 +39,7 @@
 - [jaymo](http://300ui.jaymo.me/) : 300 UI Designs in 300 Days
 - [InspiriZone](http://inspirizone.com/)：看尽世界上好看的网站
 - [App Animations](http://www.appanimations.com/) : a collection of iOS animations to inspire your next project.
+- [Google Cultural Institute](https://www.google.com/culturalinstitute/project/art-project?hl=zh-cn)
 
 
 
@@ -88,6 +89,8 @@
 - [Bar Images](http://barnimages.com/) : Barn Images offers you a collection of free high-resolution non-stock photography.
 - [Stock Up](http://www.sitebuilderreport.com/stock-up)
 - [Free Image](http://cn.freeimages.com/)
+- [OSM2VECTORTILES](http://osm2vectortiles.org/) : Free Vector Tiles from OpenStreetMap
+
 
 
 ### Logo
@@ -122,6 +125,9 @@
 - [UIReady](https://uiready.io/) : Ready to use ui resources like templates
 - [StudioLayers](http://www.studiolayers.com/) : 1000s of free vectors
 - [Slice Berry](http://sliceberry.com/product/uicons/)
+- [Logo Dust](http://logodust.com/) : Free Logo Designs For Your Projects, Added Every Week
+- [icons8](https://icons8.com/) : 19,000 free flat icons
+
 
 
 
@@ -180,6 +186,7 @@
 - []Color Tab(http://colorhunt.co/tab/)
 - [Kromatic](http://kromatic.thoughtbot.com/) : A standalone Mac utility that helps you come up with names for the colors you use in your design and development projects using the built-in OS X color picker.
 - [Pltts](http://pltts.me/)
+- [colorfavs](http://www.colorfavs.com/) : Create a Palette from an Image
 
 
 

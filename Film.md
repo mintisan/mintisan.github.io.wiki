@@ -44,6 +44,7 @@
 - [字幕库](http://www.zimuku.net/)
 - [Fix字幕侠](http://www.fixsub.com/)
 - [MAET字幕组]
+- [第三楼字幕网](http://www.disanlou.org/)
 
 ## 搜索
 - [酷鸦影视搜索](http://k5ya.com/)
@@ -69,8 +70,9 @@
 - [BT btT](http://www.btbbt.cc/)
 
 ## 美剧
-- [字幕组](http://www.zimuku.net/)
+- [字幕库](http://www.zimuku.net/)
 - [天天美剧](http://cn163.net/)
+- [炒饭追剧](http://www.chaofan86.com/)
 
 
 ## 资讯

@@ -22,6 +22,7 @@
 - [老王Python](http://www.cnpythoner.com/)
 - [W3CSchool Python](http://www.w3cschool.cc/python/python-tutorial.html)
 - [Learning Django web development](http://ratancs.github.io/learning-django-web-development/)
+- [Python Programming for the Humanities: An interactive tutorial](http://fbkarsdorp.github.io/python-course/)
 
 
 ## 在线
@@ -102,6 +103,7 @@
 
 
 ## 开发环境
+- [ANACONDA](https://www.continuum.io/) : Modern open source analytics platform powered by Python
 - [IntegratedDevelopmentEnvironments - Python Wiki](https://wiki.python.org/moin/IntegratedDevelopmentEnvironments)
 - [Python(x,y)](http://code.google.com/p/pythonxy/)
 - [PyCharm][51]
@@ -113,6 +115,7 @@
 - [PortablePython](http://portablepython.com/)
 - [Aptana](http://www.aptana.com/)
 - [bPython](https://github.com/bpython/bpython) : A fancy curses interface to the Python interactive interpreter
+- [Rodeo](https://www.yhat.com/products/rodeo) : an IDE for data science
 
 下面是来自StackOverFlow的[终结贴](http://stackoverflow.com/questions/81584/what-ide-to-use-for-python)
 
