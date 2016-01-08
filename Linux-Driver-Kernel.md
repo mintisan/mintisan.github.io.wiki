@@ -35,6 +35,7 @@
 - [Linux内核学习和研究及嵌入式(ARM)学习和研究的开放文档](http://lli_njupt.0fees.net/)
 - [朱毛毛的博客](http://zhuqingcode.github.io/)
 - [Eudyptula Challenge](http://eudyptula-challenge.org/) : The Eudyptula Challenge is a series of programming exercises for the Linux kernel, that start from a very basic "Hello world" kernel module, moving on up in complexity to getting patches accepted into the main Linux kernel source tree.
+- [Make Linux : Embedded Linux Software, Device Drivers](http://www.makelinux.net/)
 
 
 ## 教程
@@ -55,6 +56,7 @@
 ## 代码
 - [linux 2.6.11.12代码注释](https://code.csdn.net/chenyu105/linux_kernel_2-6-11-12_comment) : linux 2.6.11.12代码注释。 请结合《深入理解LINUX内核第三版》、《深入理解LINUX网络内幕》、《深入理解LINUX虚拟内存管理》、存储、协议栈相关书籍阅读。
 - [linux-4.3.0代码注释](https://code.csdn.net/xiebaoyou/linux-4-3-0-comment/tree/master/)
+- [Interactive map of Linux kernel](http://www.makelinux.net/kernel_map/)
 
 
 
