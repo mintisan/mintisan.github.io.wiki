@@ -22,6 +22,7 @@
 
 ## 博客
 - [SaltTiger](http://www.salttiger.com/)
+- [ShareVip](http://sharevip.org/)
 - [计算机书籍控](http://bestcbooks.com/)
 - [找资源](http://zhaoziyuan.com/)
 
