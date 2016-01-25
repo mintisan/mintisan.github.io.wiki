@@ -8,10 +8,16 @@
 - https://rrrepo.co/repo/SublimeText
 
 ### Enhanced
+- ConvertToUTF8
+- Terminal
 - SidebarEnhancement
 - WordCount
 - Compare Side-By-Side
+- Trailing Spaces
+
+### Git
 - Git
+- GitGutter
 
 ### C & ASM
 - Alignment
@@ -23,6 +29,7 @@
 - ARM Assembly
 - CoolFormat
 - SublimeAStyleFormatter
+- ALL Autocomplete
 
 
 ### Python
