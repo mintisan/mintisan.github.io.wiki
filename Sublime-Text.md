@@ -45,6 +45,13 @@
 - OmniMarkupPreviewer
 - Table Editor
 
+### Theme
+
+- Tomorrow Color Theme
+- Theme Nexus
+- Theme - Soda
+- Themr
+
 ## 教程
 - [Sublime Text 全程指南][1]
 - [Sublime Text 2 入门及技巧][2]
