@@ -30,12 +30,16 @@
     + [BitTorrent Sync](https://www.getsync.com/) : Fast, simple, and secure file syncing for IT and individuals.
     + [OpenEmu](http://openemu.org/) : OpenEmu is modular, and thanks to the work of other great open source projects, it can emulate a wide variety of video game systems (we call them 'cores'). Currently, the following open source emulation projects are used to power OpenEmu:
     + [mpv](https://mpv.io/) : a free, open source, and cross-platform media player
+    + [gitx](http://rowanj.github.io/gitx/) : GitX-dev is a fork (variant) of GitX, a long-defunct GUI for the git version-control system. It has been maintained and enhanced with productivity and friendliness oriented changes, with effort focused on making a first-class, maintainable tool for today's active developers.
+
+
 
 
 
 
 
 ## 下载
+- [MacAppStore.net](http://www.macappstore.net/)
 - [CNET Mac](http://download.cnet.com/mac/)
 - [异次元软件Mac](http://www.iplaysoft.com/os/mac-platform)
 - [反斗限免](http://free.apprcn.com/category/mac/)
@@ -87,6 +91,7 @@
 
 ## Mail
 - [Nylas N1](https://nylas.com/N1/) : N1 is an open-source mail client built on the modern web with Electron, React, and Flux. It is designed to be extensible, so it's easy to create new experiences and workflows around email. N1 is built on the Nylas Sync Engine which is also open source free software.
+- [CloudMagic](https://cloudmagic.com/) : simple, beautiful & blazing fast!
 - Foxmail
 - Outlook
 

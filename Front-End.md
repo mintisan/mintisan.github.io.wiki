@@ -18,6 +18,8 @@
 - [HTML Color Codes](http://htmlcolorcodes.com/)
 - [工具集](http://www.awesomes.cn/)
 - [Syte](http://www.syte.io/) : Web authoring for the 21st century.
+- [Unique gradient generator](http://gradient.quasi.ink/) : This tool helps you to generate beautiful blurry background images that you can use in any project. It doesn't use CSS3 gradients, but a rather unique approach. It takes a stock image, extracts a very small area (sample area) and scales it up to 100%. The browser's image smoothing algorithm takes care of the rest.
+
 
 
 

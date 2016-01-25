@@ -18,6 +18,7 @@
 ## 社区
 - [UI 中国](http://www.ui.cn/)
 - http://www.uisdc.com/
+- http://www.ui100day.com/
 
 ## 灵感
 
@@ -40,17 +41,15 @@
 - [InspiriZone](http://inspirizone.com/)：看尽世界上好看的网站
 - [App Animations](http://www.appanimations.com/) : a collection of iOS animations to inspire your next project.
 - [Google Cultural Institute](https://www.google.com/culturalinstitute/project/art-project?hl=zh-cn)
+- [Theme.Cards](http://www.theme.cards/) : Explore the best free themes
+
+
 
 
 
 ## 辅助工具
 - [PP鸭](http://ppduck.com/)
 - [Folio](http://folioformac.com/) : Simple version control for Designers
-
-
-## Sketch
-- [Sketch Repo](http://sketchrepo.com/) : Sketch Repo is a great place to discover Sketch App resources for your next design project.
-- [Sketch News](http://sketchnews.co/) : YOUR DAILY SKETCH
 
 
 
@@ -65,6 +64,8 @@
 - [Rain Drop](https://raindrop.io/) : 你喜爱的网站，触手可及
 - [Web Design Stash](http://www.webdesignstash.com/)
 - [Pixe Den](http://www.pixeden.com/) : Pixeden is hard at work providing quality web resources.
+- [Hacking UI](http://hackingui.com/best-design-resources/)
+- [SlugBay](https://www.slugbay.com/#!/home) : WHERE DEVELOPERS FIND THE BEST RESOURCES
 
 
 
@@ -90,6 +91,8 @@
 - [Stock Up](http://www.sitebuilderreport.com/stock-up)
 - [Free Image](http://cn.freeimages.com/)
 - [OSM2VECTORTILES](http://osm2vectortiles.org/) : Free Vector Tiles from OpenStreetMap
+- [ImageFinder](http://imagefinder.co/) : High-Quality Free Stock Images
+
 
 
 

@@ -59,6 +59,7 @@ http://www.vim.org/
 - [池建强的Vim博客](http://www.cnblogs.com/chijianqiang/category/424368.html)
 - [把VIM打造成一个真正的IDE](http://www.vimer.cn/2009/10/%E6%8A%8Avim%E6%89%93%E9%80%A0%E6%88%90%E4%B8%80%E4%B8%AA%E7%9C%9F%E6%AD%A3%E7%9A%84ide1.html)
 - [从 Vim 与 IDE 的讨论说起](https://github.com/lifesinger/lifesinger.github.com/issues/104)
+- [Vim Tutorial](http://www.openvim.com/tutorial.html)
 
 ## 快捷键
 - [Vim Cheat Sheet](http://michael.peopleofhonoronly.com/vim/)

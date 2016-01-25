@@ -13,7 +13,7 @@
 
 ## Community
 - [Bitcoin Reddit](https://www.reddit.com/r/Bitcoin/)
-
+- [Bitcoin Magazine](https://bitcoinmagazine.com/)
 
 ## Tutorial
 - [What is Bitcoin?](http://www.coindesk.com/information/what-is-bitcoin/)

@@ -37,6 +37,7 @@
 - [Ampache](http://ampache.org/) : A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
 - [Kodi](http://kodi.tv/) : Kodi® (formerly known as XBMC™) is an award-winning free and open source (GPL) software media center for playing videos, music, pictures, games, and more. Kodi runs on Linux, OS X, Windows, iOS, and Android, featuring a 10-foot user interface for use with televisions and remote controls. It allows users to play and view most videos, music, podcasts, and other digital media files from local and network storage media and the internet. Our forums and Wiki are bursting with knowledge and help for the new user right up to the application developer. We also have helpful Facebook, Google+, Twitter and Youtube pages.
 - [koel](http://koel.phanan.net/) : A personal music streaming server that works.
+- [Restreamer](https://datarhei.github.io/restreamer/) : Live video streaming on your website without streaming providers
 
 
 

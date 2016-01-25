@@ -30,6 +30,9 @@
 - [Classeur](https://classeur.io/):Markdown can blog & collabration
 - [Jitaku](https://jitaku.io/) : Jitaku is a simple yet powerful markdown notebook.
 - [Mesh Notes](http://meshnotes.com/)
+- [Madoko](https://www.madoko.net/) : Madoko is a fast markdown processor for writing professional articles, books, manuals, webpages and presentations, with a focus on simplicity and plain text readability.
+
+
 
 
 
@@ -45,6 +48,7 @@
     - [Haroopad][21]
     - [CuteMarkEd][22]
     - [Miu][23]
+    - [MarkdownMate](http://www.markdownmate.cn/)
 - **Linux**
     - [Haroopad][24]
     - [ReText][25]

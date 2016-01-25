@@ -24,4 +24,7 @@ a secure tunnel directly to your computer.
 - http://openemu.org/
 - www.wikiwand.com
 - https://saola.in/
+- https://ipinfo.io/
+- https://ossnews.net/
+- https://www.ethereum.org/
 

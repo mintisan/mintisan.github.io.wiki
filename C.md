@@ -13,12 +13,15 @@
 
 - [SEI CERT C Coding Standard](https://www.securecoding.cert.org/confluence/display/c/SEI+CERT+C+Coding+Standard)
 - [MISRA-C:2012](http://www.misra.org.uk/MC2012/)
+- [Frama-C](http://frama-c.com/index.html) : Frama-C is a suite of tools dedicated to the analysis of the source code of software written in C.
+
 
 ## Library
+- [A list of open source C libraries](http://en.cppreference.com/w/c/links/libs)
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
 - [Libmill](http://libmill.org/index.html) : Go-style concurrency in C
-
+- [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
 
 
 ## Faq
@@ -53,6 +56,8 @@
 - [Coroutines in less than 20 lines of standard C - Tony Finch](http://fanf.livejournal.com/105413.html)
 - [C COROUTINES: NO ASSEMBLY (BAD PUN) REQUIRED](http://nexus.zteo.com/blog/c-coroutines-no-assembly-bad-pun-required/)
 - [Simon Tatham/Tom Duff style coroutines](https://gist.github.com/laindir/6369535)
+- [libconcurrent](https://github.com/sharow/libconcurrent) : Concurrent Programming Library (Coroutine) for C
+
 
 
 ## Malloc
