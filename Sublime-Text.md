@@ -7,6 +7,36 @@
 - https://packagecontrol.io
 - https://rrrepo.co/repo/SublimeText
 
+### Enhanced
+- SidebarEnhancement
+- WordCount
+- Compare Side-By-Side
+- Git
+
+### C & ASM
+- Alignment
+- BracketHighlighter
+- C Improved
+- codelf
+- DocBlockr
+- Hexviewer
+- ARM Assembly
+- CoolFormat
+- SublimeAStyleFormatter
+
+
+### Python
+- Anaconda
+- Python Improved
+- SublimeREPL
+
+
+### Markdown
+- Markdown Extended & Monokai Extended
+- Markdown Preview
+- MarkdownEditing
+- OmniMarkupPreviewer
+- Table Editor
 
 ## 教程
 - [Sublime Text 全程指南][1]
