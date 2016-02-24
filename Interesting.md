@@ -27,4 +27,10 @@ a secure tunnel directly to your computer.
 - https://ipinfo.io/
 - https://ossnews.net/
 - https://www.ethereum.org/
+- https://si.gnatu.re/
+- [Film Making Stack](http://www.filmmakingstack.com) : A curated directory of filmmaking resources & tools
+- [Animated math](http://www.3blue1brown.com/πm)
+- http://www.memect.com/
+- https://apkpure.com/
+
 

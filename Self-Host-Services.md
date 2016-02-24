@@ -29,6 +29,7 @@
 - [Fenix](http://fenixwebserver.com/) : 使用 Node.js 开发的静态资源服务器 Fenix 
 - [lektor](https://www.getlektor.com/) : a flexible and powerful static content management system for building complex and beautiful websites out of flat files — for people who do not want to make a compromise between a CMS and a static blog engine.
 - [Trunk](https://github.com/timdavies/trunk) : a simple, web-based notes app that stores notes as Markdown.
+- [Hackathon Starter](https://github.com/sahat/hackathon-starter) : A boilerplate for Node.js web applications.
 
 
 

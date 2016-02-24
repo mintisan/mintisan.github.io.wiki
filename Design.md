@@ -42,7 +42,10 @@
 - [App Animations](http://www.appanimations.com/) : a collection of iOS animations to inspire your next project.
 - [Google Cultural Institute](https://www.google.com/culturalinstitute/project/art-project?hl=zh-cn)
 - [Theme.Cards](http://www.theme.cards/) : Explore the best free themes
-
+- [Pixel Union](https://www.pixelunion.net/) : Beautiful themes for your growing brand
+- [UX Timeline](http://uxtimeline.com/)
+- [UI Patterns](http://uipatterns.io/)
+- [Collect UI](http://collectui.com/)
 
 
 
@@ -92,13 +95,17 @@
 - [Free Image](http://cn.freeimages.com/)
 - [OSM2VECTORTILES](http://osm2vectortiles.org/) : Free Vector Tiles from OpenStreetMap
 - [ImageFinder](http://imagefinder.co/) : High-Quality Free Stock Images
-
-
+- Finda Photo[](http://finda.photo/) : Search through thousands of free (CC0 licensed) stock photos
+- [千图网](http://www.58pic.com/)：专业免费素材网站
+- [摄图网](http://699pic.com/index/invite/from_83851)
+- [Rijks Studio](https://www.rijksmuseum.nl/en/rijksstudio)：荷兰博物馆高清图片
+- [泼辣有图](http://www.polayoutu.com/collections)：开源摄影
 
 
 ### Logo
 - [Logopond](http://logopond.com/)
 - [SVGPorn](http://svgporn.com/) : A collection of svg logos for developers.
+- [EasyLogo](http://www.easylogo.cn/)
 
 ### Icon
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
@@ -130,6 +137,7 @@
 - [Slice Berry](http://sliceberry.com/product/uicons/)
 - [Logo Dust](http://logodust.com/) : Free Logo Designs For Your Projects, Added Every Week
 - [icons8](https://icons8.com/) : 19,000 free flat icons
+- [Picons Socialí](https://picons.me/download-social.php) : One of the most popular social icon collections, downloaded over 300k times.
 
 
 
@@ -190,13 +198,14 @@
 - [Kromatic](http://kromatic.thoughtbot.com/) : A standalone Mac utility that helps you come up with names for the colors you use in your design and development projects using the built-in OS X color picker.
 - [Pltts](http://pltts.me/)
 - [colorfavs](http://www.colorfavs.com/) : Create a Palette from an Image
-
-
+- [LOL COLOR](http://www.lolcolors.com/) : Curated color palette inspiration.
+- [Tabiku](http://tabiku.com/)
 
 
 ### Layout
 - [Style Sheets](https://stylesheets.co/)
 - [Landing](http://www.landingfolio.com/) : The best landing page designs for your inspiration.
+- [quickMockup](http://jdittrich.github.io/quickMockup/)
 
 ## 教程
 

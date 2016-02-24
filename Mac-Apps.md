@@ -52,6 +52,7 @@
 - [MacGG](http://www.macgg.com/)
 - [七度苹果](http://www.7do.net/)
 - [Noizio]
+- [App4Mac](http://app4mac.net/) : 发现最好的
 
 
 ## 输入法

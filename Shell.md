@@ -10,7 +10,7 @@
 - [The Bash Guide](http://guide.bash.academy/)
 - [awesome-osx-command-line](https://github.com/herrbischoff/awesome-osx-command-line)
 - [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)
-
+- [Linux Command Shelf](http://www.linoxide.com/doc/linux_command_shelf_pdf_ver1_1.pdf)
 
 ##  集合
 - [Awesome Shell](https://github.com/alebcay/awesome-shell)
