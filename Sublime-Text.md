@@ -14,6 +14,8 @@
 - WordCount
 - Compare Side-By-Side
 - Trailing Spaces
+- Sublime Text Advanced CSV
+
 
 ### Git
 - Git

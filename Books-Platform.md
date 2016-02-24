@@ -16,6 +16,9 @@
 - [读远](http://readcolor.com/)
 - [看云](http://www.kancloud.cn/) ： 专注于文档在线创作、协作、分享和托管
 
+## 搜索
+
+- [Jiumo E-Book Search](http://www.jiumodiary.com/)
 
 ## 出版社
 - [Packt Pub](https://www.packtpub.com/)
