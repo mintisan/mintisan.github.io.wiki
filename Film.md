@@ -61,6 +61,7 @@
 - [Bit Snoop](http://bitsnoop.com/)
 - [Rarbg](http://rarbg.to/torrents.php)
 - [靠谱搜索](http://kaopu.so/)
+- [CiLiBaBa(原手撕包菜)](http://www.cilibaba.com/)
 
 ## 论坛
 - [HD Time](http://hdtime.org/)

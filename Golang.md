@@ -16,7 +16,7 @@
 - [Go Web基础](https://github.com/Unknwon/go-web-foundation)
 - [Go名库讲解](https://github.com/Unknwon/go-rock-libraries-showcases)
 - [Go入门指南](https://github.com/Unknwon/the-way-to-go_ZH_CN)
-
+- [Go by Example](https://gobyexample.com/)
 
 ## 博客
 - [Go语言学习园地博客](http://blog.studygolang.com/)

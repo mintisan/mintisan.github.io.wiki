@@ -5,6 +5,7 @@
 
 - [Sketch 中文网](http://www.sketchcn.com/)
 - [Sketch 中国社区](http://www.sketchchina.com/)
+- [Sketch App Rocks!](http://sketchapp.rocks/) : INDEX OF ALL AWESOME THINGS RELATED TO SKETCH
 
 
 ## 手册

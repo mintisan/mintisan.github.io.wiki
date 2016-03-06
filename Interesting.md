@@ -32,5 +32,7 @@ a secure tunnel directly to your computer.
 - [Animated math](http://www.3blue1brown.com/πm)
 - http://www.memect.com/
 - https://apkpure.com/
+- http://fabianburghardt.de/webolution/
+- http://www.reg007.com/ : 注册过哪些网站，一搜便知
 
 

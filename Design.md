@@ -14,6 +14,7 @@
 - https://dribbble.com/
 - http://designer.reeoo.com/
 - http://www.templateshock.com/
+- http://www.uigreat.com/
 
 ## 社区
 - [UI 中国](http://www.ui.cn/)
@@ -46,6 +47,8 @@
 - [UX Timeline](http://uxtimeline.com/)
 - [UI Patterns](http://uipatterns.io/)
 - [Collect UI](http://collectui.com/)
+- [Smart Mockup](http://smartmockups.com/) : 快速搭建原形宣传图片
+- [Re-Design](http://redsgn.co/)
 
 
 
@@ -106,6 +109,7 @@
 - [Logopond](http://logopond.com/)
 - [SVGPorn](http://svgporn.com/) : A collection of svg logos for developers.
 - [EasyLogo](http://www.easylogo.cn/)
+- [logo pond](https://logopond.com/)
 
 ### Icon
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
@@ -138,6 +142,7 @@
 - [Logo Dust](http://logodust.com/) : Free Logo Designs For Your Projects, Added Every Week
 - [icons8](https://icons8.com/) : 19,000 free flat icons
 - [Picons Socialí](https://picons.me/download-social.php) : One of the most popular social icon collections, downloaded over 300k times.
+- [365cons](http://www.365cons.com/) : A DAILY ICON DIARY
 
 
 
