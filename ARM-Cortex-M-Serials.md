@@ -27,7 +27,10 @@
 - Cortex-M0 Technical Reference Manual
 
 ### 书籍
+
 - ARM-Cortex M0 权威指南
+- [Discovering the STM32 Microcontroller](http://www.cs.indiana.edu/~geobrown/book.pdf)
+
 
 ### 开发版
 - Tiny M0
