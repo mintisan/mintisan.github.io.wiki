@@ -40,7 +40,10 @@ http://caffe.berkeleyvision.org/
 ## 课程
 - [MACHINE LEARNING CLASS](http://www.computervisiontalks.com/tag/machine-learning-class-10-701/)
 
-## 
+## 数据
+
+- [Open Data Inception](http://opendatainception.io/) : Open Data Inception - 1600+ Open Data Portals Around the World
+
 
 ## 
 

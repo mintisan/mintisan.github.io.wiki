@@ -28,6 +28,7 @@
 - [ShareVip](http://sharevip.org/)
 - [计算机书籍控](http://bestcbooks.com/)
 - [找资源](http://zhaoziyuan.com/)
+- [计算机电子书](http://it-ebooks.flygon.net/)
 
 ## 推荐
 - [Good Reads](http://www.goodreads.com/)

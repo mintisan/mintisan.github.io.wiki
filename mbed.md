@@ -8,6 +8,7 @@
 
 ## Tutorial
 - [ARM mbed handbook homepage](https://developer.mbed.org/handbook/Homepage)
+- [mBed学习指南](http://pan.baidu.com/share/link?shareid=2859694249&uk=3338899401)
 - [mbed 中国开发教程](http://mbed.smeshlink.com/cookbook)
 - [微雪社区mbed系列教程](http://www.waveshare.net/forum/article-17-1.html)
 - [ARM mbed Active Questions](https://developer.mbed.org/questions/)

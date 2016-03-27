@@ -34,5 +34,9 @@ a secure tunnel directly to your computer.
 - https://apkpure.com/
 - http://fabianburghardt.de/webolution/
 - http://www.reg007.com/ : 注册过哪些网站，一搜便知
+- http://gofuckingwork.com/
+- http://thegreatestgameyouwilleverplay.com/
+- http://www.talkingwiththepros.com/
+- [English Syntax Highlighter∏gf](https://english.edward.io/)
 
 

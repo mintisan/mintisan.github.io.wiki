@@ -26,6 +26,7 @@
 - [六维空间](http://www.liuweispace.com/)
 - [Kat](http://kat.cr/)
 - [百度云盘搬运工](http://www.baiduyunwangpan.com/)
+- [百度网盘搜索引擎](http://baiduyun.bme6.cn/)
 - [Simple CD](http://simplecd.me/)
 - [迅雷影视](http://www.xiamp4.com/)
 - [迅雷港](http://www.xunleigang.com/)
@@ -36,6 +37,8 @@
 - [被窝电影](http://www.beiwo.tv/)
 - [藏云阁](http://www.cangyunge.com/)
 - [下高清电影网](http://www.xiagaoqing.com/)
+- [btroom](http://www.btroom.com/)
+- [BT 淘淘](http://www.bttaotao.com/)
 
 ## 在线
 - [Popcorn Time](https://browserpopcorn.xyz/)

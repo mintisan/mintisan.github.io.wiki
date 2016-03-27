@@ -6,8 +6,8 @@
 - [UX Project Checklist](http://uxchecklist.github.io/)
 - [Learn Design Priciples](http://learndesignprinciples.com/) : Learn about design principles and see how they can be applied from architecture to product design.
 - [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources) : A collection of links for free stock photography, video and Illustration websites.
-
-
+- [admire.so](http://admire.so/)
+- [氢界面](http://uih2.com/)
 
 
 ## 作品
@@ -21,7 +21,7 @@
 - http://www.uisdc.com/
 - http://www.ui100day.com/
 
-## 灵感
+## Inspire
 
 - [Muzli](http://muz.li/) : Muzli is a new-tab chrome extension, it will replace your default tab, it will become your home page, so you don’t miss anything.
 - [TOPYS](http://www.topys.cn/)
@@ -49,6 +49,13 @@
 - [Collect UI](http://collectui.com/)
 - [Smart Mockup](http://smartmockups.com/) : 快速搭建原形宣传图片
 - [Re-Design](http://redsgn.co/)
+- [Pivle](http://pivle.com/) : Daily Tasty Graphic Resources Made With Love
+- [moudule](http://greatsimple.ru/module_01/) : construction set of 130+ high-quality ui components
+- [UI Design Archives](http://uidesignarchives.com/)
+- [App Ealing](http://app-ealing.com/) : Mobile UI animations found in the wild
+- [Fresh Design](http://freshdesign.io/)
+- [uplabs](http://www.uplabs.com/) : Daily UI Resources For Designers & Developers
+- [Collections](https://sketchfab.com/collections) : Explore collections of models
 
 
 
@@ -72,7 +79,7 @@
 - [Pixe Den](http://www.pixeden.com/) : Pixeden is hard at work providing quality web resources.
 - [Hacking UI](http://hackingui.com/best-design-resources/)
 - [SlugBay](https://www.slugbay.com/#!/home) : WHERE DEVELOPERS FIND THE BEST RESOURCES
-
+- [Epic pxls](http://www.epicpxls.com/) : Epic Pxls is brought to you by Epic Coders a small design and development agency based in Timisoara, Romania.
 
 
 
@@ -103,13 +110,19 @@
 - [摄图网](http://699pic.com/index/invite/from_83851)
 - [Rijks Studio](https://www.rijksmuseum.nl/en/rijksstudio)：荷兰博物馆高清图片
 - [泼辣有图](http://www.polayoutu.com/collections)：开源摄影
+- [Good Free Photos](http://www.goodfreephotos.com/)
+- [Photograghy](http://zipplist.co/) : The best sites to download free stock photography
+- [Lefty](https://lefty.io/) : Discover and use real life photos from Instagram
 
+### logo
 
-### Logo
 - [Logopond](http://logopond.com/)
 - [SVGPorn](http://svgporn.com/) : A collection of svg logos for developers.
 - [EasyLogo](http://www.easylogo.cn/)
 - [logo pond](https://logopond.com/)
+- [Instant Logo Search](http://instantlogosearch.com/) : Search & download thousands of logos instantly
+- [Seek Logo](https://www.seeklogo.net/) : Vector logos, brand logos in vector format (.eps, .svg, .pdf, .ai, .cdr) free and fast download. Always available
+- [logo先生](http://www.logomr.com/)
 
 ### Icon
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
@@ -143,8 +156,8 @@
 - [icons8](https://icons8.com/) : 19,000 free flat icons
 - [Picons Socialí](https://picons.me/download-social.php) : One of the most popular social icon collections, downloaded over 300k times.
 - [365cons](http://www.365cons.com/) : A DAILY ICON DIARY
-
-
+- [World Vector Logo](https://worldvectorlogo.com/)
+- [primaries](http://www.parakeet.co/primaries/) : perfect for just about any app
 
 
 
@@ -169,6 +182,9 @@
 - [Get the Font](http://www.getthefont.com/) : search & download Font form GitHub
 - [Google Roboto & Noto fonts](https://www.google.com/design/spec/resources/roboto-noto-fonts.html) : The latest version of Roboto is designed for both mobile and web usage.
 - [Font Squirrel](http://www.fontsquirrel.com/)
+- [Font Famous](http://fontfamous.com/) : The free vector logo font for showing off your press!
+
+
 
 
 #### Programming Font

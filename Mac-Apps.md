@@ -119,6 +119,12 @@
 - [Fluid](http://www.fluidapp.com/) : Turn Your Favorite Web Apps into Real Mac Apps.
 - [Tickeys](http://www.yingdev.com/projects/tickeys)
 
+## USB-Serial
+
+- [cps2102](https://www.silabs.com/products/mcu/Pages/USBtoUARTBridgeVCPDrivers.aspx#mac)
+- [pl2303](http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=229&pcid=41
+)
+- [usb-serial-tool](http://pbxbook.com/other/mac-tty.html)
 
 
 
