@@ -29,14 +29,29 @@ table.gridtable td {
 </style>
 <table class="gridtable">
 <tr>
-    <th>Embedded</th><th>Lang</th><th>Utilities</th>
-    <th>Apps</th><th>ML</th>><th>Study</th><th>Apps</th><th>Amuse</th>>
+    <th>Embedded</th>
 </tr>
 <tr>
-    <td>Text 1A</td><td>Text 1B</td><td>Text 1C</td>
+    <th>Lang</th>
 </tr>
 <tr>
-    <td>Text 2A</td><td>Text 2B</td><td>Text 2C</td>
+    <th>Utilities</th>
+</tr>
+</table>
+<tr>
+    <th>Apps</th>
+</tr>
+<tr>
+    <th>ML</th>
+</tr>
+<tr>
+    <th>Study</th>
+</tr>
+<tr>
+    <th>Apps</th>
+</tr>
+<tr>
+    <th>Amuse</th>
 </tr>
 </table>
 
