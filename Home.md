@@ -3,7 +3,6 @@
 Welcome to the Mintisan's wiki!
 
 
-<!-- CSS goes in the document HEAD or added to your external stylesheet -->
 <style type="text/css">
 table.gridtable {
     font-family: verdana,arial,sans-serif;
@@ -28,11 +27,10 @@ table.gridtable td {
     background-color: #ffffff;
 }
 </style>
-<!-- Table goes in the document BODY -->
 <table class="gridtable">
 <tr>
     <th>Embedded</th><th>Lang</th><th>Utilities</th>
-    <th>Apps</th><th>Machine Learning</th>><th>Study</th><th>Apps</th><th>Amuse</th>>
+    <th>Apps</th><th>ML</th>><th>Study</th><th>Apps</th><th>Amuse</th>>
 </tr>
 <tr>
     <td>Text 1A</td><td>Text 1B</td><td>Text 1C</td>
