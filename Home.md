@@ -3,58 +3,6 @@
 Welcome to the Mintisan's wiki!
 
 
-<style type="text/css">
-table.gridtable {
-    font-family: verdana,arial,sans-serif;
-    font-size:11px;
-    color:#333333;
-    border-width: 1px;
-    border-color: #666666;
-    border-collapse: collapse;
-}
-table.gridtable th {
-    border-width: 1px;
-    padding: 8px;
-    border-style: solid;
-    border-color: #666666;
-    background-color: #dedede;
-}
-table.gridtable td {
-    border-width: 1px;
-    padding: 8px;
-    border-style: solid;
-    border-color: #666666;
-    background-color: #ffffff;
-}
-</style>
-<table class="gridtable">
-<tr>
-    <th>Embedded</th>
-</tr>
-<tr>
-    <th>Lang</th>
-</tr>
-<tr>
-    <th>Utilities</th>
-</tr>
-</table>
-<tr>
-    <th>Apps</th>
-</tr>
-<tr>
-    <th>ML</th>
-</tr>
-<tr>
-    <th>Study</th>
-</tr>
-<tr>
-    <th>Apps</th>
-</tr>
-<tr>
-    <th>Amuse</th>
-</tr>
-</table>
-
 
 ## Embedded Tech-Stack
 - [Electronic](./Electronic)：嵌入式以及电子设计相关的社区及网站
