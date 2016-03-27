@@ -1,4 +1,47 @@
+
+
 Welcome to the Mintisan's wiki!
+
+
+<!-- CSS goes in the document HEAD or added to your external stylesheet -->
+<style type="text/css">
+table.gridtable {
+    font-family: verdana,arial,sans-serif;
+    font-size:11px;
+    color:#333333;
+    border-width: 1px;
+    border-color: #666666;
+    border-collapse: collapse;
+}
+table.gridtable th {
+    border-width: 1px;
+    padding: 8px;
+    border-style: solid;
+    border-color: #666666;
+    background-color: #dedede;
+}
+table.gridtable td {
+    border-width: 1px;
+    padding: 8px;
+    border-style: solid;
+    border-color: #666666;
+    background-color: #ffffff;
+}
+</style>
+<!-- Table goes in the document BODY -->
+<table class="gridtable">
+<tr>
+    <th>Embedded</th><th>Lang</th><th>Utilities</th>
+    <th>Apps</th><th>Machine Learning</th>><th>Study</th><th>Apps</th><th>Amuse</th>>
+</tr>
+<tr>
+    <td>Text 1A</td><td>Text 1B</td><td>Text 1C</td>
+</tr>
+<tr>
+    <td>Text 2A</td><td>Text 2B</td><td>Text 2C</td>
+</tr>
+</table>
+
 
 ## Embedded Tech-Stack
 - [Electronic](./Electronic)：嵌入式以及电子设计相关的社区及网站
