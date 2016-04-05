@@ -1,0 +1,42 @@
+
+
+## C++
+
+- [ARM mbed](https://www.mbed.com/zh-cn/) : ARM® mbed™ IoT 设备平台提供了操作系统、云服务、工具和开发人员体系，以便能够大规模创建和部署基于标准的商业 IoT 解决方案。
+
+## JavaScript
+
+- [Espruino](http://www.espruino.com/)
+- [The Hybrid Group](http://hybridgroup.com/)
+    - [Cylon.js](https://cylonjs.com/) : JavaScript Robotics, By Your Command
+- [Ruff](http://ruff.io/) : 现代 JavaScript 开发硬件
+- [Smart.js](https://smartjs.io/) : THE FASTEST & EASIEST WAY TO THE INTERNET OF THINGS!
+- [JerryScript](http://samsung.github.io/jerryscript/) : A JavaScript engine for Internet of Things
+- [NodeBots](http://nodebots.io/) : Robots powered by JavaScript
+- [TESSEL 2](https://tessel.io/) : Tessel 2 is a development platform you can embed in a product. Build fast with Node.js, then optimize the hardware and build thousands.
+- [iop.io](http://iop.io/) : Program your microcontroller with JavaScript using your phone or pad and build remote control or smart sensor applications.
+
+
+
+## Lua
+
+- [eLua](http://www.eluaproject.net/) : Embedded power, driven by Lua
+- [Node MCU](http://www.nodemcu.com/index_cn.html) : 一款开源快速硬件原型平台，包括固件和开发板，用几行简单的Lua脚本就能开发物联网应用
+
+## Ruby
+
+- [Ruby Arduino Development](http://rad.rubyforge.org/) : RAD is a framework for programming the Arduino physcial computing platform using Ruby.
+- [artoo](http://artoo.io/) : We believe that it's time to bring Ruby and Robots together.
+- [MicroRuby](http://microruby.com/) : Run Ruby code on an embedded microcontroller!
+- [mruby](http://www.mruby.org/) : mruby can be linked and embedded within your application.
+
+
+## Python
+
+- [MicoPython](https://micropython.org/) : Python for microcontrollers
+- [pyMCU](http://www.pymcu.com/overview.html) : pyMCU was created with the idea of being a simple cost effective platform to interface between the computer and the physical world using python. 
+
+
+## Golang
+
+- [Gobot](http://gobot.io/) : Gobot is a framework for robotics, physical computing, and the Internet of Things, written in the Go programming language

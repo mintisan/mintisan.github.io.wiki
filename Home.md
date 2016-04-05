@@ -27,7 +27,7 @@ Welcome to the Mintisan's wiki!
 - [Introduction](./Introduction)：经典的知识入门文章
 - [Mooc](./Mooc)
 - [Blog](./Blog)
-- [Books Platform](./Books-Platform)
+- [Books](./Books)
 
 ## Amuse
 - [Podcast](./Podcast)

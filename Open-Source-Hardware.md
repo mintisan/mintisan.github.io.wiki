@@ -40,6 +40,3 @@
 - [pcDuino OS Installation Guide](https://s3.amazonaws.com/pcduino/User+Guide/pcDuino+OS+Installation+Guide.pdf)
 - [Introduction to pcDuino](https://s3.amazonaws.com/pcduino/book/Introduction+to+pcDuino.pdf)
 
-
-
-

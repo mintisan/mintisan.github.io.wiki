@@ -1,8 +1,11 @@
 
 ## 博客
 
+- [逗比根据地](http://www.dou-bi.com/)
 - [功夫网与翻墙](http://www.chinagfw.org/)
 - [爱翻墙](http://www.ifanqiang.com/)
+- [Chrome 资源](https://gochrome.info/)
+- [泡泡翻墙工具箱](https://pao-pao.net/vpn-compare)
 
 ## 工具
 
@@ -23,7 +26,7 @@
 - [自由门](http://dongtaiwang.com/loc/phome.php?v=0)
 - [无界浏览](http://www.wujieliulan.com/news.htm)
 - [EasyGoAgent](https://www.anotherhome.net/1727)
-
+- [逗比超级Ping](http://yun.dou-bi.com/%E7%94%B5%E8%84%91%E8%BD%AF%E4%BB%B6/%E5%85%B6%E4%BB%96/%E9%80%97%E6%AF%94%E8%B6%85%E7%BA%A7Ping/)
 
 ### iOS
 

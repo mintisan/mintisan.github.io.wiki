@@ -1,6 +1,7 @@
 
 ## 导航
 - [设计师网址导航](http://hao.uisdc.com/)
+- [UID123网址导航](http://www.uid123.com/)
 - [QQ设计导航](http://idesign.qq.com/)
 - [UI Design](http://uxdesign.cc/)
 - [UX Project Checklist](http://uxchecklist.github.io/)
@@ -8,6 +9,7 @@
 - [Awesome Stock Resources](https://github.com/neutraltone/awesome-stock-resources) : A collection of links for free stock photography, video and Illustration websites.
 - [admire.so](http://admire.so/)
 - [氢界面](http://uih2.com/)
+- [奥格设计](http://www.ogdesign.tw/)
 
 
 ## 作品
@@ -56,7 +58,8 @@
 - [Fresh Design](http://freshdesign.io/)
 - [uplabs](http://www.uplabs.com/) : Daily UI Resources For Designers & Developers
 - [Collections](https://sketchfab.com/collections) : Explore collections of models
-
+- [TRIBORO](http://www.triborodesign.com/)
+- [Web Designer Depot](http://www.webdesignerdepot.com/)
 
 
 
@@ -183,6 +186,7 @@
 - [Google Roboto & Noto fonts](https://www.google.com/design/spec/resources/roboto-noto-fonts.html) : The latest version of Roboto is designed for both mobile and web usage.
 - [Font Squirrel](http://www.fontsquirrel.com/)
 - [Font Famous](http://fontfamous.com/) : The free vector logo font for showing off your press!
+- [Fonts in Use](http://fontsinuse.com/)
 
 
 
@@ -221,6 +225,8 @@
 - [colorfavs](http://www.colorfavs.com/) : Create a Palette from an Image
 - [LOL COLOR](http://www.lolcolors.com/) : Curated color palette inspiration.
 - [Tabiku](http://tabiku.com/)
+- [Colovely](http://colovely.nofach.com/) : Simple colorful generator.
+- [Random Color Palettes](http://www.randomcolorpalettes.com/)
 
 
 ### Layout

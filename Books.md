@@ -1,6 +1,7 @@
 
 
 ## 平台
+
 - [GitBook](https://www.gitbook.com/)
 - [知笔墨](http://zhibimo.com/)
 - [多看](http://www.duokan.com/)
@@ -19,11 +20,16 @@
 ## 搜索
 
 - [Jiumo E-Book Search](http://www.jiumodiary.com/)
+- [JustFreeBooks](http://www.justfreebooks.info/) : JustFreeBooks searches the content of more than 700 web sites, including gutenberg.org, wikibooks.org and archive.org . With JustFreeBooks you can find all sorts of free ebooks for your Kindle, Nook or tablet: public domain texts, open books, free audiobooks and more. Just type in the search box the title, author or theme you want to find.
+
+
 
 ## 出版社
+
 - [Packt Pub](https://www.packtpub.com/)
 
 ## 博客
+
 - [SaltTiger](http://www.salttiger.com/)
 - [ShareVip](http://sharevip.org/)
 - [计算机书籍控](http://bestcbooks.com/)
@@ -31,6 +37,11 @@
 - [计算机电子书](http://it-ebooks.flygon.net/)
 
 ## 推荐
+
 - [Good Reads](http://www.goodreads.com/)
 - [书单](http://shudan.moadd.com/)：收录推荐全球优质书单
+
+## 工具
+
+- [Sigil Ebook](https://sigil-ebook.com/) : Sigil is a multi-platform EPUB ebook Editor
 

@@ -31,6 +31,8 @@ http://git-scm.com/
 - [Zube](https://zube.io/) : Zube is virtual task board for your software development team. Zube ❤'s GitHub so your GitHub issues are automatically pulled into Zube, and your Zube data is synchronized with GitHub in real-time.
 - [Git Town](http://www.git-town.com/) : Git Town is an open-source Git plugin.It adds Git commands that make collaborative software development more efficient and safe.
 - [git:logs](http://www.gitlogs.com/search) : Finally, A Better Way to Search Github
+- [pre-commit](http://pre-commit.com/) : A framework for managing and maintaining multi-language pre-commit hooks.
+
 
 
 

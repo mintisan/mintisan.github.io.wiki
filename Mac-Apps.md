@@ -53,6 +53,7 @@
 - [七度苹果](http://www.7do.net/)
 - [Noizio]
 - [App4Mac](http://app4mac.net/) : 发现最好的
+- [爱应用](http://www.iapps.im/)
 
 
 ## 输入法

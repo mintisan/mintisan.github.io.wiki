@@ -50,6 +50,7 @@
 - [Understanding Modern Device Drivers](http://pages.cs.wisc.edu/~kadav/study/study.pdf)
 - [Linux Kernel and Driver Development Training](http://free-electrons.com/doc/training/linux-kernel/)
 - [Linux Kernel Newbies](http://kernelnewbies.org/Linux_Kernel_Newbies) : Kernelnewbies is a community of aspiring Linux kernel developers who work to improve their Kernels and more experienced developers willing to share their knowledge.
+- [WRITE YOUR FIRST LINUX KERNEL MODULE](https://www.linuxvoice.com/be-a-kernel-hacker/)
 
 
 

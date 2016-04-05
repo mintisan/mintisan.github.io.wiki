@@ -73,6 +73,7 @@
 - [Python Programming][43]
 - [Neural Networks and Deep Learning][49]
 - [Problem Solving with Algorithms and Data Structures Using Python](http://interactivepython.org/runestone/static/pythonds/index.html)
+- [Explore Flask](https://exploreflask.com/en/latest/)
 
 
 ## 开源库

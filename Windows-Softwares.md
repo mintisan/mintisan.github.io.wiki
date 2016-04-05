@@ -40,16 +40,32 @@
 
 ## 编程开发
 - [Sublime Text](http://www.sublimetext.com/) : 号称史上最性感的编辑器
-- [UltraEdit](http://www.ultraedit.com/)([Editplus](https://www.editplus.com/)/[Notepad++](http://notepad-plus-plus.org/)) : 老牌编辑器
+- [UltraEdit](http://www.ultraedit.com/)
+- [Editplus](https://www.editplus.com/)
+- [Notepad++](http://notepad-plus-plus.org/)) : 老牌编辑器
 - [Beyond Compare](http://www.scootersoftware.com/) : 文件比较器
 - [Source Insight](http://www.sourceinsight.com/) : 代码阅读器
 - [SlickEdit](http://www.slickedit.com/) ：Source Insight的远房表亲
 - [SecureCRT](http://www.vandyke.com/products/securecrt/) : 不仅仅是一个串口助手
+- [Replace Studio](http://www.funduc.com/replace_studio_pro.htm)：文本替换
+
+## Windows Command
+
 - [PowerCMD](http://www.powercmd.com/)： A Better Command Prompt Replacement Tool
-- [Cmder](http://bliker.github.io/cmder/) ：同上强大好用
+- [ConEmu](https://conemu.github.io/) : 多标签
+- [Cmder](http://bliker.github.io/cmder/) ：比上强大好用
+- [ConsoleZ](https://github.com/cbucher/console) : 背景可以用图片
+- 相关教程
+    + [Windows批处理(cmd/bat)常用命令小结](http://wsgzao.github.io/post/windows-batch/)
+    + [批处理常用命令总结](http://xstarcd.github.io/wiki/windows/windows_cmd_summary.html)
+    + [批处理常用命令总结 - 批处理命令简介](http://xstarcd.github.io/wiki/windows/windows_cmd_summary_commands.html)
+    + [批处理常用命令总结 - 批处理符号简介](http://xstarcd.github.io/wiki/windows/windows_cmd_summary_symbols.html)
+    + [如何编写批处理文件](http://zh.wikihow.com/编写批处理文件)
+
+## Xnix Shell
+- [Cygwin](https://www.cygwin.com/)：Windows 上的 Linux 环境仿真
 - [Babun](http://babun.github.io/) : 嗯，可以用 `oh-my-zh`。
 - [Git for Windows](http://msysgit.github.io/)：打包好了，直接用
-- [Replace Studio](http://www.funduc.com/replace_studio_pro.htm)：文本替换
 
 ## 其他
 - [Internet Download Manager](http://www.internetdownloadmanager.com/)：老牌好用下载软件
