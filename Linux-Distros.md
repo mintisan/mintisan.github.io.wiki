@@ -13,9 +13,9 @@ http://linuxscoop.com/
 
 - [Arch Bang](http://bbs.archbang.org/)
 - [**Apricity OS**](https://apricityos.com/)
-- [**Antergos**](https://antergos.com/)
+- [**Antergos**](https://antergos.com/) : (HiDPI)
 - [**PapyrOS**](http://papyros.io/) : Bringing modern features and Material Design to Linux
-- [**Manjaro Linux**]https://manjaro.github.io/
+- [**Manjaro Linux**](https://manjaro.github.io/)
 
 
 ## [Debian](https://www.debian.org/)
@@ -31,7 +31,7 @@ http://linuxscoop.com/
 
 ## [LFS](http://www.linuxfromscratch.org/)
 
-- [**Solus**](https://solus-project.com/) : Linux Distribution Built from Scratch
+- [**Solus**](https://solus-project.com/) : Linux Distribution Built from Scratch(HiDPI)
 - [NixOS](http://nixos.org/) : The Purely Functional Linux Distribution
 
 
