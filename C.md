@@ -17,6 +17,8 @@
 
 
 ## Library
+- [The GNU C Library (glibc)](https://www.gnu.org/software/libc/)
+- [Embedded GLIBC (EGLIBC) ](http://www.eglibc.org/home) : a variant of the GNU C Library (GLIBC) that was designed to work well on embedded systems. (Abandoned)
 - [A list of open source C libraries](http://en.cppreference.com/w/c/links/libs)
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)

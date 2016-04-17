@@ -8,11 +8,12 @@ http://linuxscoop.com/
 
 - [**Elementary OS**](https://elementary.io) : 快速、开源的 Windows / OS X 替代方案
 - [**Linux Mint**](https://www.linuxmint.com/)
+- [LXLE OS](http://lxle.net/) : Revive that old PC!
 
 ## [Arch Linux](https://www.archlinux.org/)
 
 - [Arch Bang](http://bbs.archbang.org/)
-- [**Apricity OS**](https://apricityos.com/)
+- [**Apricity OS**](https://apricityos.com/) : (HiDPI)
 - [**Antergos**](https://antergos.com/) : (HiDPI)
 - [**PapyrOS**](http://papyros.io/) : Bringing modern features and Material Design to Linux
 - [**Manjaro Linux**](https://manjaro.github.io/)
@@ -20,6 +21,7 @@ http://linuxscoop.com/
 
 ## [Debian](https://www.debian.org/)
 
+- [Elive Linux](http://www.elivecd.org/) : Where Debian meets Enlightenment
 - [**Deepin**](https://www.deepin.org/)
 - [SteamOS](http://store.steampowered.com/steamos/)
 
@@ -32,17 +34,18 @@ http://linuxscoop.com/
 ## [LFS](http://www.linuxfromscratch.org/)
 
 - [**Solus**](https://solus-project.com/) : Linux Distribution Built from Scratch(HiDPI)
-- [NixOS](http://nixos.org/) : The Purely Functional Linux Distribution
-
+- [NixOS](http://nixos.org/) : The Purely Functional Linux Distribution(KDE)
+- [KaOS](https://kaosx.us/) : KDE/Qt
 
 ## Others
 
-- Fedora
+- [Fedora](https://getfedora.org/)
+    + [Korora](https://kororaproject.org/)
 - OpenBSD
 - FreeBSD
 - CentOS
 - Gentoo
 - openSUSE
-
+- Mandriva Linux
 - [Chromium OS](https://www.chromium.org/chromium-os)
 

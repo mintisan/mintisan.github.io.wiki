@@ -22,3 +22,10 @@
 ## Book
 - [Mastering Bitcoin](https://www.bitcoinbook.info/)
 - [Bitcoin for Befuddled](http://www.befuddled.org/)
+- [Understanding Bitcoin](http://understandingbitcoin.us/)
+- [Bitcoin Essential](http://bookdl.com/978-1785281976/)
+
+## Blockchain
+
+- [Ethereum](https://www.ethereum.org/)
+- [以太坊爱好者论坛](http://ethfans.org/)

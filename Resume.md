@@ -12,6 +12,13 @@
 - [MY GITHUB RÉSUMÉ](http://resume.github.io/)
 - [cv-maker](http://awal.js.org/cv-maker/)
 
+## 展示
+
+- [Typa](https://typa.io/) : Your simple personal page
+- [Carrd](https://carrd.co/) : Simple, free, fully responsive one-page sites for pretty much anything.
+- [Gridfolio](https://github.com/christinecha/gridfolio) : A super simple grid-based portfolio generator.
+
+
 
 ## 本地
 - [MarkDown Resume](https://github.com/there4/markdown-resume)

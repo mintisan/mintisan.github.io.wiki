@@ -9,6 +9,7 @@
 
 ## 库
 - http://libusb.info/
+- [WebUSB API](https://wicg.github.io/webusb/) : access to Universal Serial Bus devices from web pages.
 
 ## 工具
 - [Free USB Analyzer](http://freeusbanalyzer.com/) : monitor and analyze usb data flows

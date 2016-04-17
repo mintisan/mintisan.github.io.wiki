@@ -116,6 +116,7 @@
 - [Good Free Photos](http://www.goodfreephotos.com/)
 - [Photograghy](http://zipplist.co/) : The best sites to download free stock photography
 - [Lefty](https://lefty.io/) : Discover and use real life photos from Instagram
+- [The Restart Page](http://www.therestartpage.com/)
 
 ### logo
 
@@ -126,6 +127,7 @@
 - [Instant Logo Search](http://instantlogosearch.com/) : Search & download thousands of logos instantly
 - [Seek Logo](https://www.seeklogo.net/) : Vector logos, brand logos in vector format (.eps, .svg, .pdf, .ai, .cdr) free and fast download. Always available
 - [logo先生](http://www.logomr.com/)
+- [Mark Maker](http://emblemmatic.org/markmaker/) : Generate Logo Design
 
 ### Icon
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
@@ -202,7 +204,9 @@
 - [Adobe Source Code Pro](https://github.com/adobe-fonts/source-code-pro) : Monospaced font family for user interface and coding environments
 - [Mozilla FiraCode](https://github.com/tonsky/FiraCode) : Monospaced font with programming ligatures
 - [Monoid](http://larsenwork.com/monoid/) : Open Source Coding Font, Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt.
-- [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : 
+- [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : It’s Courier, just better.
+- [Ubuntu Mono](http://font.ubuntu.com/) : It is a unique, custom designed font that has a very distinctive look and feel.
+
 
 
 
@@ -227,7 +231,12 @@
 - [Tabiku](http://tabiku.com/)
 - [Colovely](http://colovely.nofach.com/) : Simple colorful generator.
 - [Random Color Palettes](http://www.randomcolorpalettes.com/)
+- [Color Lovers](http://www.colourlovers.com/) : Share Your Color Ideas & Inspiration.
 
+#### Programming Color
+
+- [solarized](http://ethanschoonover.com/solarized) : Precision colors for machines and people
+- [monokai](https://www.google.com.sg/search?q=monokai) : 
 
 ### Layout
 - [Style Sheets](https://stylesheets.co/)
@@ -242,3 +251,9 @@
 - [Slogan Generator](https://gospaces.com/tools/slogan-maker)
 - [Asky](https://www.asky.io/) : ASCII Art as a Service
 
+
+## Style
+
+### Material Design
+
+- [Material Design Sticker Sheets](http://www.materialup.com/posts/material-design-sticker-sheets)

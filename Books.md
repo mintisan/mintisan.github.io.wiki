@@ -2,14 +2,15 @@
 
 ## 平台
 
+- [All IT Books](http://www.allitebooks.com/)
+- [IT Books](http://it-ebooks.info/)
+- [BookDL(Wow! eBook)](http://bookdl.com/)
 - [GitBook](https://www.gitbook.com/)
 - [知笔墨](http://zhibimo.com/)
 - [多看](http://www.duokan.com/)
 - [百度阅读](http://yuedu.baidu.com/)
 - [SelfStore](https://selfstore.io/)
 - [SafariBooksOnline](https://www.safaribooksonline.com/)
-- [IT Books](http://it-ebooks.info/)
-- [BookDL(Wow! eBook)](http://bookdl.com/)
 - [炼数成金](http://f.dataguru.cn/forum.php?mod=forumdisplay&fid=46&page=1)
 - [Legally Free Computer Books](http://www.onlineprogrammingbooks.com/?utm_source=qdan.me#/)
 - [DevFreeBooks](http://devfreebooks.org/)
@@ -21,6 +22,7 @@
 
 - [Jiumo E-Book Search](http://www.jiumodiary.com/)
 - [JustFreeBooks](http://www.justfreebooks.info/) : JustFreeBooks searches the content of more than 700 web sites, including gutenberg.org, wikibooks.org and archive.org . With JustFreeBooks you can find all sorts of free ebooks for your Kindle, Nook or tablet: public domain texts, open books, free audiobooks and more. Just type in the search box the title, author or theme you want to find.
+- [殆知阁古籍](http://122.200.75.13/)
 
 
 

@@ -9,7 +9,7 @@
 - [Neural Networks and Deep Learning](http://neuralnetworksanddeeplearning.com/)
 - [DEEP LEARNING](http://www.iro.umontreal.ca/~bengioy/dlbook/)
 - [The Data Science Handbook](http://www.thedatasciencehandbook.com/)
-
+- [Deep Learning : An MIT Press book . Ian Goodfellow, Yoshua Bengio and Aaron Courville](http://www.deeplearningbook.org/)
 
 ## 代码
 - [Deep Learning (Python, C/C++, Java, Scala, Go)](https://github.com/yusugomori/DeepLearning)
