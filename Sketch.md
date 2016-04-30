@@ -29,6 +29,9 @@
 
 
 ## 插件
+
+- [Sketch Awesome Plugins](http://sketch.caicai.me/) : One script get sketch plugins
+
 > A plugin manager like [Sketch Toolbox](http://sketchtoolbox.com/) is highly recommended.
 
 ### Must-have

@@ -24,7 +24,7 @@
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
 - [Libmill](http://libmill.org/index.html) : Go-style concurrency in C
 - [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
-
+- [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 
 ## Faq
 - http://c-faq.com/
@@ -65,6 +65,7 @@
 ## Malloc
 
 - [A Malloc Tutorial](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
+- [What is Garbage Collection?](https://plumbr.eu/blog/garbage-collection/what-is-garbage-collection)
 
 ## Timeline
 

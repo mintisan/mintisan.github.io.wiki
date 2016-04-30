@@ -30,3 +30,4 @@
 
 - [Regexper](https://regexper.com/) : You thought you only had two problems…
 - [在线正则表达式测试](http://tool.oschina.net/regex)
+- [Regulex](https://jex.im/regulex/) : JavaScript Regular Expression Parser & Visualizer. 

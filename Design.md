@@ -22,6 +22,7 @@
 - [UI 中国](http://www.ui.cn/)
 - http://www.uisdc.com/
 - http://www.ui100day.com/
+- [ZUO](http://zuodesign.cn/) : 可能是全宇宙最ZUO的图片社区
 
 ## Inspire
 
@@ -66,7 +67,7 @@
 ## 辅助工具
 - [PP鸭](http://ppduck.com/)
 - [Folio](http://folioformac.com/) : Simple version control for Designers
-
+- [云瑞](http://www.yunrui.co/)
 
 
 ## 素材
@@ -189,7 +190,11 @@
 - [Font Squirrel](http://www.fontsquirrel.com/)
 - [Font Famous](http://fontfamous.com/) : The free vector logo font for showing off your press!
 - [Fonts in Use](http://fontsinuse.com/)
-
+- [文悦新青年体](http://wytype.com/typeface/WenYue-XinQingNianTi/) : 复古风格美术黑
+- [Fontea](https://fontea.madebysource.com/) : 700 Google fonts in your Photoshop. We are not breaking native experience. It’s a part of Photoshop, it’s a plugin.
+- [knile](http://knile.net/)
+- Tutorial
+    + [Web typography for non-designers](https://www.presslabs.com/blog/web-typography-for-non-designers/)
 
 
 
@@ -206,7 +211,6 @@
 - [Monoid](http://larsenwork.com/monoid/) : Open Source Coding Font, Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt.
 - [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : It’s Courier, just better.
 - [Ubuntu Mono](http://font.ubuntu.com/) : It is a unique, custom designed font that has a very distinctive look and feel.
-
 
 
 
@@ -232,6 +236,7 @@
 - [Colovely](http://colovely.nofach.com/) : Simple colorful generator.
 - [Random Color Palettes](http://www.randomcolorpalettes.com/)
 - [Color Lovers](http://www.colourlovers.com/) : Share Your Color Ideas & Inspiration.
+- [Color Lisa](http://colorlisa.com/) : Color palette masterpieces from the world's greatest artists
 
 #### Programming Color
 

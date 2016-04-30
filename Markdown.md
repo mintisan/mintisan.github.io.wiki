@@ -42,6 +42,7 @@
   + [MarkRight](https://github.com/dvcrn/markright) : ➡ Electron powered markdown editor with live preview
   + [Markdown Plus](https://tylingsoft.com/mdp) : A markdown editor with extra features.
   + [Typora](http://www.typora.io/)
+  + [MarkEditor](http://zrey.com/app/markeditor)
 - **Windows**
     - [MarkdownPad][18]
     - [MdCharm][19]

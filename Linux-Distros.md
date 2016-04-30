@@ -36,6 +36,7 @@ http://linuxscoop.com/
 - [**Solus**](https://solus-project.com/) : Linux Distribution Built from Scratch(HiDPI)
 - [NixOS](http://nixos.org/) : The Purely Functional Linux Distribution(KDE)
 - [KaOS](https://kaosx.us/) : KDE/Qt
+- [Minimal Linux Live](http://minimal.linux-bg.org/) : based on Linux kernel, GNU C library and BusyBox.
 
 ## Others
 

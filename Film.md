@@ -77,6 +77,7 @@
 - [字幕库](http://www.zimuku.net/)
 - [天天美剧](http://cn163.net/)
 - [炒饭追剧](http://www.chaofan86.com/)
+- [vm](http://vmus.co/) : VM美劇 英劇 歐美影集 線上看
 
 
 ## 资讯

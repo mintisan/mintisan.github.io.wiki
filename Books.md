@@ -5,6 +5,7 @@
 - [All IT Books](http://www.allitebooks.com/)
 - [IT Books](http://it-ebooks.info/)
 - [BookDL(Wow! eBook)](http://bookdl.com/)
+- [Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks) : 90+ e-books on popular technologies for free
 - [GitBook](https://www.gitbook.com/)
 - [知笔墨](http://zhibimo.com/)
 - [多看](http://www.duokan.com/)
@@ -29,6 +30,7 @@
 ## 出版社
 
 - [Packt Pub](https://www.packtpub.com/)
+- [The National Academics Press](http://www.nap.edu/) : Read and download 6,523 books for FREE!
 
 ## 博客
 
