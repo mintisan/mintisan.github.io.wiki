@@ -2,33 +2,7 @@
 
 Welcome to the Mintisan's wiki!
 
-|      LAYER       |                           COMPONENTS                           |
-|------------------|----------------------------------------------------------------|
-| Hardware         | PCB/BOM/Welding                                                |
-| Debug(HW)        | MultiMeter/Logic Parser/Oscilloscope/Signal Generator          |
-| Bus              | TCP/BLE/USB/SPI/IIC/UART/CAN/Modbus/LIN/SATA/PCI-E             |
-| Architecture     | ARM/51/MSP430/PIC/AVR                                          |
-| SoC              | ADC/DAC/Timers/PWM/DMA/WDT                                     |
-| Memory           | Flash/ISP/IAP/NOR/NAND/SRAM/DRAM                               |
-| Low-Level-Lang   | C/Assembler                                                    |
-| OS               | Linux-kernel/μC/OS/VxWorks                                     |
-| Debug(SW)        | UART/ICE/BusHound/WireShark                                    |
-| Board            | Arduino/Raspberry Pi/mbed                                      |
-| Encrypt          | AES-256/TEA/RSA                                                |
-| Checksum         | Cheskum-16/CRC/Sha-1                                           |
-| ToolChain        | Bash/GCC/GDB/Make                                              |
-| Utilities        | Markdown/Tmux/Zsh/Astyle                                       |
-| Editor           | Vim/Sublime Text/Atom/Source Insight                           |
-| IDE              | MDK/IAR/Eclipse                                                |
-| VCS              | Git/SVN/CI                                                     |
-| Machine Learning | Math/Computational Intelligence/Deep Learning                  |
-| Office           | PPT/Word/Excel/KeyNote/Speech                                  |
-| Design           | UX/UI/Font/Color/Layout                                        |
-| Knowledge        | GFW/Google/StackoverFlow/Datasheet/Blog/Podcast/Books/Mooc/BBS |
-| High-Level-Lang  | Python/Matlab/C++/Java/Lua                                     |
-| Package Manager  | apt/rpm/brew/pip                                               |
-| Apps             | Chrome/Windows/Linux/Mac/Android                               |
-| Leisure          | Music/Film/Vedio                                               |
+
 
 ## Embedded Tech-Stack
 - [Electronic](./Electronic)：嵌入式以及电子设计相关的社区及网站
