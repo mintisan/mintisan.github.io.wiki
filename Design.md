@@ -61,6 +61,7 @@
 - [Collections](https://sketchfab.com/collections) : Explore collections of models
 - [TRIBORO](http://www.triborodesign.com/)
 - [Web Designer Depot](http://www.webdesignerdepot.com/)
+- [UI Interactions](https://uiinteractions.com/) : The best UI Interactions for your inspiration, every day.
 
 
 
@@ -118,6 +119,8 @@
 - [Photograghy](http://zipplist.co/) : The best sites to download free stock photography
 - [Lefty](https://lefty.io/) : Discover and use real life photos from Instagram
 - [The Restart Page](http://www.therestartpage.com/)
+- [dashmote](http://www.dashmote.com/) : THE EASIEST WAY TO FIND IMAGES
+
 
 ### logo
 
@@ -164,6 +167,7 @@
 - [365cons](http://www.365cons.com/) : A DAILY ICON DIARY
 - [World Vector Logo](https://worldvectorlogo.com/)
 - [primaries](http://www.parakeet.co/primaries/) : perfect for just about any app
+- [Maki Icons](https://www.mapbox.com/maki-icons/) : Maki is an icon set made for map designers. Maki includes 114 icons for common points of interest like parks, museums, and places of worship. 
 
 
 

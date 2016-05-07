@@ -2,6 +2,26 @@
 
 Welcome to the Mintisan's wiki!
 
+|      LAYER       |                       COMPONENTS                      |
+|------------------|-------------------------------------------------------|
+| Hardware         | PCB/BOM/Welding                                       |
+| Debug(HW)        | MultiMeter/Logic Parser/Oscilloscope/Signal Generator |
+| Bus              | TCP/IP/USB/SPI/IIC/UART/CAN/Modbus                    |
+| Architecture     | ARM/51/MSP430                                         |
+| Programming      | C/Assembler/Python/Lua/Matlab                         |
+| OS               | Linux-kernel/ucos                                     |
+| Debug(SW)        | UART/ICE/BusHound/WireShark                           |
+| Encrypt          | AES-256/TEA/RSA                                       |
+| Checksum         | Cheskum-16/CRC/Sha-1                                  |
+| ToolChain        | Bash/GCC/GDB/Make                                     |
+| Utilities        | Markdown/Tmux/Zsh/Astyle                              |
+| Editor           | Vim/Sublime Text/Atom/Source Insight                  |
+| IDE              | MDK/IAR/Eclipse                                       |
+| VCS              | Git/SVN/CI                                            |
+| Machine Learning | Math/Computational Intelligence/Deep Learning         |
+| Design           | UX/UI/Font/Color/Layout                               |
+| Knowledge        | GFW/Google/StackoverFlow/Blog/Podcast/Books/Mooc/BBS  |
+| Apps             | Chrome/Windows/Linux/Mac/Android                      |
 
 
 ## Embedded Tech-Stack
