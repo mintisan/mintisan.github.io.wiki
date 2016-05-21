@@ -78,7 +78,7 @@
 - [天天美剧](http://cn163.net/)
 - [炒饭追剧](http://www.chaofan86.com/)
 - [vm](http://vmus.co/) : VM美劇 英劇 歐美影集 線上看
-
+- [69MAG 磁力下载站](http://www.69mag01.info/)
 
 ## 资讯
 - [豆瓣](http://movie.douban.com/)
