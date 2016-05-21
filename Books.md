@@ -6,6 +6,7 @@
 - [IT Books](http://it-ebooks.info/)
 - [Ebook-DL](http://ebook-dl.com/) : ALL EBOOKS IS COMPLETELY FREE
 - [BookDL(Wow! eBook)](http://bookdl.com/)
+- [Free Computer Books](http://freecomputerbooks.com/)
 - [Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks) : 90+ e-books on popular technologies for free
 - [GitBook](https://www.gitbook.com/)
 - [知笔墨](http://zhibimo.com/)
@@ -22,8 +23,10 @@
 
 ## 搜索
 
+- [古登堡计划](https://www.gutenberg.org/) : Free ebooks by Project Gutenberg
 - [Jiumo E-Book Search](http://www.jiumodiary.com/)
 - [JustFreeBooks](http://www.justfreebooks.info/) : JustFreeBooks searches the content of more than 700 web sites, including gutenberg.org, wikibooks.org and archive.org . With JustFreeBooks you can find all sorts of free ebooks for your Kindle, Nook or tablet: public domain texts, open books, free audiobooks and more. Just type in the search box the title, author or theme you want to find.
+- [BookZZ](http://zh.bookzz.org/) : 世界最大的 电子图书馆藏 .
 - [殆知阁古籍](http://122.200.75.13/)
 
 

@@ -34,7 +34,12 @@ http://git-scm.com/
 - [pre-commit](http://pre-commit.com/) : A framework for managing and maintaining multi-language pre-commit hooks.
 
 
+## Tool
 
+- [GUI Clients](https://git-scm.com/downloads/guis)
+- [TortoiseGit](https://tortoisegit.org/)
+- [SourceTree](https://www.sourcetreeapp.com/)
+- [SmartGit](http://www.syntevo.com/smartgit/)
 
 
 ## 托管

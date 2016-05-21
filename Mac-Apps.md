@@ -119,6 +119,15 @@
 ## 影音
 - [Bilibili](http://bilimac.eqoe.cn/)
 
+## Recorder
+- quicktime
+- [LICEcap](http://www.cockos.com/licecap/)
+- [Apowersoft Recorder](http://showmore.com/zh/)
+- [Nimbus Screenshot and Screencast](https://nimbus.everhelper.me/)
+- [Screeny](http://www.screenyapp.com/) : The simplest screen recording app for your Mac, just got even better.
+- [ScreenFlow](https://www.telestream.net/screenflow/)
+
+
 ## 其他
 - [Fluid](http://www.fluidapp.com/) : Turn Your Favorite Web Apps into Real Mac Apps.
 - [Tickeys](http://www.yingdev.com/projects/tickeys)
@@ -129,6 +138,10 @@
 - [pl2303](http://www.prolific.com.tw/US/ShowProduct.aspx?p_id=229&pcid=41
 )
 - [usb-serial-tool](http://pbxbook.com/other/mac-tty.html)
+
+## Blog
+
+- [Tip for Mac](http://www.tip4mac.com/)
 
 
 

@@ -19,3 +19,5 @@
 
 ## 文档
 - [nanoc](http://nanoc.ws/) : nanoc is a static site generator, fit for building anything from a small personal blog to a large corporate web site.
+- [Small Victories](http://www.smallvictori.es/) : Small Victories takes files in a Dropbox folder and turns them into a website.
+

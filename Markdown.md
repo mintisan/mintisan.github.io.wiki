@@ -43,6 +43,7 @@
   + [Markdown Plus](https://tylingsoft.com/mdp) : A markdown editor with extra features.
   + [Typora](http://www.typora.io/)
   + [MarkEditor](http://zrey.com/app/markeditor)
+  + [WordMark](http://wordmarkapp.com/) : A lightweight Markdown editor for writers of Mac/Windows/Linux
 - **Windows**
     - [MarkdownPad][18]
     - [MdCharm][19]

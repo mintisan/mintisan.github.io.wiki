@@ -62,6 +62,10 @@
 - [TRIBORO](http://www.triborodesign.com/)
 - [Web Designer Depot](http://www.webdesignerdepot.com/)
 - [UI Interactions](https://uiinteractions.com/) : The best UI Interactions for your inspiration, every day.
+- [ecomm.design](https://ecomm.design/) : Design & Tech Inspiration for eCommerce
+- [Gear Award](http://gearaward.com/inspiration.html) : Curated gallery of digital artworks.
+- [RunJS](http://runjs.cn/square)
+
 
 
 
@@ -120,6 +124,10 @@
 - [Lefty](https://lefty.io/) : Discover and use real life photos from Instagram
 - [The Restart Page](http://www.therestartpage.com/)
 - [dashmote](http://www.dashmote.com/) : THE EASIEST WAY TO FIND IMAGES
+- [New OldStock Photos](http://nos.twnsnd.co/) : VINTAGE PHOTOS FROM THE PUBLIC ARCHIVES. FREE OF KNOWN COPYRIGHT RESTRICTIONS. RECAPTURING HISTORY.
+- [Life of Pix](http://www.lifeofpix.com/) : FREE HIGH-RESOLUTION PHOTOS, NO COPYRIGHTS RESTRICTIONS. 
+- [PNG Image](http://pngimg.com/) : PNG images and cliparts for web design
+
 
 
 ### logo
@@ -215,7 +223,7 @@
 - [Monoid](http://larsenwork.com/monoid/) : Open Source Coding Font, Customisable coding font with alternates, ligatures and contextual positioning. Crazy crisp at 12px/9pt.
 - [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : It’s Courier, just better.
 - [Ubuntu Mono](http://font.ubuntu.com/) : It is a unique, custom designed font that has a very distinctive look and feel.
-
+- [mononoki](https://madmalik.github.io/mononoki/) : a font for programming and code review
 
 
 
@@ -241,6 +249,7 @@
 - [Random Color Palettes](http://www.randomcolorpalettes.com/)
 - [Color Lovers](http://www.colourlovers.com/) : Share Your Color Ideas & Inspiration.
 - [Color Lisa](http://colorlisa.com/) : Color palette masterpieces from the world's greatest artists
+- [Color Koya](http://color.koya.io/) : "Compliment each other like colors"
 
 #### Programming Color
 

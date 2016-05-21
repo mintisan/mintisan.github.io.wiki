@@ -8,10 +8,30 @@
 - [菜鸟笔记](http://www.runoob.com/)
 
 
+## Extension of CSS
 
-## 框架－BootStrap
+- [LESS](http://lesscss.org/) : Less is a CSS pre-processor, meaning that it extends the CSS language, adding features that allow variables, mixins, functions and many other techniques that allow you to make CSS that is more maintainable, themable and extendable.
+- [SASS](http://sass-lang.com/) : Sass is the most mature, stable, and powerful professional grade CSS extension language in the world.
+
+## Framework 
+- [Front-end Frameworks](http://usablica.github.io/front-end-frameworks/compare.html) : A collection of best front-end frameworks for faster and easier web development.
 - [BootStrap](http://getbootstrap.com/) : Bootstrap is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web.
-- [BootStrap 中文网](http://www.bootcss.com/) : 简洁、直观、强悍的前端开发框架，让web开发更迅速、简单。
+- [Foundation](http://foundation.zurb.com/) : The most advanced responsive front-end framework in the world.
+- [Semantic UI](http://semantic-ui.com/) : Semantic is a UI component framework based around useful principles from natural language.
+- [Normalize.css](https://necolas.github.io/normalize.css/) : A modern, HTML5-ready alternative to CSS resets
+- [Cutestrap](https://www.cutestrap.com/) : A sassy, opinionated CSS Framework. A tiny alternative to Bootstrap.
+- [Pure.CSS](http://purecss.io/) : A set of small, responsive CSS modules that you can use in every web project.
+- [uikit](http://getuikit.com/) : A lightweight and modular front-end framework
+for developing fast and powerful web interfaces.
+- [Material-UI](http://www.material-ui.com/) : A Set of React Components that Implement Google's Material Design
+- [Materialize](http://materializecss.com/) : A modern responsive front-end framework based on Material Design
+- [Material framework](http://nt1m.github.io/material-framework) : Material Framework is a simple responsive CSS framework made by Tim Nguyen that allows you to integrate Material Design in any web page or web app.
+- [Leaf](http://getleaf.com/) : A CSS framework based on Google's material design
+- [Simple](http://siimple.juanes.xyz/) : Minimal CSS framework for flat and clean designs.
+
+
+
+
 
 ## 工具
 - [Protein](http://theprotein.io/) : New front-end development workflow
@@ -27,6 +47,7 @@
 - [JSpreadSheets](http://jspreadsheets.com/) : JavaScript Open-Source Spreadsheets and Data Grids
 - [Fort.js](https://github.com/idriskhenchil/Fort.js)
 - [jQuery 库](http://www.jqueryrain.com/)
+- [JS Run](http://jsrun.net/square)
 
 
 ## 视频
