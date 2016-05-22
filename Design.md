@@ -183,6 +183,7 @@
 
 
 ### Font
+- [免费中文字体](https://github.com/zenozeng/Free-Chinese-Fonts)
 - [Adobe TypeKit](https://typekit.com/)
 - [Dafont](http://www.dafont.com/)
 - [Font CDN](http://fontcdn.org/)
