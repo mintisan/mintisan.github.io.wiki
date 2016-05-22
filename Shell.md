@@ -6,6 +6,7 @@
 
 ## 教程
 - [命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)
+- [Unix Shells: Bash, Fish, Ksh, Tcsh, Zsh](http://hyperpolyglot.org/unix-shells)
 - [Stronger Shell](http://m.odul.us/blog/2015/8/12/stronger-shell)
 - [The Bash Guide](http://guide.bash.academy/)
 - [awesome-osx-command-line](https://github.com/herrbischoff/awesome-osx-command-line)
