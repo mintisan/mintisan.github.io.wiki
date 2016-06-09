@@ -44,6 +44,7 @@
   + [Typora](http://www.typora.io/)
   + [MarkEditor](http://zrey.com/app/markeditor)
   + [WordMark](http://wordmarkapp.com/) : A lightweight Markdown editor for writers of Mac/Windows/Linux
+  + [Leanote](https://leanote.com/) : Leanote, Not Just A Notepad! 
 - **Windows**
     - [MarkdownPad][18]
     - [MdCharm][19]
@@ -62,6 +63,7 @@
     - [Kobito][29]
     - [nvALT][30]
     - [Haroopad][31]
+    - [Quiver](https://github.com/HappenApps/Quiver/wiki) : a notebook built for programmers
 
 ## Chrome 插件
 - [Markdown Here][32]

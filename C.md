@@ -16,7 +16,8 @@
 - [SEI CERT C Coding Standard](https://www.securecoding.cert.org/confluence/display/c/SEI+CERT+C+Coding+Standard)
 - [MISRA-C:2012](http://www.misra.org.uk/MC2012/)
 - [Frama-C](http://frama-c.com/index.html) : Frama-C is a suite of tools dedicated to the analysis of the source code of software written in C.
-
+- [Linux Coding Style](https://www.kernel.org/doc/Documentation/CodingStyle)
+- [GNU Coding Standards](https://www.gnu.org/prep/standards/)
 
 ## Library
 - [The GNU C Library (glibc)](https://www.gnu.org/software/libc/)

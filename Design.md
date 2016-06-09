@@ -257,6 +257,7 @@
 - [Color Koya](http://color.koya.io/) : "Compliment each other like colors"
 - [colicious](http://colicious.ga/) : random one color
 - [Color Schemr](http://colorschemr.com/) : Generate your always aspiring Color Scheme with jaw-dropping feature list
+- [Palette](http://0xrgb.com/) : modern color picker
 
 #### Programming Color
 

@@ -19,14 +19,10 @@
 
 ## Tutorial
 
-<<<<<<< HEAD
+
 - [**The Bash Guide**](http://guide.bash.academy/)
 - [**The art of command line**](https://github.com/jlevy/the-art-of-command-line/)
-=======
-## 教程
-- [命令行的艺术](https://github.com/jlevy/the-art-of-command-line/blob/master/README-zh.md)
 - [Unix Shells: Bash, Fish, Ksh, Tcsh, Zsh](http://hyperpolyglot.org/unix-shells)
->>>>>>> a402532646c8aae383e17185208c1edc8b9eee40
 - [Stronger Shell](http://m.odul.us/blog/2015/8/12/stronger-shell)
 - [awesome-osx-command-line](https://github.com/herrbischoff/awesome-osx-command-line)
 - [The Command Line Crash Course](http://cli.learncodethehardway.org/book/)

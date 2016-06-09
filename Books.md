@@ -51,6 +51,19 @@
 - [Good Reads](http://www.goodreads.com/)
 - [书单](http://shudan.moadd.com/)：收录推荐全球优质书单
 
+## 书评
+
+- [FT中文网书评](http://www.ftchinese.com/channel/book.html)
+- [豆瓣读书](https://book.douban.com/)
+- [凤凰读书](http://book.ifeng.com/)
+- [观察家书评](http://www.eeo.com.cn/bookreview/)
+- [读书志](http://dushuzhi.com/)
+- [书瓦台](http://www.zoudupai.com/talk/)
+- [London Review of Books](http://www.lrb.co.uk/)
+- [Chicago Tribune Books](http://www.chicagotribune.com/lifestyles/books/)
+- [Washington Post](https://www.washingtonpost.com/entertainment/books/)
+- [San Francisco Chronicle](http://www.sfgate.com/books/)
+
 ## 工具
 
 - [Sigil Ebook](https://sigil-ebook.com/) : Sigil is a multi-platform EPUB ebook Editor
