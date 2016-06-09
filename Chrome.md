@@ -1,15 +1,13 @@
-## 官网
+## Homepage
 
-
-## 网址
 - https://chrome.google.com/webstore/category/extensions?hl=zh-CN
 
-## 下载
+## Download
 - [Chrome Extension Downloader](http://chrome-extension-downloader.com/)c
 - [Chrome 插件](http://chromecj.com/)
 
-## 插件
-- 新标签
+## Plugin
+- New Tab
     - [Infinity](http://infinitynewtab.com/)
 - [Grt FireShot](http://getfireshot.com/)
 - [HN Comments](http://fullweb.io/hn-comments/) : A Chrome extension telling you if the page you’re visiting has been commented on HN.
@@ -21,6 +19,9 @@
 - [whatfont](http://chengyinliu.com/whatfont.html) : What is the easiest way to find out the fonts used in a webpage? Firebug or Webkit Inspector? No, that's too complicated. It should be just a click away.
 
 
+## Theme
+
+- [ThemeBeta](http://www.themebeta.com/) : a web site for Theme Designers to create and share Chrome Themes online.
 
 
 

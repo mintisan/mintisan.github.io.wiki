@@ -88,6 +88,9 @@
 
 - [The Ganssle Group](http://www.ganssle.com/) : I'm Jack Ganssle (bio) and I'm on a mission to help developers produce better products faster. My weekly column on embedded.com, seminars and the 1200+ articles on this site all show better ways to build embedded products, while maximizing the fun of engineering hardware and firmware.
 - [EmbeddedGuru](http://embeddedgurus.com/) : Embedded Gurus is a blog-driven website dedicated to improving the quality and reliability of embedded software. Each of our bloggers is an expert in a different area of embedded software architecture or process, including subjects such as efficient C, embedded C++, coding standards, device drivers, FPGA design, embedded Linux, real-time operating systems, state machines, and user interface design.
+- [SimpleEmbedded](http://www.simplyembedded.org/) : Simply Embedded is a website dedicated to teaching and collaborating on embedded programming projects. All of the projects will be completely free and open source, as will the development tools used. The first series is intended for those who have little experience with embedded software but have a decent understanding of the C programming language. It is a great resource for hobbyists, novice programmers, CS/EE students and hardware designers alike who could benefit from a better understanding of software. I encourage questions and discussions in the comments section and will be available to provide guidance along the way. The projects will be as real-world and practical as possible. The goal is to provide you with knowledge that is applicable to other projects and platforms.
+
+
 
 ## 资讯
 
@@ -113,6 +116,10 @@
 - [ASM80](http://www.asm80.com/) : ASM80 is an online IDE to code in 8bit microprocessors assembler (8080, 8085..). It has a compiler and a debugger built-in.
 - [Assembler Simulator](http://schweigi.github.io/assembler-simulator/) : Simple 8-bit Assembler Simulator
 
+
+## OS
+
+- [Minoca OS](http://www.minocacorp.com/) : Minoca OS is a general purpose operating system designed specifically for feature-rich embedded devices. It's got all the high-level functionality that you've come to expect from an operating system, but offers it in a fraction of the memory footprint.
 
 
 

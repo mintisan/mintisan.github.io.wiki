@@ -25,6 +25,7 @@
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
 - [Libmill](http://libmill.org/index.html) : Go-style concurrency in C
+- [Libdill](http://libdill.org/) : Structured Concurrency for C
 - [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 

@@ -11,6 +11,8 @@
 
 ## 书籍
 
+- [The Go Programming Language](http://www.gopl.io/)
+- [Go程序设计语言](https://bitbucket.org/golang-china/gopl-zh/wiki/Home)
 - [Go Books](https://github.com/dariubs/GoBooks)
 - [build-web-application-with-golang](https://github.com/astaxie/build-web-application-with-golang) : A golang ebook intro how to build a web with golang
 - [Network programming with Go](http://jan.newmarch.name/go/)

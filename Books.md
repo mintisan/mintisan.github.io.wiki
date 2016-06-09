@@ -28,6 +28,8 @@
 - [JustFreeBooks](http://www.justfreebooks.info/) : JustFreeBooks searches the content of more than 700 web sites, including gutenberg.org, wikibooks.org and archive.org . With JustFreeBooks you can find all sorts of free ebooks for your Kindle, Nook or tablet: public domain texts, open books, free audiobooks and more. Just type in the search box the title, author or theme you want to find.
 - [BookZZ](http://zh.bookzz.org/) : 世界最大的 电子图书馆藏 .
 - [殆知阁古籍](http://122.200.75.13/)
+- [Library Genesis](http://gen.lib.rus.ec/)
+- [myesci](http://ebooks.myesci.com/)
 
 
 

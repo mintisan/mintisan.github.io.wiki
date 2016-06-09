@@ -1,8 +1,10 @@
 
-## 导航
+## Navigation
+
 - [设计师网址导航](http://hao.uisdc.com/)
 - [UID123网址导航](http://www.uid123.com/)
 - [QQ设计导航](http://idesign.qq.com/)
+- [doyoudo](http://doyoudo.com/resources)
 - [UI Design](http://uxdesign.cc/)
 - [UX Project Checklist](http://uxchecklist.github.io/)
 - [Learn Design Priciples](http://learndesignprinciples.com/) : Learn about design principles and see how they can be applied from architecture to product design.
@@ -65,7 +67,8 @@
 - [ecomm.design](https://ecomm.design/) : Design & Tech Inspiration for eCommerce
 - [Gear Award](http://gearaward.com/inspiration.html) : Curated gallery of digital artworks.
 - [RunJS](http://runjs.cn/square)
-
+- [Adobe Spark](https://spark.adobe.com/) : Turn your ideas into impactful social graphics, web stories and animated videos—in minutes.
+- [onion design](http://www.oniondesign.com.tw/)
 
 
 
@@ -205,6 +208,7 @@
 - [文悦新青年体](http://wytype.com/typeface/WenYue-XinQingNianTi/) : 复古风格美术黑
 - [Fontea](https://fontea.madebysource.com/) : 700 Google fonts in your Photoshop. We are not breaking native experience. It’s a part of Photoshop, it’s a plugin.
 - [knile](http://knile.net/)
+- [ALMA MONO](http://almamono.com/) : Alma Mono is a monospace typeface that comes in five weights and is created to help out with relief & charity efforts. All proceeds are donated.
 - Tutorial
     + [Web typography for non-designers](https://www.presslabs.com/blog/web-typography-for-non-designers/)
 
@@ -250,6 +254,8 @@
 - [Color Lovers](http://www.colourlovers.com/) : Share Your Color Ideas & Inspiration.
 - [Color Lisa](http://colorlisa.com/) : Color palette masterpieces from the world's greatest artists
 - [Color Koya](http://color.koya.io/) : "Compliment each other like colors"
+- [colicious](http://colicious.ga/) : random one color
+- [Color Schemr](http://colorschemr.com/) : Generate your always aspiring Color Scheme with jaw-dropping feature list
 
 #### Programming Color
 
@@ -260,6 +266,7 @@
 - [Style Sheets](https://stylesheets.co/)
 - [Landing](http://www.landingfolio.com/) : The best landing page designs for your inspiration.
 - [quickMockup](http://jdittrich.github.io/quickMockup/)
+
 
 ## 教程
 

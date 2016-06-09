@@ -40,3 +40,8 @@
 ## Golang
 
 - [Gobot](http://gobot.io/) : Gobot is a framework for robotics, physical computing, and the Internet of Things, written in the Go programming language
+
+
+## Elixir
+
+- [Nerves](http://nerves-project.org/) : craft bulletproof firmware in the stunningly productive elixir language

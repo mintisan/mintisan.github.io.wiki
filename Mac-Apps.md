@@ -142,6 +142,7 @@
 ## Blog
 
 - [Tip for Mac](http://www.tip4mac.com/)
+- [轻松玩 Mac](http://www.easytimetv.com/)
 
 
 

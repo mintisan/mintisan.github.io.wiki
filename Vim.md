@@ -7,6 +7,7 @@
 http://www.vim.org/
 
 ## IDE
+
 - GVim
 - [yavide](https://github.com/JBakamovic/yavide):Modern C/C++ integrated development environment
 - [VimR](http://vimr.org/)
@@ -34,6 +35,7 @@ http://www.vim.org/
 
 
 ## 教程
+
 - [所需即所获：像 IDE 一样使用 vim](https://github.com/yangyangwithgnu/use_vim_as_ide)
 - [Vim as an IDE](https://github.com/jez/vim-as-an-ide)
 - [Vimer的程序世界](http://www.vimer.cn/)
@@ -62,11 +64,14 @@ http://www.vim.org/
 - [Vim Tutorial](http://www.openvim.com/tutorial.html)
 - [Segmentfault Vim Blog](https://segmentfault.com/t/vim/blogs)
 
+
 ## 快捷键
+
 - [Vim Cheat Sheet](http://michael.peopleofhonoronly.com/vim/)
 
 
 ## 书籍
+
 - [A Byte of Vim](http://www.swaroopch.com/notes/vim/)
 - Hacking Vim 7.2
 - Learn the Vi and Vim Editors
@@ -81,6 +86,11 @@ http://www.vim.org/
 
 
 ## 资讯
+
 - [Reddit Vim](http://www.reddit.com/r/vim/)
 - [Vimer 的程序世界](http://www.vimer.cn/category/vim)
 
+
+## 讨论
+
+- [Why Atom Can’t Replace Vim](https://medium.com/@mkozlows/why-atom-cant-replace-vim-433852f4b4d1#.3q7mculmz)

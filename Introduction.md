@@ -23,3 +23,4 @@
 - [Linear Algebra Review and Reference](http://cs229.stanford.edu/section/cs229-linalg.pdf)
 - [A Children’s Picture-book Introduction to Quantum Field Theory](http://www.ribbonfarm.com/2015/08/20/qft/)
 - [How DNS Works](https://howdns.works/) : A fun and colorful explanation of how DNS works.
+- [Markov Chains](http://setosa.io/blog/2014/07/26/markov-chains/index.html) : A visual explanation of markov chains
