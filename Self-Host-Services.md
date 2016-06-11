@@ -14,6 +14,9 @@
 - [Phabricator](http://phabricator.org/) : Phabricator, an open source, software development platform
 - [RocketChat](https://rocket.chat/) : RocketChat is a polished, extensible Slack alternative. It supports video and audio conferencing (which Slack lacks), link previews and file sharing, and has native clients for Windows, OS X, Linux, Android and iOS.
 - [Open Project](https://www.openproject.org/) : OpenProject is free and open source software for project management with a wide set of features and plugins and an active international community.
+- [Vector](https://vector.im/) : Vector is a simple yet elegant interface that securely brings all your conversations and applications together in one place.
+
+
 
 
 ## BBS

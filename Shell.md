@@ -32,12 +32,16 @@
 - [Bash Pitfalls](http://mywiki.wooledge.org/BashPitfalls) : This page shows common errors that Bash programmers make. These examples are all flawed in some way.
 - [Bash Reference Sheet](http://mywiki.wooledge.org/BashSheet)
 - [Google Shell Style Guide](https://google.github.io/styleguide/shell.xml)
+- [Shell 教程](http://www.runoob.com/linux/linux-shell.html)
 
 ## Books
 
 - [Bash Guide for Beginners](http://www.tldp.org/LDP/Bash-Beginners-Guide/html/) by Machtelt Garrels
 - [BASH Programming - Introduction HOW-TO](http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html) : by Mike G mikkey at dynamo.com.ar
 - [Advanced Bash-Scripting Guide.ABS](http://tldp.org/LDP/abs/html/) : An in-depth exploration of the art of shell scripting by Mendel Cooper
+- [The Linux Command Line](http://linuxcommand.org/)
+- [快乐的 Linux 命令行](http://billie66.github.io/TLCL/index.html) : The Linux Command Line 的中文版
+- [Linux Shell Scripting Tutorial (LSST) v2.0](https://bash.cyberciti.biz/guide/Main_Page)
 
 ## Resources
 

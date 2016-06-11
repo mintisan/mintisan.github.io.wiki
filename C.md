@@ -8,6 +8,9 @@
 - [C11 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
 
 ## Compiler
+
+- [GCC](https://gcc.gnu.org/)
+- [LLVM](http://llvm.org/)
 - [8cc C Compiler](https://github.com/rui314/8cc) : 8cc is a compiler for the C programming language. It's intended to support all C11 language features while keeping the code as small and simple as possible.
 
 
@@ -20,6 +23,7 @@
 - [GNU Coding Standards](https://www.gnu.org/prep/standards/)
 
 ## Library
+
 - [The GNU C Library (glibc)](https://www.gnu.org/software/libc/)
 - [Embedded GLIBC (EGLIBC) ](http://www.eglibc.org/home) : a variant of the GNU C Library (GLIBC) that was designed to work well on embedded systems. (Abandoned)
 - [A list of open source C libraries](http://en.cppreference.com/w/c/links/libs)
@@ -29,25 +33,33 @@
 - [Libdill](http://libdill.org/) : Structured Concurrency for C
 - [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
+- [Awesome C++](https://cpp.libhunt.com/) : A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things
+
 
 ## Faq
+
 - http://c-faq.com/
 
 ## Project
-- http://www.buildyourownlisp.com/contents
+
+- [Build Your Own Lisp](http://www.buildyourownlisp.com/contents)
 - [CSpider](https://github.com/xonce/CSpider)
 
 
 ## Learn
+
+- [C programming Interview questions and answers](http://www.cquestions.com/)
 - [C Programming](http://www.cprogramming.com/)
 - [Learn C The Hard Way](http://c.learncodethehardway.org/book/)
 
 
 ## Tool
+
 - [GDB](http://web.archive.org/web/20140910051410/http://www.dirac.org/linux/gdb/)
 - [Valgrind](http://www.cprogramming.com/debugging/valgrind.html)
 
 ## OOC
+
 - [[交流][微知识]模块的封装（一）：C语言类的封装](http://www.amobbs.com/thread-5505499-1-1.html)
 - [[交流][微知识]模块的封装（二）：C语言类的继承和派生](http://www.amobbs.com/thread-5539888-1-1.html)
 - [[交流][微知识]模块的封装（三）：无伤大雅的形式主义](http://www.amobbs.com/thread-5582609-1-1.html)

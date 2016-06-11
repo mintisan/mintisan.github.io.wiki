@@ -74,6 +74,7 @@
 - [Working With Code Snippets In Sublime Text][16]
 - [The Best Plugins for Sublime Text][21]
 - [Some things beginners might not know about Sublime Text](http://blog.alainmeier.com/post/27255145114/some-things-beginners-might-not-know-about-sublime)
+- [Sublime Tutor](https://sublimetutor.com/) : An interactive in-editor keyboard shortcuts tutorial for Sublime Text 3
 
 
 ## 书籍
