@@ -30,6 +30,8 @@
 - [Python Tips](https://pythontips.com/)
 - [Python Programming By Example](https://realpython.com/)
 - [Python For Engineers](http://pythonforengineers.com/)
+- [Python Tutorial Written by Sam Allen](http://www.dotnetperls.com/python)
+
 
 ## 在线
 
