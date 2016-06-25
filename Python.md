@@ -23,7 +23,7 @@
 - [W3CSchool Python](http://www.w3cschool.cc/python/python-tutorial.html)
 - [Learning Django web development](http://ratancs.github.io/learning-django-web-development/)
 - [Python Programming for the Humanities: An interactive tutorial](http://fbkarsdorp.github.io/python-course/)
-
+- [Python Tutorial Written by Sam Allen](http://www.dotnetperls.com/python)
 
 ## 在线
 - [Online Python Tutor][11] 
