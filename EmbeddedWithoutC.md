@@ -45,3 +45,8 @@
 ## Elixir
 
 - [Nerves](http://nerves-project.org/) : craft bulletproof firmware in the stunningly productive elixir language
+
+
+## Clojure
+
+- [Ferret](http://dropbox.nakkaya.com/builds/ferret-manual.html) : A Hard Real-Time Clojure for Lisp Machines

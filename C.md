@@ -45,6 +45,9 @@
 - [Build Your Own Lisp](http://www.buildyourownlisp.com/contents)
 - [CSpider](https://github.com/xonce/CSpider)
 
+## Book
+
+- [笨办法学C 中文版](https://www.gitbook.com/book/wizardforcel/lcthw/details)
 
 ## Learn
 

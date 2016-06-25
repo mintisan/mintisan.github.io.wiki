@@ -2,7 +2,7 @@
 
 
 
-## 官网
+## Homepage
 
 http://www.vim.org/
 
@@ -14,7 +14,7 @@ http://www.vim.org/
 - [MacVim](https://github.com/b4winckler/macvim)
 - [Kakoune](http://kakoune.org/) : mawww's experiment for a better code editor
 
-## 插件
+## Plugin
 
 - [**Vim Awesome**](http://vimawesome.com/)
 - [Vundle, the plug-in manager for Vim](https://github.com/gmarik/Vundle.vim)
@@ -22,8 +22,9 @@ http://www.vim.org/
 - [使用 Vundle 管理 Vim 插件](http://blog.log4d.com/2012/04/vundle/)
 - [VIM常用插件](http://edyfox.codecarver.org/html/vimplugins.html)
 - [Vim Plugins for Node](https://github.com/joyent/node/wiki/Vim-Plugins)
+- [~/.vim/colors](http://vimcolors.com/)
 
-## 配置
+## Config
 
 - https://github.com/ma6174/vim
 - https://github.com/spf13/spf13-vim
@@ -34,7 +35,7 @@ http://www.vim.org/
 - https://github.com/robbyrussell/oh-my-zsh
 
 
-## 教程
+## Tutorial
 
 - [所需即所获：像 IDE 一样使用 vim](https://github.com/yangyangwithgnu/use_vim_as_ide)
 - [Vim as an IDE](https://github.com/jez/vim-as-an-ide)
@@ -65,12 +66,12 @@ http://www.vim.org/
 - [Segmentfault Vim Blog](https://segmentfault.com/t/vim/blogs)
 
 
-## 快捷键
+## Keyshort
 
 - [Vim Cheat Sheet](http://michael.peopleofhonoronly.com/vim/)
 
 
-## 书籍
+## Book
 
 - [A Byte of Vim](http://www.swaroopch.com/notes/vim/)
 - Hacking Vim 7.2
@@ -85,12 +86,12 @@ http://www.vim.org/
 
 
 
-## 资讯
+## Resource
 
 - [Reddit Vim](http://www.reddit.com/r/vim/)
 - [Vimer 的程序世界](http://www.vimer.cn/category/vim)
 
 
-## 讨论
+## Discuss
 
 - [Why Atom Can’t Replace Vim](https://medium.com/@mkozlows/why-atom-cant-replace-vim-433852f4b4d1#.3q7mculmz)

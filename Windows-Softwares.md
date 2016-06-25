@@ -19,10 +19,14 @@
 
 ## 文件查找
 - [Everything](http://www.voidtools.com/)([Listary](http://www.listary.com/)) : 极快速硬盘文件查找
-- [Launchy](http://www.launchy.net/)([ALTRun](http://xbeta.info/altrun.htm)) : 快速启动安装的应用程序
+- [Launchy](http://www.launchy.net/) : 快速启动安装的应用程序
 - [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [我思](http://www.wosi.so/)：Windows 版本的 Alfred
 - [Hain](https://github.com/appetizermonster/Hain) : An 'alt+space' launcher for Windows, built with Electron
+- [ALTRun](https://github.com/etworker/ALTRun) : ALTRun is an alternative Run.
+- [RunZ](https://github.com/goreliu/runz) : 专业的快速启动工具。
+- [ALMRun](https://github.com/chenall/ALMRun) : 快速启动软件,绿色实用，热键管理，程序管理，LUA扩展
+- [Executor](http://executor.dk/) : A multi purpose launcher and more advanced and customizable freeware windows run replacement and more...
 - [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
 - [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
 - [grepWin](http://stefanstools.sourceforge.net/grepWin.html) : grepWin is a simple search and replace tool which can use regular expressions to do its job. This allows to do much more powerful searches and replaces.

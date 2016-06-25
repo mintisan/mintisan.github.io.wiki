@@ -34,6 +34,9 @@
 - [Gopher Academy](http://blog.gopheracademy.com/)
 - [HowIStart](http://howistart.org/posts/go)
 - [rearch!src](http://research.swtch.com/)
+- [Applied Go](https://appliedgo.net/) : Go beyond the Go tutorials
+
+
 
 ## 论坛
 

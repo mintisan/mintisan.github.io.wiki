@@ -1,11 +1,14 @@
 
-## 官网
+## Homepage
+
 - https://www.python.org/
 
-## 导航
+## Navigation
+
 - http://awesome-python.com/
 
-## 社区
+## BBS
+
 - [Python 中文社区][1]
 - [啄木鸟社区][2]
 - [Python China][3]
@@ -13,7 +16,8 @@
 - [Python学习平台][5]
 - [啄木鸟社区](http://wiki.woodpecker.org.cn/moin/)
 
-## 教程
+## Tutorial
+
 - [廖学锋的Python教程][6]
 - [Python Module of the Week][7]
 - [The Python tutorial Python 入门指南][8]
@@ -23,15 +27,19 @@
 - [W3CSchool Python](http://www.w3cschool.cc/python/python-tutorial.html)
 - [Learning Django web development](http://ratancs.github.io/learning-django-web-development/)
 - [Python Programming for the Humanities: An interactive tutorial](http://fbkarsdorp.github.io/python-course/)
-
+- [Python Tips](https://pythontips.com/)
+- [Python Programming By Example](https://realpython.com/)
+- [Python For Engineers](http://pythonforengineers.com/)
 
 ## 在线
+
 - [Online Python Tutor][11] 
 - [LeetCode Problem][12]
 - [Python Knowledge Base](https://www.quantifiedcode.com/knowledge-base/)
 
 
 ## 资讯
+
 - [Python4cn][13]
 - [Python中文精华][14]
 - [Python机器学习][15]
@@ -39,7 +47,9 @@
 
 
 
-## 书籍
+## Book
+
+- [Intermediate Python](http://book.pythontips.com/en/latest/)
 - [Learn Python, Break Python](http://learnpythonbreakpython.com/)
 - [用Python做科学计算](http://sebug.net/paper/books/scipydoc/index.html)
 - [Python Scientific Lecture Notes](http://scipy-lectures.github.io/)
@@ -74,6 +84,7 @@
 - [Neural Networks and Deep Learning][49]
 - [Problem Solving with Algorithms and Data Structures Using Python](http://interactivepython.org/runestone/static/pythonds/index.html)
 - [Explore Flask](https://exploreflask.com/en/latest/)
+- [Computational Statistics in Python](http://people.duke.edu/~ccc14/sta-663/index.html)
 
 
 ## 开源库

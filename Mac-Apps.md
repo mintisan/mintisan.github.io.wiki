@@ -54,6 +54,8 @@
 - [Noizio]
 - [App4Mac](http://app4mac.net/) : 发现最好的
 - [爱应用](http://www.iapps.im/)
+- [Xclient](http://xclient.info/) : Best Free Apps For Mac
+
 
 
 ## 输入法
@@ -77,6 +79,10 @@
 - [iTerms](http://www.iterm2.com/) : iTerm2 is a replacement for Terminal and the successor to iTerm. It works on Macs with OS 10.5 (Leopard) or newer. iTerm2 brings the terminal into the modern age with features you never knew you always wanted.
     + [iTerm2 Material Design](https://github.com/MartinSeeler/iterm2-material-colors) : A color scheme for iTerm2 based on Google's Material Design Color Palette
 - [Dracula Theme](http://zenorocha.github.io/dracula-theme/) : A dark theme for Atom, Alfred, Emacs, iTerm, Slack, Sublime Text, TextMate, Terminal.app, Vim, Xcode, Zsh.
+
+## Window Manager
+
+- [Hocus Focus](http://hocusfoc.us/) : Hocus Focus automatically hides application windows that have been inactive for a certain period of time, leaving only the applications you’re using visible. It’s a great way to keep your screens clutter free and your mind focused on the task at hand.
 
 
 

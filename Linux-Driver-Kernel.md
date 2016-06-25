@@ -1,16 +1,18 @@
 
 
 
-## 官网
+## Homepage
 - https://www.kernel.org/
 - https://github.com/torvalds/linux
 
-## 其他
+## Navgation
+
 - http://free-electrons.com/
 - http://elinux.org/Main_Page
 - [LWN.net](https://lwn.net/) : LWN.net is a reader-supported news site dedicated to producing the best coverage from within the Linux and free software development communities.
 
-## 书籍
+## Book
+
 - [The Linux Kernel](http://www.tldp.org/LDP/tlk/tlk.html)
 - [深入分析Linux内核源码](http://oss.org.cn/kernel-book/)
 - [Linux Kernel in a Nutshell](http://www.kroah.com/lkn/)
@@ -21,7 +23,8 @@
 
 
 
-## 博客
+## Blog
+
 - [内核新手区](http://edsionte.com/techblog/%E5%86%85%E6%A0%B8%E6%96%B0%E6%89%8B%E5%8C%BA)
 - [Linux内核修炼之道](http://blog.csdn.net/fudan_abc/article/category/655796)
 - [Linux 内核之旅](http://www.kerneltravel.net/)
@@ -38,7 +41,8 @@
 - [Make Linux : Embedded Linux Software, Device Drivers](http://www.makelinux.net/)
 
 
-## 教程
+## Tutorial
+
 - [IBM Linux 文档库](http://www.ibm.com/developerworks/cn/views/linux/libraryview.jsp)
 - [使用 /proc 文件系统来访问 Linux 内核的内容](http://www.ibm.com/developerworks/cn/linux/l-proc.html)
 - [Access the Linux kernel using the /proc filesystem](http://www.ibm.com/developerworks/linux/library/l-proc/index.html)
@@ -54,12 +58,15 @@
 
 
 
-## 代码
+## Source Code
+
 - [linux 2.6.11.12代码注释](https://code.csdn.net/chenyu105/linux_kernel_2-6-11-12_comment) : linux 2.6.11.12代码注释。 请结合《深入理解LINUX内核第三版》、《深入理解LINUX网络内幕》、《深入理解LINUX虚拟内存管理》、存储、协议栈相关书籍阅读。
 - [linux-4.3.0代码注释](https://code.csdn.net/xiebaoyou/linux-4-3-0-comment/tree/master/)
 - [Interactive map of Linux kernel](http://www.makelinux.net/kernel_map/)
 
+## Debug
 
+- [Linux Performance](http://www.brendangregg.com/linuxperf.html)
 
 
 

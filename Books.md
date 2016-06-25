@@ -20,6 +20,7 @@
 - [书格](https://shuge.org/)：书格致力于开放式分享、介绍、推荐古本（四九以前的影像本）PDF 
 - [读远](http://readcolor.com/)
 - [看云](http://www.kancloud.cn/) ： 专注于文档在线创作、协作、分享和托管
+- [Readfree](http://readfree.me/)
 
 ## 搜索
 

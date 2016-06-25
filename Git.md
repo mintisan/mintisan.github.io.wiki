@@ -40,6 +40,8 @@ http://git-scm.com/
 - [TortoiseGit](https://tortoisegit.org/)
 - [SourceTree](https://www.sourcetreeapp.com/)
 - [SmartGit](http://www.syntevo.com/smartgit/)
+- [GitUp](https://github.com/git-up/GitUp) : Work quickly, safely, and without headaches. The Git interface you've been missing all your life has finally arrived.
+
 
 
 ## 托管

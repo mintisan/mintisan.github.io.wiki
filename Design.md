@@ -14,13 +14,15 @@
 - [奥格设计](http://www.ogdesign.tw/)
 
 
-## 作品
+## Works Platform
+
 - https://dribbble.com/
 - http://designer.reeoo.com/
 - http://www.templateshock.com/
 - http://www.uigreat.com/
 
-## 社区
+## Communityí
+
 - [UI 中国](http://www.ui.cn/)
 - http://www.uisdc.com/
 - http://www.ui100day.com/
@@ -69,16 +71,20 @@
 - [RunJS](http://runjs.cn/square)
 - [Adobe Spark](https://spark.adobe.com/) : Turn your ideas into impactful social graphics, web stories and animated videos—in minutes.
 - [onion design](http://www.oniondesign.com.tw/)
+- [Messaging Design Kit](https://layer.com/messaging-design-kit) : A design kit for Sketch, containing everything you need to craft beautiful and functional rich messaging experiences.
+- [SiteSee](https://sitesee.co/) : a curated gallery of beautiful, modern websites.
 
 
 
 ## 辅助工具
+
 - [PP鸭](http://ppduck.com/)
 - [Folio](http://folioformac.com/) : Simple version control for Designers
 - [云瑞](http://www.yunrui.co/)
 
 
-## 素材
+## Resources
+
 - [Pixel Sloth](http://pixelsloth.com/) : Collecting Daily Design Freebies From Awesome Places
 - [NOW UI KIT](http://www.invisionapp.com/now) : A beautiful cross-platform UI kit. Yours free.
 - [NicePSD](http://www.nicepsd.com/)
@@ -92,10 +98,11 @@
 - [Hacking UI](http://hackingui.com/best-design-resources/)
 - [SlugBay](https://www.slugbay.com/#!/home) : WHERE DEVELOPERS FIND THE BEST RESOURCES
 - [Epic pxls](http://www.epicpxls.com/) : Epic Pxls is brought to you by Epic Coders a small design and development agency based in Timisoara, Romania.
+- [Elegant Vector Kit with 60 Workspace Elements(Apple Product)](https://market.photoshoplady.com/product/elegant-vector-kit-with-60-workspace-elements/)
 
 
+### Picture
 
-### Pic
 - [LibreStock](http://librestock.com/) : search through 30,788 high quality do-what-ever-you-want stock photos
 - [Stock Up](http://www.sitebuilderreport.com/stock-up) : Search 26 high-quality, free stock photo websites in one place.
 - [PixaBay](https://pixabay.com/)
@@ -145,6 +152,7 @@
 - [Mark Maker](http://emblemmatic.org/markmaker/) : Generate Logo Design
 
 ### Icon
+
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
 - [IcoMoon](https://icomoon.io/)
 - [IconPNG](http://www.iconpng.com/)
@@ -186,6 +194,7 @@
 
 
 ### Font
+
 - [免费中文字体](https://github.com/zenozeng/Free-Chinese-Fonts)
 - [Adobe TypeKit](https://typekit.com/)
 - [Dafont](http://www.dafont.com/)
@@ -212,7 +221,8 @@
 - [ALMA MONO](http://almamono.com/) : Alma Mono is a monospace typeface that comes in five weights and is created to help out with relief & charity efforts. All proceeds are donated.
 - Tutorial
     + [Web typography for non-designers](https://www.presslabs.com/blog/web-typography-for-non-designers/)
-
+- [Google Fonts](https://fonts.google.com/)
+- [apple-sans-adjectives](http://appleadjectiv.es/) : Introducing the new font, apple-sans-adjectives.
 
 
 #### Programming Font
@@ -229,12 +239,16 @@
 - [Courier Prime Code](http://quoteunquoteapps.com/courierprime/) : It’s Courier, just better.
 - [Ubuntu Mono](http://font.ubuntu.com/) : It is a unique, custom designed font that has a very distinctive look and feel.
 - [mononoki](https://madmalik.github.io/mononoki/) : a font for programming and code review
+- [Anonymous Pro](http://www.marksimonson.com/fonts/view/anonymous-pro) : a family of four fixed-width fonts designed with coding in mind.
+- [DejaVu Sans Mono](http://dejavu-fonts.org/wiki/Main_Page)
+- [Droid Sans Mono](https://damieng.com/blog/2007/11/14/droid-font-family-courtesy-of-google-ascender)
 
 
 
 
 
 ### Color
+
 - [配色神器](http://www.fancynode.com/)
 - [Adobe Kuler](https://color.adobe.com/zh/create/color-wheel/)
 - [Coolors.co](http://coolors.co/)
@@ -270,7 +284,7 @@
 - [quickMockup](http://jdittrich.github.io/quickMockup/)
 
 
-## 教程
+## Tutorial
 
 - [doyoudo](http://doyoudo.com/) : 视频教程
 
