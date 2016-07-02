@@ -254,7 +254,6 @@
 
 ### Color
 
-- [配色神器](http://www.fancynode.com/)
 - [Adobe Kuler](https://color.adobe.com/zh/create/color-wheel/)
 - [Coolors.co](http://coolors.co/)
 - [Web Colour Data](http://webcolourdata.com/)
@@ -263,7 +262,7 @@
 - [UI Palette](http://www.uipalette.net/) : UI colors, tools & trends all in one place
 - [Swiss Colors](http://swisscolors.net/) : swiss style color picker
 - [HexWalk](http://hexwalk.in/)
-- []Color Tab(http://colorhunt.co/tab/)
+- [Color Tab](http://colorhunt.co/tab/)
 - [Kromatic](http://kromatic.thoughtbot.com/) : A standalone Mac utility that helps you come up with names for the colors you use in your design and development projects using the built-in OS X color picker.
 - [Pltts](http://pltts.me/)
 - [colorfavs](http://www.colorfavs.com/) : Create a Palette from an Image
@@ -284,6 +283,13 @@
 
 - [solarized](http://ethanschoonover.com/solarized) : Precision colors for machines and people
 - [monokai](https://www.google.com.sg/search?q=monokai) : 
+
+#### Tool
+
+- [配色神器](http://www.fancynode.com/) : [Windows | macOS] 
+- [sip](http://sipapp.io/) : The best way to collect, organize & share your colors.[iOS | macOS] 
+- [Skala Color](https://bjango.com/mac/skalacolor/) : An extraordinary color picker for designers and developers [macOS]
+
 
 ### Layout
 - [Style Sheets](https://stylesheets.co/)
