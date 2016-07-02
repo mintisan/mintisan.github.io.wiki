@@ -137,7 +137,8 @@
 - [New OldStock Photos](http://nos.twnsnd.co/) : VINTAGE PHOTOS FROM THE PUBLIC ARCHIVES. FREE OF KNOWN COPYRIGHT RESTRICTIONS. RECAPTURING HISTORY.
 - [Life of Pix](http://www.lifeofpix.com/) : FREE HIGH-RESOLUTION PHOTOS, NO COPYRIGHTS RESTRICTIONS. 
 - [PNG Image](http://pngimg.com/) : PNG images and cliparts for web design
-
+- [Wallions](http://wallions.com/) : Wallions is where people discover and share the highest and greatest quality wallpapers.
+- [picjumbo](https://picjumbo.com/) : free stock photos
 
 
 ### logo
@@ -187,6 +188,8 @@
 - [World Vector Logo](https://worldvectorlogo.com/)
 - [primaries](http://www.parakeet.co/primaries/) : perfect for just about any app
 - [Maki Icons](https://www.mapbox.com/maki-icons/) : Maki is an icon set made for map designers. Maki includes 114 icons for common points of interest like parks, museums, and places of worship. 
+- [to [icon]](http://www.toicon.com/) : One late summer day in Amsterdam, we were working on a project for a 3D printing client. We were struggling with a series of metaphors – how could we illustrate verbs like to level or to extrude or to preheat or to slice? Furthermore, what metaphors effectively communicate these verbs to engineers operating laser sintering machines? The idea for to [icon] was born.
+- [GitHub Octicons](https://octicons.github.com/) : Your project. GitHub's icons.
 
 
 
@@ -196,7 +199,7 @@
 ### Font
 
 - [免费中文字体](https://github.com/zenozeng/Free-Chinese-Fonts)
-- [Adobe TypeKit](https://typekit.com/)
+- [Adobe TypeKit](https://typekit.com/) : Typekit is a subscription font service that brings thousands of fonts from foundry partners into one library for quick browsing, easy use on the web or in applications, and endless typographic inspiration.
 - [Dafont](http://www.dafont.com/)
 - [Font CDN](http://fontcdn.org/)
 - [Type Wolf](http://www.typewolf.com/)
@@ -243,7 +246,9 @@
 - [DejaVu Sans Mono](http://dejavu-fonts.org/wiki/Main_Page)
 - [Droid Sans Mono](https://damieng.com/blog/2007/11/14/droid-font-family-courtesy-of-google-ascender)
 
+#### Tool
 
+- [FontFit](http://www.fontfit.com/)
 
 
 
@@ -272,6 +277,7 @@
 - [colicious](http://colicious.ga/) : random one color
 - [Color Schemr](http://colorschemr.com/) : Generate your always aspiring Color Scheme with jaw-dropping feature list
 - [Palette](http://0xrgb.com/) : modern color picker
+- [brand-colors](http://brand-colors.com/) : A 1100+ color collection available in sass, less, stylus and css
 
 #### Programming Color
 

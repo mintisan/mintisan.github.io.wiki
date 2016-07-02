@@ -19,6 +19,7 @@
 - [好学网](http://www.haoxue.com/)
 - [51CTO 学院](http://edu.51cto.com/)
 - [墨家](http://mojiax.com/)：Mo+官博——Mo+是一个新型的知识检索和经验协作社区，帮助人们分享和检索最优质的在线学习资源，改变你获取和分享知识的方式。
+- [MokoVersity](https://www.mokoversity.com/) : MokoVersity 第一個版本於 2013 年 7 月上線，最早是 Moko365 所開發的開放式線上課程平臺（MOOC）
 
 
 ## 国内平台(杂七杂八)
