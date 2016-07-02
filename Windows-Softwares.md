@@ -31,6 +31,11 @@
 - [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
 - [grepWin](http://stefanstools.sourceforge.net/grepWin.html) : grepWin is a simple search and replace tool which can use regular expressions to do its job. This allows to do much more powerful searches and replaces.
 
+## 鼠标键盘
+
+- [AutoHotkey](https://autohotkey.com/)
+- [按键精灵](http://www.anjian.com/)
+
 ## 下载工具
 - [PicoTorrent](http://www.picotorrent.org/) : PicoTorrent is designed to be a tiny, easy-to-use BitTorrent client with low memory usage.(Open Source)
 - [EagleGet](http://www.eagleget.com/) : free, simple, video-download
