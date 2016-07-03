@@ -17,7 +17,7 @@ http://linuxscoop.com/
 - [**Antergos**](https://antergos.com/) : (HiDPI)
 - [**PapyrOS**](http://papyros.io/) : Bringing modern features and Material Design to Linux
 - [**Manjaro Linux**](https://manjaro.github.io/)
-
+- [VeltOS](https://velt.io/): a user-designed operating system for laptop or PC
 
 ## [Debian](https://www.debian.org/)
 
