@@ -7,6 +7,11 @@
 
 - http://awesome-python.com/
 
+## Blog
+
+- [Guido van Rossum](https://www.python.org/~guido/) : the author of the Python programming language [[twitter](https://twitter.com/gvanrossum)]
+- [David Beazley](http://www.dabeaz.com/) : the author of the Python Essential Reference (Addison-Wesley) and Python Cookbook, 3rd Ed. (O'Reilly Media) [[twitter](https://twitter.com/dabeaz)]
+
 ## BBS
 
 - [Python 中文社区][1]
