@@ -50,3 +50,7 @@
 ## Clojure
 
 - [Ferret](http://dropbox.nakkaya.com/builds/ferret-manual.html) : A Hard Real-Time Clojure for Lisp Machines
+
+## Scheme
+
+- [TinyScheme](http://tinyscheme.sourceforge.net/home.html) : a lightweight Scheme interpreter that implements as large a subset of R5RS as was possible without getting very large and complicated.

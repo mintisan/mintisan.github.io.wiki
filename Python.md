@@ -11,6 +11,8 @@
 
 - [Guido van Rossum](https://www.python.org/~guido/) : the author of the Python programming language [[twitter](https://twitter.com/gvanrossum)]
 - [David Beazley](http://www.dabeaz.com/) : the author of the Python Essential Reference (Addison-Wesley) and Python Cookbook, 3rd Ed. (O'Reilly Media) [[twitter](https://twitter.com/dabeaz)]
+- [Pythonic Perambulations](https://jakevdp.github.io/) : Musings and ramblings through the world of Python and beyond
+
 
 ## BBS
 
@@ -36,7 +38,7 @@
 - [Python Programming By Example](https://realpython.com/)
 - [Python For Engineers](http://pythonforengineers.com/)
 - [Python Tutorial Written by Sam Allen](http://www.dotnetperls.com/python)
-
+- [Data School](http://www.dataschool.io/) : Python for Data Science
 
 ## 在线
 
@@ -57,6 +59,8 @@
 ## Book
 
 - [Intermediate Python](http://book.pythontips.com/en/latest/)
+- [Python进阶](https://github.com/eastlakeside/interpy-zh) : Intermediate Python 中文版
+- [Python 学习笔记](https://github.com/qyuhen/book)
 - [Learn Python, Break Python](http://learnpythonbreakpython.com/)
 - [用Python做科学计算](http://sebug.net/paper/books/scipydoc/index.html)
 - [Python Scientific Lecture Notes](http://scipy-lectures.github.io/)

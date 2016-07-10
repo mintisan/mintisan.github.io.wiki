@@ -139,6 +139,7 @@
 - [PNG Image](http://pngimg.com/) : PNG images and cliparts for web design
 - [Wallions](http://wallions.com/) : Wallions is where people discover and share the highest and greatest quality wallpapers.
 - [picjumbo](https://picjumbo.com/) : free stock photos
+- [pexels](https://www.pexels.com/) : Best free stock photos in one place.
 
 
 ### logo
@@ -227,6 +228,7 @@
 - [Google Fonts](https://fonts.google.com/)
 - [apple-sans-adjectives](http://appleadjectiv.es/) : Introducing the new font, apple-sans-adjectives.
 - [San Francisco](https://developer.apple.com/fonts/) : The system font for OS X, iOS, watchOS, and now tvOS.
+- [Random Font](https://randomfont.com/)
 
 #### Programming Font
 - [codeface](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
@@ -278,6 +280,7 @@
 - [Palette](http://0xrgb.com/) : modern color picker
 - [brand-colors](http://brand-colors.com/) : A 1100+ color collection available in sass, less, stylus and css
 - [Material Palette](http://www.materialpalette.com/) : Android Online Material Color
+- [Nippon Colors](http://nipponcolors.com/)
 
 #### Programming Color
 

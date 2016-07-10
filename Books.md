@@ -6,6 +6,8 @@
 - [IT Books](http://it-ebooks.info/)
 - [Ebook-DL](http://ebook-dl.com/) : ALL EBOOKS IS COMPLETELY FREE
 - [BookDL(Wow! eBook)](http://bookdl.com/)
+- [avxhome](http://avxhome.in/ebooks/programming_development)
+- [Fox Ebooks](http://www.foxebook.net/)
 - [Free Computer Books](http://freecomputerbooks.com/)
 - [Syncfusion](https://www.syncfusion.com/resources/techportal/ebooks) : 90+ e-books on popular technologies for free
 - [GitBook](https://www.gitbook.com/)
@@ -21,6 +23,9 @@
 - [读远](http://readcolor.com/)
 - [看云](http://www.kancloud.cn/) ： 专注于文档在线创作、协作、分享和托管
 - [Readfree](http://readfree.me/)
+- [Freely available programming books](https://github.com/vhf/free-programming-books) : This list initially was a clone of [stackoverflow - List of Freely Available Programming Books by George Stocker.](http://web.archive.org/web/20130824154208/http://stackoverflow.com/a/392926) Now updated, with dead links gone and new content.
+
+
 
 ## 搜索
 

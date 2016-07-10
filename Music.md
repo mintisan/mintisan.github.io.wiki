@@ -11,8 +11,8 @@
 
 - [豆瓣 FM](http://douban.fm/)
 - [Music for Programming](http://musicforprogramming.net/)
-- [Jing.fm](http://jing.fm/)
-
+- ~[Jing.fm](http://jing.fm/)~
+- [章鱼FM](https://octo.fm/)
 
 ## CC
 
