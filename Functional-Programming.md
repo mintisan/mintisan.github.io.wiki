@@ -63,4 +63,21 @@
 > Object-Oriented Meets Functional
 
 
+## [OCaml](https://ocaml.org/)
+
+> OCaml is an industrial strength programming language supporting functional, imperative and object-oriented styles
+
+### [Book](https://ocaml.org/learn/books.html)
+
+- [OCaml from the Very Beginning](http://ocaml-book.com/)
+- [The Functional Approach to Programming with Caml](http://pauillac.inria.fr/cousineau-mauny/)
+- [Develop Application using OCaml](http://caml.inria.fr/pub/docs/oreilly-book/)
+- [Real World OCaml](https://realworldocaml.org/)
+
+
+## [F#](http://fsharp.org/)
+
+> F# is a mature, open source, cross-platform, functional-first programming language. It empowers users and organizations to tackle complex computing problems with simple, maintainable and robust code.
+
+
 

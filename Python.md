@@ -101,6 +101,7 @@
 ## 开源库
 ### 科学研究
 - [Numpy](http://www.numpy.org/)
+  + [The NumPy array : a structure for efficient numerical computation](https://hal.inria.fr/inria-00564007/document)
 - [Scipy](http://www.scipy.org/)
 - [Matplotlib](http://matplotlib.org/)
 - [PyBrain][45]
@@ -238,7 +239,7 @@ Acronyms used:
   [8]: http://www.programlife.net/learn/py/tutorial/
   [9]: http://www.cnblogs.com/vamei/archive/2012/09/13/2682778.html
   [10]: http://hujiaweibujidao.github.io/
-  [11]: http://pythontutor.com/
+  [11]: http://www.pythontutor.com/
   [12]: https://oj.leetcode.com/problems/
   [13]: http://simple-is-better.com/
   [14]: http://u.memect.com/python-cn/

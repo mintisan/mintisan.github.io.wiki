@@ -7,7 +7,7 @@
 - [Chrome 资源](https://gochrome.info/)
 - [泡泡翻墙工具箱](https://pao-pao.net/vpn-compare)
 - [菊部受审](http://www.jubushoushen.com/)
-
+- [XiaoLan](https://xiaolan.me/)
 
 ## Google 镜像
 

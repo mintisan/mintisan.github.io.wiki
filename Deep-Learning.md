@@ -32,6 +32,7 @@ http://caffe.berkeleyvision.org/
     + [A Neural Network in 11 lines of Python (Part 1)](https://iamtrask.github.io/2015/07/12/basic-python-network/)
 
 ## 大牛主页
+- [Alex Krizhevsky](https://www.cs.toronto.edu/~kriz/) : the founder of Convolutional neural networks
 - [Geoffrey Hinton](http://www.cs.toronto.edu/~hinton/):[Students](http://www.cs.toronto.edu/~hinton/gradstuphd.html)
 - [Yoshua Bengio](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html):[Students](http://www.iro.umontreal.ca/~bengioy/yoshua_en/students.html)
 - [Yann LeCun](http://yann.lecun.com/)

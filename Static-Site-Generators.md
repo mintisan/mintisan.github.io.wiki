@@ -21,3 +21,8 @@
 - [nanoc](http://nanoc.ws/) : nanoc is a static site generator, fit for building anything from a small personal blog to a large corporate web site.
 - [Small Victories](http://www.smallvictori.es/) : Small Victories takes files in a Dropbox folder and turns them into a website.
 
+
+## 评论
+
+- [多说](http://duoshuo.com/) : 多说评论框是一款WordPress社会化评论插件，可以用新浪微博、腾讯QQ、人人、豆瓣多帐号登录，帮助网站进行社会化媒体优化。
+－ [disqus](https://disqus.com/) : The #1 way to build an audience on your website

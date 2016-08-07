@@ -107,6 +107,7 @@
 - [Responsive Web Design Template](https://github.com/luandro/sketch-responsive-design-template), a template with [Font-Awesome](https://fortawesome.github.io/Font-Awesome/) and [Bootstrap UI Kit](http://bootstrapuikit.com/) as symbols for fast web design.
 - [Sketch iOS Templates](https://github.com/nvk/sketch-ios), a collection of many iOS templates.
 - [Teracy Wireframe Kit](https://github.com/teracyhq/wireframe), created to help speed up your wireframing process. Includes basics UI elements for web, mobile and other devices.
+- [Based UI Kit](https://getstream.io/based-feed-ui-kit-sketch/) : A versatile and comprehensive Feed UI Kit for Sketch. If you’re looking to jumpstart your design with notifications and social feeds, this is the way to do it.
 
 
 ## Other

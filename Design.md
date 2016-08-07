@@ -81,7 +81,7 @@
 - [PP鸭](http://ppduck.com/)
 - [Folio](http://folioformac.com/) : Simple version control for Designers
 - [云瑞](http://www.yunrui.co/)
-
+- [UI Download](http://www.uidownload.com/)
 
 ## Resources
 
@@ -99,6 +99,7 @@
 - [SlugBay](https://www.slugbay.com/#!/home) : WHERE DEVELOPERS FIND THE BEST RESOURCES
 - [Epic pxls](http://www.epicpxls.com/) : Epic Pxls is brought to you by Epic Coders a small design and development agency based in Timisoara, Romania.
 - [Elegant Vector Kit with 60 Workspace Elements(Apple Product)](https://market.photoshoplady.com/product/elegant-vector-kit-with-60-workspace-elements/)
+- [UI 图](http://www.uiimg.com/)
 
 
 ### Picture
@@ -140,6 +141,11 @@
 - [Wallions](http://wallions.com/) : Wallions is where people discover and share the highest and greatest quality wallpapers.
 - [picjumbo](https://picjumbo.com/) : free stock photos
 - [pexels](https://www.pexels.com/) : Best free stock photos in one place.
+
+#### Wallpaper
+
+- [Wallpaper Better](http://www.wallpaperbetter.com/) : Wallpaper Better uses HTML5 SmartCrop technology which can intelligently analyze the main part of a wallpaper and crop it to any device resolutions, thus you can download every wallpaper for your PC, mobile and tablet.
+
 
 
 ### logo
@@ -191,6 +197,8 @@
 - [Maki Icons](https://www.mapbox.com/maki-icons/) : Maki is an icon set made for map designers. Maki includes 114 icons for common points of interest like parks, museums, and places of worship. 
 - [to [icon]](http://www.toicon.com/) : One late summer day in Amsterdam, we were working on a project for a 3D printing client. We were struggling with a series of metaphors – how could we illustrate verbs like to level or to extrude or to preheat or to slice? Furthermore, what metaphors effectively communicate these verbs to engineers operating laser sintering machines? The idea for to [icon] was born.
 - [GitHub Octicons](https://octicons.github.com/) : Your project. GitHub's icons.
+- [Graphic for Olympics](http://www.graphicsforolympics.com/) : Get a free icons set for the Olympics!
+
 
 
 
@@ -231,6 +239,7 @@
 - [Random Font](https://randomfont.com/)
 
 #### Programming Font
+- [Programming Fonts](http://app.programmingfonts.org/) : Test drive over 50 free programming fonts!
 - [codeface](https://github.com/chrissimpkins/codeface) : Typefaces for source code beautification
 - [What are the best programming fonts?](http://www.slant.co/topics/67/~what-are-the-best-programming-fonts)
 - [新时代编程字体推荐](https://www.v2ex.com/t/217878)

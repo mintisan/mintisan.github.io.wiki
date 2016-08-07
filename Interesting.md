@@ -47,5 +47,6 @@ a secure tunnel directly to your computer.
 - [Traffic-Simulation.de](http://www.traffic-simulation.de/)
 - [Berkshire Hathaway 2016 Annual Shareholders Meeting](https://finance.yahoo.com/brklivestream/)
 - [Natron](http://natron.fr/) : Free and open-source compositing software, available for MacOS X, Windows and Linux.
-
+- [Interactive Dynamic Video](http://www.interactivedynamicvideo.com/)
+- [Codemoji](https://codemoji.org) : a fun way to learn about ciphers
 

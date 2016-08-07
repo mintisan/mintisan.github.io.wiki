@@ -6,6 +6,7 @@
 - [Thimble](https://thimble.mozilla.org/) : Thimble is an online code editor that makes it easy to create and publish your own web pages while learning HTML, CSS & JavaScript.
 - [Full Stack Web School](https://makerscabin.com/web) : Ready to become a full stack web developer?
 - [菜鸟笔记](http://www.runoob.com/)
+- [Laravist](https://laravist.com/) : 从这里开始成为现代的 Web 开发工程师
 
 ## Template
 
@@ -33,6 +34,7 @@ for developing fast and powerful web interfaces.
 - [Simple](http://siimple.juanes.xyz/) : Minimal CSS framework for flat and clean designs.
 - [pills](http://arkpod.in/pills) : A simple responsive CSS Grid for humans. 
 - [Picnic CSS](http://picnicss.com/) : Lightweight and beautiful library
+- [Bulma](http://bulma.io/) : A modern CSS framework based on Flexbox
 
 
 
