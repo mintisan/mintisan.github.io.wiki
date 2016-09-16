@@ -3,6 +3,7 @@
 - [FABIEN SANGLARD'S WEBSITE](http://fabiensanglard.net/) : a C game programmer
 
 ## Standard
+- [comp.lang.c](http://clc-wiki.net/wiki/Main_Page)
 - [C89] : 
 - [C99 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf) 
 - [C11 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
