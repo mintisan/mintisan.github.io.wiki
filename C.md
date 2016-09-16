@@ -4,7 +4,8 @@
 
 ## Standard
 - [comp.lang.c](http://clc-wiki.net/wiki/Main_Page)
-- [C89] : 
+- [C89/C90](http://read.pudn.com/downloads133/doc/565041/ANSI_ISO%2B9899-1990%2B[1].pdf)
+- [The New C Standard (C90 and C++)](http://www.coding-guidelines.com/cbook/c90c++.pdf)
 - [C99 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1124.pdf) 
 - [C11 standard final draft](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf)
 
