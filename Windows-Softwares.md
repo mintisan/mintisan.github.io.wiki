@@ -1,7 +1,8 @@
 
 # 包管理工具
 - [Scoop](http://scoop.sh/) : A command-line installer for Windows
-- [Chocolatey Gallery](https://chocolatey.org/) : Chocolatey NuGet is a Machine Package Manager, somewhat like apt-get, but built with Windows in mind.
+- [Chocolatey Gallery](https://chocolatey.org/) : Machine Package Manager, somewhat like apt-get, but built with Windows in mind.
+- [NuGet](https://www.nuget.org/) : the package manager for the Microsoft development platform including .NET. 
 
 
 

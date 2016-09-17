@@ -29,3 +29,4 @@
 
 ## 模版
 - [ResumeSample](https://github.com/geekcompany/ResumeSample)
+- [**joyeecheung' resume**](https://github.com/joyeecheung/resume) : Reads resume data from a JSON file and generates a static web page for it.

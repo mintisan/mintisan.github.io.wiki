@@ -1,3 +1,6 @@
+
+[Open Source Hardware Association](http://www.oshwa.org/)  : [Definition](http://www.oshwa.org/definition/)
+
 ## Arduino
 
 > Arduino is an open-source electronics platform based on easy-to-use hardware and software. It's intended for anyone making interactive projects.
@@ -28,6 +31,15 @@
 - Github：https://github.com/raspberrypi
 - 树莓派论坛：http://shumeipai.net/forum.php
 - RaspMap v0.2 : http://raspmap.everpi.net/
+
+### Tool
+
+- [PiBakery](http://www.pibakery.org/) : The easiest way to setup a Raspberry Pi
+
+### Image
+
+- [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
+
 
 ## pcDuino
 

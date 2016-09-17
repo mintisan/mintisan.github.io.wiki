@@ -19,7 +19,8 @@
 - [炼数成金](http://f.dataguru.cn/forum.php?mod=forumdisplay&fid=46&page=1)
 - [Legally Free Computer Books](http://www.onlineprogrammingbooks.com/?utm_source=qdan.me#/)
 - [DevFreeBooks](http://devfreebooks.org/)
-- [书格](https://shuge.org/)：书格致力于开放式分享、介绍、推荐古本（四九以前的影像本）PDF 
+- [书格](https://shuge.org/：书格致力于开放式分享、介绍、推荐古本（四九以前的影像本）PDF
+- [我爱 Kindle](http://52kindle.top/)
 - [读远](http://readcolor.com/)
 - [看云](http://www.kancloud.cn/) ： 专注于文档在线创作、协作、分享和托管
 - [Readfree](http://readfree.me/)
@@ -57,6 +58,9 @@
 - [Good Reads](http://www.goodreads.com/)
 - [书单](http://shudan.moadd.com/)：收录推荐全球优质书单
 - [Bookcelerator](https://bookcelerator.com/) : The top books that will make you smarter
+- [Bookshelf](https://booknshelf.com/) : A place to discover great books, bookshelves and share them with your friends.
+
+
 
 
 ## 书评

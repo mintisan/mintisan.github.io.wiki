@@ -64,6 +64,9 @@
     - [nvALT][30]
     - [Haroopad][31]
     - [Quiver](https://github.com/HappenApps/Quiver/wiki) : a notebook built for programmers
+    - [EME](https://github.com/egoist/eme) : Elegant Markdown Editor.
+
+
 
 ## Chrome 插件
 - [Markdown Here][32]

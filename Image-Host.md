@@ -4,7 +4,7 @@
 
 ## 临时
 - [Phify](http://phify.com/)
-
+- [SNAGGY](https://snag.gy/) : The easiest way to share a snapshot of your screen.
 
 ## 国内
 

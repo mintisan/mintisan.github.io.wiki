@@ -73,6 +73,7 @@
 - [onion design](http://www.oniondesign.com.tw/)
 - [Messaging Design Kit](https://layer.com/messaging-design-kit) : A design kit for Sketch, containing everything you need to craft beautiful and functional rich messaging experiences.
 - [SiteSee](https://sitesee.co/) : a curated gallery of beautiful, modern websites.
+- [guillaumekurkdjian](http://guillaumekurkdjian.com/)
 
 
 
@@ -100,7 +101,7 @@
 - [Epic pxls](http://www.epicpxls.com/) : Epic Pxls is brought to you by Epic Coders a small design and development agency based in Timisoara, Romania.
 - [Elegant Vector Kit with 60 Workspace Elements(Apple Product)](https://market.photoshoplady.com/product/elegant-vector-kit-with-60-workspace-elements/)
 - [UI 图](http://www.uiimg.com/)
-
+- [uiuxassets](https://uiuxassets.com/) : Marketplace for Design Assets and Resources Curated UI kits, wireframes, templates, icons and more.
 
 ### Picture
 
@@ -141,6 +142,7 @@
 - [Wallions](http://wallions.com/) : Wallions is where people discover and share the highest and greatest quality wallpapers.
 - [picjumbo](https://picjumbo.com/) : free stock photos
 - [pexels](https://www.pexels.com/) : Best free stock photos in one place.
+- [Designer Emojis by DesignCue](http://www.designcue.co/designer-emojis)
 
 #### Wallpaper
 
@@ -158,6 +160,7 @@
 - [Seek Logo](https://www.seeklogo.net/) : Vector logos, brand logos in vector format (.eps, .svg, .pdf, .ai, .cdr) free and fast download. Always available
 - [logo先生](http://www.logomr.com/)
 - [Mark Maker](http://emblemmatic.org/markmaker/) : Generate Logo Design
+- [Logo Pizza](http://logo.pizza/) : HOT & READY LOGOS FOR SALE
 
 ### Icon
 
@@ -216,6 +219,7 @@
 - [Font Spring](http://www.fontspring.com/)
 - [Font Flame](http://fontflame.com/)
 - [爱字体](http://www.ifont.cn/)
+- [私藏字体](http://sicangziti.com/)
 - [FontLab](http://www.fontlab.com/font-editor/fontlab-vi/) : CRAFTED FOR TYPE DESIGNERS & FONT GEEKS
 - [FontReach](http://www.fontreach.com/) : FontReach scans the top million sites to show font usage across the web.
 - [FontForge](http://fontforge.github.io/en-US/) : Free (libre) font editor for Windows, Mac OS X and GNU+Linux
@@ -290,6 +294,7 @@
 - [brand-colors](http://brand-colors.com/) : A 1100+ color collection available in sass, less, stylus and css
 - [Material Palette](http://www.materialpalette.com/) : Android Online Material Color
 - [Nippon Colors](http://nipponcolors.com/)
+- [Web Colors](http://paulhebertdesigns.com/web_colors/) : The Colors Used by the Ten Most Popular Sites
 
 #### Programming Color
 
@@ -308,6 +313,9 @@
 - [Landing](http://www.landingfolio.com/) : The best landing page designs for your inspiration.
 - [quickMockup](http://jdittrich.github.io/quickMockup/)
 
+### Printer
+
+- [Emoji Printer](https://emojiprinter.com)
 
 ## Tutorial
 

@@ -56,7 +56,8 @@
 - [爱应用](http://www.iapps.im/)
 - [Xclient](http://xclient.info/) : Best Free Apps For Mac
 - [技匠社](http://jijiangshe.com/)
-
+- [Appked](http://www.macbed.com/)
+- [MacPeers](http://www.macpeers.com/)
 
 
 ## 输入法

@@ -14,3 +14,7 @@
 
 - [Better Explained](http://betterexplained.com/) : Math lessons that actually explain concepts.
 
+
+## Paper
+
+- [**Fermat’s Library**](http://fermatslibrary.com/) : a platform for illuminating academic papers. 

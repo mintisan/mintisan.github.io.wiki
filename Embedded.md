@@ -56,7 +56,7 @@
 ### 国外
 
 - [EDA Board](http://www.edaboard.com/forum.php)
-
+- [Postscapes](http://www.postscapes.com/) : guide you in discovering the Internet of Things
 
 ## Wiki
 - [成功大學資訊工程系(所) Wiki 系統](http://wiki.csie.ncku.edu.tw/)
