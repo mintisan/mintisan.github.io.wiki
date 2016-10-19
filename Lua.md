@@ -12,7 +12,7 @@
 - [Lua Game Development Cookbook](http://www.allitebooks.com/lua-game-development-cookbook/)
 - [LOVE for Lua Game Programming](http://www.allitebooks.com/love-for-lua-game-programming/)
 - [Learning Game AI Programming with Lua](http://www.allitebooks.com/learning-game-ai-programming-with-lua/)
-
+- [Learn Lua for iOS Game Development](http://www.allitebooks.com/learn-lua-for-ios-game-development/)
 
 
 ## 博客
