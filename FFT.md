@@ -3,7 +3,7 @@
 ## Tutorial
 
 - [FFT Tutorial](http://www.ele.uri.edu/~hansenj/projects/ele436/fft.pdf)
-
+- [Fast Fourier Transform and MATLAB Implementation](https://www.utdallas.edu/~dlm/3350%20comm%20sys/FFTandMatLab-wanjun%20huang.pdf)
 - [How to Interpret FFT results – complex DFT, frequency bins and FFTShift](http://www.gaussianwaves.com/2015/11/interpreting-fft-results-complex-dft-frequency-bins-and-fftshift/)
 - [How to Interpret FFT results – obtaining Magnitude and Phase information](http://www.gaussianwaves.com/2015/11/interpreting-fft-results-obtaining-magnitude-and-phase-information)
 - [FFT and Spectral Leakage](http://www.gaussianwaves.com/2011/01/fft-and-spectral-leakage-2/)
