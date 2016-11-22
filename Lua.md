@@ -32,5 +32,7 @@
 ## 开发环境
 
 - [Lua for Windows](https://github.com/rjpcomputing/luaforwindows): a 'batteries included environment' for the Lua scripting language on Windows.
+- [ZeroBrane Studio](https://studio.zerobrane.com/): Lightweight IDE for your Lua needs
+
 
 
