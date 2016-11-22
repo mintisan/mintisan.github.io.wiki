@@ -34,6 +34,6 @@
 - [Lua for Windows](https://github.com/rjpcomputing/luaforwindows): a 'batteries included environment' for the Lua scripting language on Windows.
 - [ZeroBrane Studio](https://studio.zerobrane.com/): Lightweight IDE for your Lua needs
 - [Lua Development Tools (LDT)](https://eclipse.org/ldt/): about providing Lua developers with an IDE providing the user experience developers expect from any other tool dedicated to a static programming language.
-
+- [Lua For IDEA](https://bitbucket.org/sylvanaar2/lua-for-idea): A Full Featured Lua IDE
 
 
