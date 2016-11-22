@@ -4,6 +4,11 @@
 ## 社区
 - [Lua开发者](http://bbs.luaer.cn/)
 
+## 包管理器
+
+- [LuaRocks](https://luarocks.org/): the package manager for Lua modules.
+- [LuaDist](http://luadist.org/): A distribution of the Lua programming language
+
 
 ## 书籍
 - [Lua 5.1 Reference Manual](http://www.lua.org/manual/5.1/)
@@ -20,8 +25,12 @@
 ## 博客
 
 
+## 常用库
+
+- [Iup](http://webserver2.tecgraf.puc-rio.br/iup/): a multi-platform toolkit for building graphical user interfaces.
+
 ## 开发环境
 
-
+- [Lua for Windows](https://github.com/rjpcomputing/luaforwindows): a 'batteries included environment' for the Lua scripting language on Windows.
 
 
