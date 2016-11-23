@@ -29,6 +29,8 @@
 - [Lua Forge](http://luaforge.net/projects/): Lua Project Catalog
 - [Iup](http://webserver2.tecgraf.puc-rio.br/iup/): a multi-platform toolkit for building graphical user interfaces.
 - [SciLua](http://scilua.org/index.html): Scientific Computing with LuaJIT
+- [Numeric Lua](http://numlua.luaforge.net/): Numerical package for the Lua programming language
+
 
 ## 开发环境
 
