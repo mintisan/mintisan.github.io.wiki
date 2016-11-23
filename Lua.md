@@ -28,6 +28,7 @@
 ## 常用库
 - [Lua Forge](http://luaforge.net/projects/): Lua Project Catalog
 - [Iup](http://webserver2.tecgraf.puc-rio.br/iup/): a multi-platform toolkit for building graphical user interfaces.
+- [SciLua](http://scilua.org/index.html): Scientific Computing with LuaJIT
 
 ## 开发环境
 
