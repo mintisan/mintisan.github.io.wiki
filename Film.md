@@ -9,8 +9,11 @@
 ## 点评
 - [电影 FM](http://dianying.fm/)
 - [指影](http://zhiying.me/)
+－ [南村影视](http://www.lookat.in/) : 一个影单推荐网站
+
 
 ## 下载
+- [宅腐资源站](http://www.zhaifu.cc/)
 - [KAT](https://kickass.unblocked.la/)
 - [蓝影网](http://www.lanyingwang.com/)
 - [MP4 吧](http://www.mp4ba.com/)
@@ -48,7 +51,6 @@
 ## 字幕
 - [字幕库](http://www.zimuku.net/)
 - [Fix字幕侠](http://www.fixsub.com/)
-- [MAET字幕组]
 - [第三楼字幕网](http://www.disanlou.org/)
 
 ## 搜索
@@ -76,6 +78,7 @@
 - [BT btT](http://www.btbbt.cc/)
 
 ## 美剧
+- [MAET字幕组](http://www.zimuzu.tv/)
 - [字幕库](http://www.zimuku.net/)
 - [天天美剧](http://cn163.net/)
 - [炒饭追剧](http://www.chaofan86.com/)

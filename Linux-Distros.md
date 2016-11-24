@@ -50,3 +50,12 @@ http://linuxscoop.com/
 - Mandriva Linux
 - [Chromium OS](https://www.chromium.org/chromium-os)
 
+## Theme
+
+- [Arc Theme](https://github.com/horst3180/arc-theme) : A flat theme with transparent elements
+- [Numix](https://numixproject.org/) : Make your Linux desktop and Android beautiful.
+- [Adapta](https://github.com/tista500/Adapta) : An adaptive Gtk+ theme based on Material Design Guidelines
+- http://www.devpy.me/10-of-the-best-linux-themes-compared/
+
+
+

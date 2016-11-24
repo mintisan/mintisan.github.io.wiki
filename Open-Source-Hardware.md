@@ -30,7 +30,13 @@
 - 台湾：http://www.raspberrypi.com.tw/
 - Github：https://github.com/raspberrypi
 - 树莓派论坛：http://shumeipai.net/forum.php
+- 树莓派中文网：http://www.shumeipai.com/
+- 树莓派吧：http://www.shumeipaiba.com/
+- Raspberry Pi台灣樹莓派：https://www.raspberrypi.com.tw/
+- 學習樹莓派--Raspberry Pi：https://sites.google.com/site/raspberypishare0918/
 - RaspMap v0.2 : http://raspmap.everpi.net/
+- 树莓派实验室：http://shumeipai.nxez.com/
+- 汉僧学报：http://henson.github.io/
 
 ### Tool
 
@@ -40,6 +46,11 @@
 
 - [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
 
+## BeagleBone
+
+> Beagle boards are tiny computers with all the capability of today’s desktop machines, without the bulk, expense, or noise. 
+
+- 官网：http://beagleboard.org/
 
 ## pcDuino
 

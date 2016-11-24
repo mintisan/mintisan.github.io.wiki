@@ -48,7 +48,9 @@ http://caffe.berkeleyvision.org/
 - [Open Data Inception](http://opendatainception.io/) : Open Data Inception - 1600+ Open Data Portals Around the World
 
 
-## 
+## CV
+
+- [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/)
 
 ## 
 

@@ -9,7 +9,7 @@ https://developer.apple.com/cn/
 - [Advanced Swift](http://www.objc.io/books/advanced-swift/)
 - [SwiftV 课堂](http://www.swiftv.cn/)
 - [bitfountain](https://www.bitfountain.io/) : The BEST in iOS and Swift training online.
-
+- [Swift Manual](https://darielchen.github.io/SwiftManual)
 
 
 ## 资源

@@ -83,6 +83,7 @@ http://www.vim.org/
 - [The Vim Book](ftp://ftp.vim.org/pub/vim/doc/book/vimbook-OPL.pdf)
 - [Learn Vimscript the Hard Way](http://learnvimscriptthehardway.stevelosh.com/)
 - [O’Reilly’s Learning the vi and Vim Editors](http://shop.oreilly.com/product/9780596529833.do)
+- [Vim Ebook](https://vimebook.com/) : vim for humans
 
 
 

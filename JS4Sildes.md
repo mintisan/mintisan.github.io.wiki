@@ -48,6 +48,11 @@ A simple, in-browser, markdown-driven slideshow tool.
 
 ## [Presenteer.js](http://willemmulder.github.io/Presenteer.js/)
 
+## [md2googleslides](https://github.com/googlesamples/md2googleslides)
+Markdown to Google Slides
+
+
+
 ## 参考资料
 - [HTML 簡報正夯：html5slides, deck.js, impress.js 使用心得](http://www.icoding.co/2012/07/html-html5slides-deckjs-impressjs-html)
 - [impress.js初体验 - 前端装X利器](http://www.cnblogs.com/Darren_code/archive/2013/01/04/impressjs.html)

@@ -40,6 +40,7 @@
 
 ## 下载
 - [MacAppStore.net](http://www.macappstore.net/)
+- [WaitsUn](http://www.waitsun.com/)
 - [CNET Mac](http://download.cnet.com/mac/)
 - [异次元软件Mac](http://www.iplaysoft.com/os/mac-platform)
 - [反斗限免](http://free.apprcn.com/category/mac/)
@@ -126,6 +127,7 @@
 
 ## 影音
 - [Bilibili](http://bilimac.eqoe.cn/)
+- [录音精灵](http://www.apowersoft.cn/streaming-audio-recorder) : 一款能够极大提升您听觉盛宴的录音工具。它支持从各大音乐网站、视频平台及音乐电台录制音频流媒体文件。
 
 ## Recorder
 - quicktime
@@ -134,7 +136,7 @@
 - [Nimbus Screenshot and Screencast](https://nimbus.everhelper.me/)
 - [Screeny](http://www.screenyapp.com/) : The simplest screen recording app for your Mac, just got even better.
 - [ScreenFlow](https://www.telestream.net/screenflow/)
-
+- [Kap](https://github.com/wulkano/kap/) : An open-source screen recorder built with web technology
 
 ## 其他
 - [Fluid](http://www.fluidapp.com/) : Turn Your Favorite Web Apps into Real Mac Apps.

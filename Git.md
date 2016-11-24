@@ -41,7 +41,7 @@ http://git-scm.com/
 - [SourceTree](https://www.sourcetreeapp.com/)
 - [SmartGit](http://www.syntevo.com/smartgit/)
 - [GitUp](https://github.com/git-up/GitUp) : Work quickly, safely, and without headaches. The Git interface you've been missing all your life has finally arrived.
-
+- [GitPlex](https://www.pmease.com/gitplex): manage our own code as result of disatisfication with existing tools on the market
 
 
 ## 托管

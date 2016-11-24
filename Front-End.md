@@ -56,6 +56,7 @@ for developing fast and powerful web interfaces.
 - [Fort.js](https://github.com/idriskhenchil/Fort.js)
 - [jQuery 库](http://www.jqueryrain.com/)
 - [JS Run](http://jsrun.net/square)
+- [Graphics.js](http://www.graphicsjs.org/) : A lightweight JavaScript graphics library with the intuitive API, based on SVG/VML technology.
 
 
 ## 视频

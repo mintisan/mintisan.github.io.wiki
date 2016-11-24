@@ -25,7 +25,7 @@
 
 - [UI 中国](http://www.ui.cn/)
 - http://www.uisdc.com/
-- http://www.ui100day.com/
+- [UI 100Day](http://www.ui100day.com/) : 国产版 Dibble
 - [ZUO](http://zuodesign.cn/) : 可能是全宇宙最ZUO的图片社区
 
 ## Inspire
@@ -102,6 +102,7 @@
 - [Elegant Vector Kit with 60 Workspace Elements(Apple Product)](https://market.photoshoplady.com/product/elegant-vector-kit-with-60-workspace-elements/)
 - [UI 图](http://www.uiimg.com/)
 - [uiuxassets](https://uiuxassets.com/) : Marketplace for Design Assets and Resources Curated UI kits, wireframes, templates, icons and more.
+- [Freebbble](http://freebbble.com/) : Download free, high quality design resources for Dribble.
 
 ### Picture
 
@@ -161,10 +162,13 @@
 - [logo先生](http://www.logomr.com/)
 - [Mark Maker](http://emblemmatic.org/markmaker/) : Generate Logo Design
 - [Logo Pizza](http://logo.pizza/) : HOT & READY LOGOS FOR SALE
+- [The Logo Site](http://thelogo.site/) : free placeholder logos daily
+- [Haaazy](http://haaazy.com/) : Phone Wallpaper
 
 ### Icon
 
 - [阿里巴巴矢量图标库](http://www.iconfont.cn/)
+- [IconNinja](http://www.iconninja.com/)
 - [IcoMoon](https://icomoon.io/)
 - [IconPNG](http://www.iconpng.com/)
 - [ICONFINDER](https://www.iconfinder.com/)
@@ -201,6 +205,8 @@
 - [to [icon]](http://www.toicon.com/) : One late summer day in Amsterdam, we were working on a project for a 3D printing client. We were struggling with a series of metaphors – how could we illustrate verbs like to level or to extrude or to preheat or to slice? Furthermore, what metaphors effectively communicate these verbs to engineers operating laser sintering machines? The idea for to [icon] was born.
 - [GitHub Octicons](https://octicons.github.com/) : Your project. GitHub's icons.
 - [Graphic for Olympics](http://www.graphicsforolympics.com/) : Get a free icons set for the Olympics!
+- [CSS ICON](http://cssicon.space/#/icon/S)
+- [Noun](https://thenounproject.com/) : Meet Lingo, the best way to manage your team’s icons and visual assets.
 
 
 
@@ -228,7 +234,7 @@
 - [Arciform](https://www.behance.net/gallery/30453085/Arciform-Free-Typeface)
 - [Get the Font](http://www.getthefont.com/) : search & download Font form GitHub
 - [Google Roboto & Noto fonts](https://www.google.com/design/spec/resources/roboto-noto-fonts.html) : The latest version of Roboto is designed for both mobile and web usage.
-- [Font Squirrel](http://www.fontsquirrel.com/)
+- [Font Squirrel](http://www.fontsquirrel.com/) : 100% free for commercial use
 - [Font Famous](http://fontfamous.com/) : The free vector logo font for showing off your press!
 - [Fonts in Use](http://fontsinuse.com/)
 - [文悦新青年体](http://wytype.com/typeface/WenYue-XinQingNianTi/) : 复古风格美术黑
@@ -241,6 +247,8 @@
 - [apple-sans-adjectives](http://appleadjectiv.es/) : Introducing the new font, apple-sans-adjectives.
 - [San Francisco](https://developer.apple.com/fonts/) : The system font for OS X, iOS, watchOS, and now tvOS.
 - [Random Font](https://randomfont.com/)
+- [Google Noto Fonts](https://www.google.com/get/noto/) : Beautiful and free fonts for all languages
+
 
 #### Programming Font
 - [Programming Fonts](http://app.programmingfonts.org/) : Test drive over 50 free programming fonts!
@@ -295,6 +303,9 @@
 - [Material Palette](http://www.materialpalette.com/) : Android Online Material Color
 - [Nippon Colors](http://nipponcolors.com/)
 - [Web Colors](http://paulhebertdesigns.com/web_colors/) : The Colors Used by the Ten Most Popular Sites
+- [materialette](https://mike-schultz.github.io/materialette/) : A color palette for material design
+- [Color Farm](http://color.farm/)
+
 
 #### Programming Color
 

@@ -12,6 +12,8 @@
 - [MY GITHUB RÉSUMÉ](http://resume.github.io/)
 - [cv-maker](http://awal.js.org/cv-maker/)
 - [groovyCV](http://groovycv.com/en/) : Make your unique resume
+- [academic.bio](http://my.academic.bio/) : Create and publish your academic bio website in 5 minutes
+
 
 
 ## 展示
@@ -19,7 +21,7 @@
 - [Typa](https://typa.io/) : Your simple personal page
 - [Carrd](https://carrd.co/) : Simple, free, fully responsive one-page sites for pretty much anything.
 - [Gridfolio](https://github.com/christinecha/gridfolio) : A super simple grid-based portfolio generator.
-
+- [upsite](http://mintisan.upsite.io/)
 
 
 ## 本地

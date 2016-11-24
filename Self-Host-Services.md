@@ -17,7 +17,12 @@
 - [Vector](https://vector.im/) : Vector is a simple yet elegant interface that securely brings all your conversations and applications together in one place.
 - [Duet App](https://duetapp.com/) : A self-hosted alternative to Trello, Basecamp, and Freshbooks.
 
+## Chat Room
+- [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
 
+## FFFIT
+
+- [Trigger Happy](https://github.com/foxmask/django-th) : take the control of your data with this opensource clone of IFTTT, a bridge between your internet services
 
 ## BBS
 
@@ -71,3 +76,5 @@
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)
 - [MDWiki](https://github.com/Dynalon/mdwiki/)
 - [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.
+- [PaperNIC](https://github.com/murat-cileli/papernic) : Open Source Document Management & Collaboration System
+

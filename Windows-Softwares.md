@@ -12,14 +12,21 @@
 - [Fence](http://www.stardock.com/products/fences/) : 桌面图标管理
 - [Winpatrol](http://www.winpatrol.com/) : 管理启动项和服务小工具
 - [CCleaner](https://www.piriform.com/CCLEANER) : 清除注册表和程序小工具
-- [TuneUp Utilities](http://www.tune-up.com/) : 系统管理瑞士军刀
+- [TuneUp Utilities](http://www.tune-up.com/) : 系统管理瑞士军cd
 - [Goodsync](http://www.goodsync.com/) : 同步文件好帮手
 - [Seer](http://sourceforge.net/projects/ccseer/) : Seer 是一款 Windows 下的文件预览工具，可以无需打开图片、音乐、视频、压缩包等文件就能预览到内容，只需点一下空格。
-
+- [TabSpaces](https://www.tagspaces.org/) :  an open source personal data manager. 
 
 
 ## 文件查找
 - [Everything](http://www.voidtools.com/)([Listary](http://www.listary.com/)) : 极快速硬盘文件查找
+- [Executor](http://executor.dk/) : A multi purpose launcher and more advanced and customizable freeware windows run replacement and more...
+- [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
+- [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
+- [grepWin](http://stefanstools.sourceforge.net/grepWin.html) : grepWin is a simple search and replace tool which can use regular expressions to do its job. This allows to do much more powerful searches and replaces.
+
+## 快速启动
+
 - [Launchy](http://www.launchy.net/) : 快速启动安装的应用程序
 - [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [我思](http://www.wosi.so/)：Windows 版本的 Alfred
@@ -27,15 +34,13 @@
 - [ALTRun](https://github.com/etworker/ALTRun) : ALTRun is an alternative Run.
 - [RunZ](https://github.com/goreliu/runz) : 专业的快速启动工具。
 - [ALMRun](https://github.com/chenall/ALMRun) : 快速启动软件,绿色实用，热键管理，程序管理，LUA扩展
-- [Executor](http://executor.dk/) : A multi purpose launcher and more advanced and customizable freeware windows run replacement and more...
-- [Total Commander](http://www.ghisler.com/) : 资源管理器之集大成者
-- [FolderIco](https://www.folderico.com/)：一键更换文件夹图标，用于标记和管理
-- [grepWin](http://stefanstools.sourceforge.net/grepWin.html) : grepWin is a simple search and replace tool which can use regular expressions to do its job. This allows to do much more powerful searches and replaces.
+- [nTrun](https://www.ntrun.com/): 利用 Win+R 模式的快速启动工具
 
 ## 鼠标键盘
 
 - [AutoHotkey](https://autohotkey.com/)
 - [按键精灵](http://www.anjian.com/)
+- [ClipX](http://bluemars.org/clipx/) : a tiny clipboard history manager. It is sweet, it is free, use it.
 
 ## 下载工具
 - [PicoTorrent](http://www.picotorrent.org/) : PicoTorrent is designed to be a tiny, easy-to-use BitTorrent client with low memory usage.(Open Source)
