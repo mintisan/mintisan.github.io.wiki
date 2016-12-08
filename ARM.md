@@ -35,6 +35,7 @@
 ### 开发版
 - Tiny M0
 
-## 
+## 教程
 
+- [STM32/ARM Cortex-M3 HOWTO: Development under Ubuntu (Debian)](http://fun-tech.se/stm32/index.php)
 - [ARM University Program](https://www.arm.com/zh/support/university/index.php)
