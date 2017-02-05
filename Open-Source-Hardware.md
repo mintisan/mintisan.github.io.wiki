@@ -28,6 +28,14 @@
 - [PiBakery](http://www.pibakery.org/) : The easiest way to setup a Raspberry Pi
 - [MarsIoT](http://www.marsiot.com/home/): 手机远程控制树莓派
 
+### Tips
+
+1. [Find ip address](http://raspberrypi.stackexchange.com/questions/12440/ssh-into-raspberry-pi-without-knowing-ip-address) in LAN:
+```
+From Linux: ping raspberrypi
+From Windows: ping raspberrypi
+From OS X: ping raspberrypi.local
+```
 
 ### Image
 
