@@ -42,6 +42,7 @@
 
 ## 出版社
 
+- [Leanpub](https://leanpub.com/): the best way in the world to write, publish and sell in-progress and completed ebooks.
 - [Packt Pub](https://www.packtpub.com/)
 - [The National Academics Press](http://www.nap.edu/) : Read and download 6,523 books for FREE!
 
