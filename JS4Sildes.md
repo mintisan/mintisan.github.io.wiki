@@ -1,4 +1,6 @@
 
+[Web Slides](https://github.com/jlantunez/webslides): Making HTML presentations easy
+
 ## [impress.js](http://bartaz.github.io/impress.js/)
 
 

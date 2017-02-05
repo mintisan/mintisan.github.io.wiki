@@ -20,7 +20,7 @@
 ## Chat Room
 - [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
 
-## FFFIT
+## IFFFT
 
 - [Trigger Happy](https://github.com/foxmask/django-th) : take the control of your data with this opensource clone of IFTTT, a bridge between your internet services
 
@@ -28,6 +28,9 @@
 
 - [Telescope](http://www.telescopeapp.org/) : The easiest way to launch your community
 
+## Bookmark
+
+- [bookmarks.public](https://github.com/skx/bookmarks.public/): A template for self-hosted bookmarks using HTML & jQuery.
 
 ## RSS
 - [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
@@ -44,6 +47,8 @@
 
 ## Q & A
 - [paizaQA](https://github.com/gi-no/paizaqa) : paizaQA MEAN stack sample application
+- [Parrot](https://github.com/anthonynsimon/parrot): Self-hosted Localization Management Platform built with Go and Angular 2.
+
 
 
  

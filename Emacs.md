@@ -19,3 +19,5 @@
 ## Config
 
 - [Spacemacs](https://github.com/syl20bnr/spacemacs) : A community-driven Emacs distribution - The best editor is neither Emacs nor Vim, it's Emacs *and* Vim! 
+- [Emacs Bootstrap](http://emacs-bootstrap.com/): Your on-the-fly Emacs development environment!
+

@@ -4,6 +4,7 @@
 - [Homebrew](http://brew.sh/):The missing package manager for OS X
     + [Autojump](https://github.com/wting/autojump) : autojump is a faster way to navigate your filesystem. It works by maintaining a database of the directories you use the most from the command line.
     + [ncdu](http://dev.yorhel.nl/ncdu) : Ncdu is a disk usage analyzer with an ncurses interface. It is designed to find space hogs on a remote server where you don't have an entire gaphical setup available, but it is a useful tool even on regular desktop systems. Ncdu aims to be fast, simple and easy to use, and should be able to run in any minimal POSIX-like environment with ncurses installed.([ohmu](https://github.com/paul-nechifor/ohmu))
+    + [cheat](https://github.com/chrisallenlane/cheat): cheat allows you to create and view interactive cheatsheets on the command-line
     + [tldr](https://github.com/tldr-pages/tldr) : Simplified and community-driven man pages
     + [treem]
 - [Homebrew Cask](http://caskroom.io/):Homebrew Cask extends Homebrew and brings its elegance, simplicity, and speed to OS X applications and large binaries alike.It only takes 1 line in your shell to reach 2100 Casks maintained by 1000 contributors.
@@ -59,6 +60,7 @@
 - [技匠社](http://jijiangshe.com/)
 - [Appked](http://www.macbed.com/)
 - [MacPeers](http://www.macpeers.com/)
+- [反斗限免](http://free.apprcn.com/)
 
 
 ## 输入法
@@ -99,12 +101,16 @@
 - [TypeCase](http://typecaseapp.com/) : TypeCase is a simple Mac utility for previewing and comparing your fonts
 - [Image2icon](http://www.img2icnsapp.com/)
 - [Inpaint](http://www.theinpaint.com/):Magically Remove Elements From Your Photos!
+- [ImageOptim](https://github.com/ImageOptim/ImageOptim): a GUI for lossless image optimization tools: PNGOUT, AdvPNG, Pngcrush, OptiPNG, JpegOptim, MozJPEG, jpegtran, and Gifsicle
 
 ## Mail
-- [Nylas N1](https://nylas.com/N1/) : N1 is an open-source mail client built on the modern web with Electron, React, and Flux. It is designed to be extensible, so it's easy to create new experiences and workflows around email. N1 is built on the Nylas Sync Engine which is also open source free software.
+- [Nylas N1](https://nylas.com/) : N1 is an open-source mail client built on the modern web with Electron, React, and Flux. It is designed to be extensible, so it's easy to create new experiences and workflows around email. N1 is built on the Nylas Sync Engine which is also open source free software.
 - [CloudMagic](https://cloudmagic.com/) : simple, beautiful & blazing fast!
-- Foxmail
-- Outlook
+- [Foxmail](http://www.foxmail.com/)
+- [Outlook](https://www.outlook.com/)
+- [AirMail](http://airmailapp.com/)
+- [YoMail](http://www.yomail.com/)
+- [Spark](https://sparkmailapp.com/)
 
 ## RRS
 - [WeReader](http://zrey.com/app/wereader)

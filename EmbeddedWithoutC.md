@@ -6,7 +6,7 @@
 
 ## JavaScript
 
-- [Espruino](http://www.espruino.com/)
+- [Espruino](http://www.espruino.com/): JavaScript on Board With Maps, Dynamic Arrays and Objects out of the box.
 - [The Hybrid Group](http://hybridgroup.com/)
     - [Cylon.js](https://cylonjs.com/) : JavaScript Robotics, By Your Command
 - [Ruff](http://ruff.io/) : 现代 JavaScript 开发硬件
@@ -16,6 +16,10 @@
 - [TESSEL 2](https://tessel.io/) : Tessel 2 is a development platform you can embed in a product. Build fast with Node.js, then optimize the hardware and build thousands.
 - [iop.io](http://iop.io/) : Program your microcontroller with JavaScript using your phone or pad and build remote control or smart sensor applications.
 - [Node-Red](http://nodered.org/) : A visual tool for wiring the Internet of Things
+- [JerryScript](http://jerryscript.net/): A JavaScript engine for Internet of Things
+- [IoT.js](http://iotjs.net/): A framework for Internet of Things based on JerryScript
+
+
 
 
 ## Lua

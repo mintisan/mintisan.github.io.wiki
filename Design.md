@@ -4,6 +4,7 @@
 - [设计师网址导航](http://hao.uisdc.com/)
 - [UID123网址导航](http://www.uid123.com/)
 - [QQ设计导航](http://idesign.qq.com/)
+- [UI设计师网址导航](http://so.uigreat.com/)
 - [doyoudo](http://doyoudo.com/resources)
 - [UI Design](http://uxdesign.cc/)
 - [UX Project Checklist](http://uxchecklist.github.io/)
@@ -74,7 +75,9 @@
 - [Messaging Design Kit](https://layer.com/messaging-design-kit) : A design kit for Sketch, containing everything you need to craft beautiful and functional rich messaging experiences.
 - [SiteSee](https://sitesee.co/) : a curated gallery of beautiful, modern websites.
 - [guillaumekurkdjian](http://guillaumekurkdjian.com/)
-
+- [Cargo](http://cargocollective.com/): a personal publishing platform aimed at creating accessible tools and a networked context to enhance the exposure of talented individuals on the Interne...
+- [CalltoIdea](http://calltoidea.com/): Light up your imagination!
+- [Siiimple](http://siiimple.com/)
 
 
 ## 辅助工具
@@ -144,6 +147,13 @@
 - [picjumbo](https://picjumbo.com/) : free stock photos
 - [pexels](https://www.pexels.com/) : Best free stock photos in one place.
 - [Designer Emojis by DesignCue](http://www.designcue.co/designer-emojis)
+- [SSyer](http://www.ssyer.com/)
+- [Sticker & Emojis](http://www.stickpng.com/cat/icons-logos-emojis): Download free Icons Logos Emojis transparent PNGs
+- [Emojiisland](https://emojiisland.com/pages/free-download-emoji-icons-png)
+- [Emoji Ransom Generator](http://emoji.andrewray.me/): Randomize Emojis
+- [ToolFan](http://toolfan.cn/freeimg.html): —— 为创意工作者推荐好工具 ——(免版权图库推荐)
+
+
 
 #### Wallpaper
 
@@ -207,6 +217,8 @@
 - [Graphic for Olympics](http://www.graphicsforolympics.com/) : Get a free icons set for the Olympics!
 - [CSS ICON](http://cssicon.space/#/icon/S)
 - [Noun](https://thenounproject.com/) : Meet Lingo, the best way to manage your team’s icons and visual assets.
+- [Evil Icons](http://evil-icons.io/): Simple and clean SVG icon pack with the code to support Rails, Sprockets, Node.js, Gulp, Grunt and CDN.
+
 
 
 
@@ -248,6 +260,11 @@
 - [San Francisco](https://developer.apple.com/fonts/) : The system font for OS X, iOS, watchOS, and now tvOS.
 - [Random Font](https://randomfont.com/)
 - [Google Noto Fonts](https://www.google.com/get/noto/) : Beautiful and free fonts for all languages
+- [Klim Type Foundry](https://klim.co.nz/)
+- [FontsUp](http://fontsup.com/): Search And Download Cool Fonts For Free
+- [Film Font](http://annyas.com/screenshots/directors/woody-allen/)
+- [ToolFan Font](http://toolfan.cn/freefont.html): 免费商用的中文字体
+- [pokemon-font v1.7.0](http://pascalpixel.com/pokemon-font/): an extended clone of the original font shipped with Pokemon Red, Green, Blue and Yellow for the GAME BOY in the 90's. It was made into a proper font because it was needed for Pokemon-Mini.
 
 
 #### Programming Font
@@ -342,3 +359,4 @@
 ### Material Design
 
 - [Material Design Sticker Sheets](http://www.materialup.com/posts/material-design-sticker-sheets)
+- [Material Dashboard](http://demos.creative-tim.com/material-dashboard/examples/dashboard.html)

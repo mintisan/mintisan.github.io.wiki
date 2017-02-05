@@ -104,11 +104,15 @@
   + [The NumPy array : a structure for efficient numerical computation](https://hal.inria.fr/inria-00564007/document)
 - [Scipy](http://www.scipy.org/)
 - [Matplotlib](http://matplotlib.org/)
+- [Pandas](http://pandas.pydata.org/)
+  + [Easier data analysis in Python with pandas](http://www.dataschool.io/easier-data-analysis-with-pandas/)
 - [PyBrain][45]
 - [scikit learn][46]
-- [Pandas](http://pandas.pydata.org/)
 - [Theano][47]
+- [TensorFlow]()
+  + [Deep Learning with TensorFlow](https://bigdatauniversity.com/courses/deep-learning-tensorflow/)
 - [Shogun][48]
+- [Keras]()
 
 ### 嵌入式相关
 - [PyUSB](http://walac.github.io/pyusb/)

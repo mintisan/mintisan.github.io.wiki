@@ -52,7 +52,9 @@ http://caffe.berkeleyvision.org/
 
 - [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/)
 
-## 
+## 应用
+
+- [Deep Learning Gallery](http://deeplearninggallery.com/): a curated list of deep learning projects
 
 ## 
 

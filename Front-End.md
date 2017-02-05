@@ -1,7 +1,7 @@
 
 
 ## 学习
-- http://marksheet.io/
+- [**MarkSheet**](http://marksheet.io/): a free HTML & CSS tutorial
 - http://www.1ke.co/
 - [Thimble](https://thimble.mozilla.org/) : Thimble is an online code editor that makes it easy to create and publish your own web pages while learning HTML, CSS & JavaScript.
 - [Full Stack Web School](https://makerscabin.com/web) : Ready to become a full stack web developer?
@@ -11,6 +11,7 @@
 ## Template
 
 - [HTML5 Up](https://html5up.net/) : makes spiffy HTML5 site templates
+- [Website Template Bar](http://websitetemplatebar.com/)
 
 ## Extension of CSS
 
@@ -47,6 +48,7 @@ for developing fast and powerful web interfaces.
 - [Syte](http://www.syte.io/) : Web authoring for the 21st century.
 - [Unique gradient generator](http://gradient.quasi.ink/) : This tool helps you to generate beautiful blurry background images that you can use in any project. It doesn't use CSS3 gradients, but a rather unique approach. It takes a stock image, extracts a very small area (sample area) and scales it up to 100%. The browser's image smoothing algorithm takes care of the rest.
 - [CSS Peeper](https://csspeeper.com/) : Smart CSS viewer tailored for Designers
+- [Google Web Designer](https://www.google.com/webdesigner/): Create engaging, interactive HTML5-based designs and motion graphics that can run on any device.
 
 
 

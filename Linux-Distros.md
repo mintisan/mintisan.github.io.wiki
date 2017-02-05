@@ -9,6 +9,7 @@ http://linuxscoop.com/
 - [**Elementary OS**](https://elementary.io) : 快速、开源的 Windows / OS X 替代方案
 - [**Linux Mint**](https://www.linuxmint.com/)
 - [LXLE OS](http://lxle.net/) : Revive that old PC!
+- [Zorin OS](https://zorinos.com/): Zorin OS is a replacement for Windows and macOS, designed to make your computer faster, more powerful and secure.
 
 ## [Arch Linux](https://www.archlinux.org/)
 

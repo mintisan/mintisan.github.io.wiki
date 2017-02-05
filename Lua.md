@@ -21,6 +21,10 @@
 - [Learning Game AI Programming with Lua](http://www.allitebooks.com/learning-game-ai-programming-with-lua/)
 - [Learn Lua for iOS Game Development](http://www.allitebooks.com/learn-lua-for-ios-game-development/)
 
+## 教程
+
+- [Learn Lua in an Hour](http://tylerneylon.github.io/video-scripts/) : [YouTube](https://www.youtube.com/watch?v=S4eNl1rA1Ns)
+- [Learn Lua in 15 Minutes](http://tylerneylon.com/a/learn-lua/)
 
 ## 博客
 

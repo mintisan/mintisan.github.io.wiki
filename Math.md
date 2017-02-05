@@ -1,5 +1,9 @@
 
 
+## Visualizasion
+
+- [Matrix Multiplication](http://matrixmultiplication.xyz/)
+
 ## Problem
 
 - [Project Euler](https://projecteuler.net) : a series of challenging mathematical/computer programming problems that will require more than just mathematical insights to solve. Although mathematics will help you arrive at elegant and efficient methods, the use of a computer and programming skills will be required to solve most problems.
@@ -8,7 +12,7 @@
 ## Book
 
 - [immersive linear algebra](http://immersivemath.com/ila/index.html) : The world's first linear algebra book with fully interactive figures.
-
+- [The probability and statistics cookbook ](https://github.com/mavam/stat-cookbook): contains a succinct representation of various topics in probability theory and statistics. It provides a comprehensive mathematical reference reduced to its essence, rather than aiming for elaborate explanations.
 
 ## Tutorial
 

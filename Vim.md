@@ -33,6 +33,9 @@ http://www.vim.org/
 - https://github.com/square/maximum-awesome
 - http://amix.dk/vim/vimrc.html
 - https://github.com/robbyrussell/oh-my-zsh
+- [Vim Bootstrap](http://vim-bootstrap.com/): A generator which provides a simple method of generating a .vimrc configuration for vim
+- [Space Vim](http://spacevim.org/): Like spacemacs, but for vim.
+
 
 
 ## Tutorial

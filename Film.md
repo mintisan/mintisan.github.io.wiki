@@ -44,6 +44,7 @@
 - [btroom](http://www.btroom.com/)
 - [BT 淘淘](http://www.bttaotao.com/)
 - [Rarbt](http://www.rarbt.com/)
+- [电影首发站](http://www.dysfz.net/)
 
 ## 在线
 - [Popcorn Time](https://browserpopcorn.xyz/)
@@ -215,7 +216,7 @@ Remux的意思是无损的提取出HD-DVD 和 BluRay-DVD里面的视频数据和
 HD- DVD和 Blu-Ray Rip、Re都是把原始的高清数据进行压缩和重编码，从1080P压缩到720P, 20G左右的片子压缩到了4.3G. 可在19、20、22寸的宽屏上看，但是上到大尺寸高分辩率的显示设备就能明显的看出区别了。大屏幕的朋友还是建议购买原始编码的Remux。
 举例说明：The.Patriot.Extended.Cut.Blu-ray.REMUX.H264.1080P.DTS.LPCM.DD51.Fanxy-Silu.DISK1.ts（爱国者remux版本）
 
-28.  Extended——加长版
+28.　Extended——加长版
 情形和导演剪辑版类似，很多的加长版是用来圈钱的,有的干脆就是把花絮里的删除段落直接加进去,也就长了几分钟而已。也有很厚道的,比如指环王的加长版,一部就加长了近50分钟,肯定对剧情有影响的。
 举例说明：The.Lord.Of.The.Rings-Return.Of.The.King.EXTENDED.EDITION.DVDRip.XViD-ALLiANCE.avi（指环王3：王者归来加长版）
 

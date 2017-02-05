@@ -6,6 +6,7 @@
 - [Tmux](http://tmux.github.io/)
 - [Vim](http://www.vim.org/)
 - [Git](http://www.git-scm.com/)
+- [krusader](https://krusader.org/): Twin panel file management for your desktop
 
 ## Apt-get
 

@@ -1,4 +1,7 @@
 
+## Tutorial
+
+- [Purely Functional](https://purelyfunctional.tv)
 
 ## Lisp
 
