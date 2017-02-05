@@ -29,8 +29,14 @@
 ### 书籍
 
 - ARM-Cortex M0 权威指南
-- [Discovering the STM32 Microcontroller](http://www.cs.indiana.edu/~geobrown/book.pdf)
+- ARM-Cortex M3 权威指南
+- ARM-Cortex M3/M4 权威指南
 
+#### STM32
+
+- [Insider's Guide STM32](http://measure.feld.cvut.cz/system/files/files/cs/vyuka/predmety/A4M38AVS/Hitex_STM32_Insider_Guide.pdf)
+- [Discovering the STM32 Microcontroller](http://www.cs.indiana.edu/~geobrown/book.pdf)
+- [Master STM32](https://leanpub.com/mastering-stm32)
 
 ### 开发版
 - Tiny M0
