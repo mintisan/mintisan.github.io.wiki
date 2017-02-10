@@ -44,6 +44,8 @@
 - [入门级详细USB移植教程——致正在为USB烦恼的朋友](http://www.amobbs.com/thread-5583091-1-1.html)
 
 ### 国外
+- [A Series of Articles on USB](http://www.usbmadesimple.co.uk/index.html)
+- [Simplified Description of USB Device Enumeration](http://www.ftdichip.com/Support/Documents/TechnicalNotes/TN_113_Simplified%20Description%20of%20USB%20Device%20Enumeration.pdf)
 - [Embedded USB - a brief tutorial](http://www.computer-solutions.co.uk/info/Embedded_tutorials/usb_tutorial.htm)
 - [USB in a NutShell](http://www.beyondlogic.org/usbnutshell/usb1.shtml) | [pdf](http://www.gwpckgn.nic.in/PdfData/USBD.pdf)
 - [USB Made Simple](http://www.usbmadesimple.co.uk/index.html) : This series of articles on USB is being actively expanded. If you find the information useful, you may wish to come back to this page in the future to check for newly added parts.
