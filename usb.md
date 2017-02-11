@@ -30,6 +30,7 @@
 ### 国内
 - [**USB基础知识概论**](http://www.crifan.com/files/doc/docbook/usb_basic/release/html/usb_basic.html) : 本文主要介绍了USB协议的基础知识，包括USB协议的来龙去脉，OHCI/UHCI/EHCI/xHCI之间的区别和联系，USB的firmware，以及USB 2.0协议的概览，USB的枚举的详细过程，OHCI的一些特点
 - [**圈圈：如何修改STM32的USB例程为自己所用**](http://bbs.ednchina.com/BLOG_ARTICLE_143918.HTM)
+- [STM32 USB学习笔记1](http://blog.csdn.net/anobodykey/article/details/50634474)
 - [图解USB总线枚举过程](http://read.pudn.com/downloads162/doc/comm/739866/%E5%9B%BE%E8%A7%A3USB%E6%80%BB%E7%BA%BF%E6%9E%9A%E4%B8%BE%E8%BF%87%E7%A8%8B.doc)
 - [USB 的 NRZI 编码](http://galeki.is-programmer.com/posts/10054.html)
 - [**USB协议基本知识**](http://www.cnblogs.com/leon19870907/archive/2011/09/23/2186291.html)
