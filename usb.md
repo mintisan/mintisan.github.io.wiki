@@ -11,6 +11,10 @@
 - http://libusb.info/
 - [WebUSB API](https://wicg.github.io/webusb/) : access to Universal Serial Bus devices from web pages.
 
+## 调试
+
+- [**Data exchange between STM32F411 and PC using USB**](https://community.st.com/message/145161)
+
 ## 工具
 - [Free USB Analyzer](http://freeusbanalyzer.com/) : monitor and analyze usb data flows
 - [USBPcap](http://desowin.org/usbpcap/) : USB Packet capture for Windows
