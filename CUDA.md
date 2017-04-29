@@ -1,6 +1,5 @@
 ## [Homepage](http://www.nvidia.com/object/cuda_home_new.html)
 
-- 
 
 > CUDA® is a parallel computing platform and programming model invented by NVIDIA. It enables dramatic increases in computing performance by harnessing the power of the graphics processing unit (GPU). 
 
@@ -17,22 +16,3 @@
 - [ CUDA编程指南阅读笔记](http://blog.csdn.net/csgxy123/article/category/1500471)
 
 
-
-
-##
-
-
-
-##
-
-
-
-##
-
-
-
-##
-
-
-
-##
