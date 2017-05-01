@@ -15,4 +15,6 @@
 - 风辰的 CUDA 入门教程
 - [ CUDA编程指南阅读笔记](http://blog.csdn.net/csgxy123/article/category/1500471)
 
+### Video
 
+- [Intro to Parallel Programming CUDA - Udacity 458](https://www.youtube.com/playlist?list=PLGvfHSgImk4aweyWlhBXNF6XISY3um82_)
