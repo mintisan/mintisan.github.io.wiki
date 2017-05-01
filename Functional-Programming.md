@@ -5,7 +5,7 @@
 
 ## Lisp
 
-
+- [Common Lisp Standard Draft](http://cvberry.com/tech_writings/notes/common_lisp_standard_draft.html)
 
 ### Book
 
