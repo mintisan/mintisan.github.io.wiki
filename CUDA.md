@@ -17,4 +17,4 @@
 
 ### Video
 
-- [Intro to Parallel Programming CUDA - Udacity 458](https://www.youtube.com/playlist?list=PLGvfHSgImk4aweyWlhBXNF6XISY3um82_)
+- [Intro to Parallel Programming CUDA - Udacity 458](https://www.youtube.com/playlist?list=PLGvfHSgImk4aweyWlhBXNF6XISY3um82_) : https://classroom.udacity.com/courses/cs344
