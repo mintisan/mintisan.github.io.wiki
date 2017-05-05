@@ -16,6 +16,7 @@
 - [Open Project](https://www.openproject.org/) : OpenProject is free and open source software for project management with a wide set of features and plugins and an active international community.
 - [Vector](https://vector.im/) : Vector is a simple yet elegant interface that securely brings all your conversations and applications together in one place.
 - [Duet App](https://duetapp.com/) : A self-hosted alternative to Trello, Basecamp, and Freshbooks.
+- [Total.js Messenger](https://www.totaljs.com/messenger) : a small alternative to Slack. 
 
 ## Chat Room
 - [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
