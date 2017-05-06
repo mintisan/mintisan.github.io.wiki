@@ -95,6 +95,10 @@ http://www.vim.org/
 - [Reddit Vim](http://www.reddit.com/r/vim/)
 - [Vimer 的程序世界](http://www.vimer.cn/category/vim)
 
+## Extension
+
+- [VimFlowy](https://vimflowy.bitballoon.com/)
+
 
 ## Discuss
 
