@@ -41,6 +41,10 @@ From OS X: ping raspberrypi.local
 
 - [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
 
+### Projects
+
+- [Google Voice Kit](https://aiyprojects.withgoogle.com/voice/)
+
 ## BeagleBone
 
 > Beagle boards are tiny computers with all the capability of today’s desktop machines, without the bulk, expense, or noise. 
