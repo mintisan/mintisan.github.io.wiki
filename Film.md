@@ -55,6 +55,7 @@
 - [第三楼字幕网](http://www.disanlou.org/)
 
 ## 搜索
+- [疯狂电影搜索](http://ifkdy.com/)
 - [酷鸦影视搜索](http://k5ya.com/)
 - [云帆搜索](http://www.yunfan.com/)
 - [一站搜影视](http://v.yizhansou.com/)
