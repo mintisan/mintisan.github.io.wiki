@@ -8,6 +8,11 @@
 
 - [CUDA Toolkit Documentation](http://docs.nvidia.com/cuda/index.html)
 
+
+## Book
+
+- [CUDA_by_Example_Addison_Wesley_Jul_2010](https://www.physics.drexel.edu/~valliere/PHYS405/GPU_Story/CUDA_by_Example_Addison_Wesley_Jul_2010.pdf)
+
 ## Tutorial
 
 - [CUDA 技术入门课程](http://www.nvidia.cn/object/cuda_education_cn_old.html)：CUDA U拥有在线课程，可帮你实现CUDA编程入门或从事CUDA教学以及链接到开设CUDA课程的大学。
