@@ -11,7 +11,7 @@
 
 ## Book
 
-- [CUDA_by_Example_Addison_Wesley_Jul_2010](https://www.physics.drexel.edu/~valliere/PHYS405/GPU_Story/CUDA_by_Example_Addison_Wesley_Jul_2010.pdf)
+- [CUDA_by_Example_Addison_Wesley_Jul_2010](https://www.physics.drexel.edu/~valliere/PHYS405/GPU_Story/CUDA_by_Example_Addison_Wesley_Jul_2010.pdf) : https://developer.nvidia.com/cuda-example
 
 ## Tutorial
 
