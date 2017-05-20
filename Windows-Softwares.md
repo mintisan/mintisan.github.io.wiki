@@ -60,6 +60,7 @@
 - [Evernote](https://www.evernote.com/)([有道云笔记](https://note.youdao.com/)/[为知笔记Wiz](http://wiz.cn/))
 - [Pocket](https://getpocket.com/)([Instapaper](https://www.instapaper.com/)) : 文章临时缓冲区
 - [iStylePDF](http://www.istylepdf.com/index.html)
+- [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader.html) : 简单，省心
 
 ## 编程开发
 - [Sublime Text](http://www.sublimetext.com/) : 号称史上最性感的编辑器
