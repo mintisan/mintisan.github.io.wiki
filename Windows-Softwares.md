@@ -48,6 +48,7 @@
 - [Snipaste](https://www.snipaste.com/) ：好用，强大
 - [FastStone Capture](http://www.faststone.org/FSCaptureDetail.htm) : 可以滚屏截图
 - [Vector Magic](http://vectormagic.com/home) ：将非矢量图转换为矢量图的神器
+- [limitPNG](http://nullice.com/limitPNG/) : 比其他同类压缩工具压缩的更小，支持无损压缩和有损压缩，可调多线程处理，丰富参数可选，并且这是免费的
 - [ShareX](https://getsharex.com/)：截图、注释、上传，复制 URL 一条龙
 
 
@@ -101,11 +102,6 @@
 - [AirPlay](http://www.airplay3.com/index.html)
 - [AIMP3](http://www.aimp.ru/index.php)
 - [Foobar2000](http://www.foobar2000.org/)
-
-## 图像
-
-- [limitPNG](http://nullice.com/limitPNG/) : 比其他同类压缩工具压缩的更小，支持无损压缩和有损压缩，可调多线程处理，丰富参数可选，并且这是免费的
-
 
 ## 下载网站
 - [小众软件](http://www.appinn.com/)
