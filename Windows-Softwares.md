@@ -44,15 +44,21 @@
 - [按键精灵](http://www.anjian.com/)
 - [ClipX](http://bluemars.org/clipx/) : a tiny clipboard history manager. It is sweet, it is free, use it.
 
+## 截图图像
+- [Snipaste](https://www.snipaste.com/) ：好用，强大
+- [FastStone Capture](http://www.faststone.org/FSCaptureDetail.htm) : 可以滚屏截图
+- [Vector Magic](http://vectormagic.com/home) ：将非矢量图转换为矢量图的神器
+- [ShareX](https://getsharex.com/)：截图、注释、上传，复制 URL 一条龙
+
+
 ## 下载工具
 - [PicoTorrent](http://www.picotorrent.org/) : PicoTorrent is designed to be a tiny, easy-to-use BitTorrent client with low memory usage.(Open Source)
 - [EagleGet](http://www.eagleget.com/) : free, simple, video-download
+- [Internet Download Manager](http://www.internetdownloadmanager.com/)：老牌好用下载软件
 
-## 笔记记录
+## 笔记文档
 - [Evernote](https://www.evernote.com/)([有道云笔记](https://note.youdao.com/)/[为知笔记Wiz](http://wiz.cn/))
 - [Pocket](https://getpocket.com/)([Instapaper](https://www.instapaper.com/)) : 文章临时缓冲区
-
-## pdf
 - [iStylePDF](http://www.istylepdf.com/index.html)
 
 ## 编程开发
@@ -85,9 +91,7 @@
 - [Git for Windows](http://msysgit.github.io/)：打包好了，直接用
 
 ## 其他
-- [Internet Download Manager](http://www.internetdownloadmanager.com/)：老牌好用下载软件
-- [Vector Magic](http://vectormagic.com/home) ：将非矢量图转换为矢量图的神器
-- [ShareX](https://getsharex.com/)：截图、注释、上传，复制 URL 一条龙
+
 - [f.lux](https://justgetflux.com/)：屏幕色温调节软件
 - [Focus Writer](http://gottcode.org/focuswriter/)：给你一张白纸，最少的干扰，更纯粹的写作
 
