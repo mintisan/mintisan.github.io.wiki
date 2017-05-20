@@ -8,6 +8,7 @@
 
 ## 系统管理
 - [Clover](http://cn.ejie.me/) : 给资源管理器加上类似Chrome的标签
+- [Q-Dir](http://www.softwareok.com/?seite=Freeware/Q-Dir)：四格+标签资源管理器，速度快
 - [QTTabBar](http://qttabbar.wikidot.com/) : 相比于Clover，多了个分栏，很实用
 - [Fence](http://www.stardock.com/products/fences/) : 桌面图标管理
 - [Winpatrol](http://www.winpatrol.com/) : 管理启动项和服务小工具
