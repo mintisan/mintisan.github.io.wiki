@@ -60,15 +60,18 @@
 ## 笔记文档
 - [Evernote](https://www.evernote.com/)([有道云笔记](https://note.youdao.com/)/[为知笔记Wiz](http://wiz.cn/))
 - [Pocket](https://getpocket.com/)([Instapaper](https://www.instapaper.com/)) : 文章临时缓冲区
-- [iStylePDF](http://www.istylepdf.com/index.html)
 - [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader.html) : 简单，省心
+- [Focus Writer](http://gottcode.org/focuswriter/)：给你一张白纸，最少的干扰，更纯粹的写作
 
 ## 编程开发
 - [Sublime Text](http://www.sublimetext.com/) : 号称史上最性感的编辑器
+- [Atom](https://atom.io/) : A hackable text editor for the 21st Century
+- [Visual Studio Code](https://code.visualstudio.com/) : Free. Open source. Runs everywhere.
 - [UltraEdit](http://www.ultraedit.com/)
 - [Editplus](https://www.editplus.com/)
 - [Notepad++](http://notepad-plus-plus.org/)) : 老牌编辑器
 - [Beyond Compare](http://www.scootersoftware.com/) : 文件比较器
+- [Code Compare](https://www.devart.com/codecompare/) : 免费版本的 Beyond Compare
 - [Source Insight](http://www.sourceinsight.com/) : 代码阅读器
 - [SlickEdit](http://www.slickedit.com/) ：Source Insight的远房表亲
 - [SecureCRT](http://www.vandyke.com/products/securecrt/) : 不仅仅是一个串口助手
@@ -86,16 +89,9 @@
     + [批处理常用命令总结 - 批处理命令简介](http://xstarcd.github.io/wiki/windows/windows_cmd_summary_commands.html)
     + [批处理常用命令总结 - 批处理符号简介](http://xstarcd.github.io/wiki/windows/windows_cmd_summary_symbols.html)
     + [如何编写批处理文件](http://zh.wikihow.com/编写批处理文件)
-
-## Xnix Shell
 - [Cygwin](https://www.cygwin.com/)：Windows 上的 Linux 环境仿真
 - [Babun](http://babun.github.io/) : 嗯，可以用 `oh-my-zh`。
 - [Git for Windows](http://msysgit.github.io/)：打包好了，直接用
-
-## 其他
-
-- [f.lux](https://justgetflux.com/)：屏幕色温调节软件
-- [Focus Writer](http://gottcode.org/focuswriter/)：给你一张白纸，最少的干扰，更纯粹的写作
 
 ## 影音
 - [PotPlayer](http://www.potplayer.org/)
@@ -117,8 +113,4 @@
 - [吾乐吧软件](http://www.wuleba.com/)
 - [好软件精选](http://www.haorj.cn/)
 - [厘米天空](http://www.cmsky.com/)
-- []()
-- []()
-- []()
-- []()
-- []()
+
