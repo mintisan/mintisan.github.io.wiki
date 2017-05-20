@@ -28,6 +28,7 @@
 
 ## 快速启动
 
+- [Rolan](https://www.irolan.com/) : 上手即用的轻量级启动器
 - [Launchy](http://www.launchy.net/) : 快速启动安装的应用程序
 - [Wrox](https://www.getwox.com/)：国人做的后期之秀，支持主题和插件，看好
 - [我思](http://www.wosi.so/)：Windows 版本的 Alfred
