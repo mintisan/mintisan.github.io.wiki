@@ -13,6 +13,8 @@
 - [cv-maker](http://awal.js.org/cv-maker/)
 - [groovyCV](http://groovycv.com/en/) : Make your unique resume
 - [academic.bio](http://my.academic.bio/) : Create and publish your academic bio website in 5 minutes
+- [LaTeX Resume Generator webapp](https://latexresu.me/) : An easy to use LaTeX Resume Generator.
+
 
 
 
