@@ -36,6 +36,10 @@
 
 
 
+## Terminal
+
+- [TermBar](http://termbar.com/) : Your Terminal In Your Menubar
+
 
 
 
