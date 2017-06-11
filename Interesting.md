@@ -15,6 +15,7 @@
 a secure tunnel directly to your computer.
 
 ## 
+- [turnoff.us](http://turnoff.us/) : geek comic site
 - http://www.midomi.com/
 - http://mfavisa.com/ : 直达各国签证网站
 - http://visual6502.org/ : 看芯片的内部运行布局和运行
