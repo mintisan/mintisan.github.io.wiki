@@ -60,6 +60,7 @@
 - [书单](http://shudan.moadd.com/)：收录推荐全球优质书单
 - [Bookcelerator](https://bookcelerator.com/) : The top books that will make you smarter
 - [Bookshelf](https://booknshelf.com/) : A place to discover great books, bookshelves and share them with your friends.
+- [BookAuthority](https://bookauthority.org/) : Discover The Best Business Books Recommended By Industry Leaders
 
 
 
