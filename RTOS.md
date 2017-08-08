@@ -5,6 +5,7 @@
 
 - [mbed OS](https://www.mbed.com/en/platform/mbed-os/) : an open source embedded operating system designed specifically for the "things" in the Internet of Things.
 - [CMSIS-RTOS](http://www.keil.com/pack/doc/CMSIS/RTOS/html/index.html) : standardize interface to real-time operating systems (RTOS) including a reference implementation based on RTX.
+- [Mongoose OS](https://mongoose-os.com/) : An open source Operating System for the Internet of Things, Supported microcontrollers: ESP32, ESP8266, STM32, TI CC3200, Amazon AWS IoT and Google IoT integrated. Code in C or JavaScript
 - [Protothreads](http://dunkels.com/adam/pt/) : Protothreads are extremely lightweight stackless threads designed for severely memory constrained systems, such as small embedded systems or wireless sensor network nodes. 
 - [Contiki](http://contiki-os.org/) : The Open Source OS for the Internet of Things
 - [FreeRTOS](http://www.freertos.org/)
