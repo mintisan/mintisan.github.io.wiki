@@ -84,3 +84,5 @@
 - [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.
 - [PaperNIC](https://github.com/murat-cileli/papernic) : Open Source Document Management & Collaboration System
 
+## Torrent
+- [Cloud torrent](https://github.com/jpillora/cloud-torrent)
