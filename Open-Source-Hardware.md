@@ -27,6 +27,8 @@
 
 - [PiBakery](http://www.pibakery.org/) : The easiest way to setup a Raspberry Pi
 - [MarsIoT](http://www.marsiot.com/home/): 手机远程控制树莓派
+- [Home Assistant](https://home-assistant.io/): an open-source home automation platform running on Python 3. Track and control all devices at home and automate control. Perfect to run on a Raspberry Pi.
+
 
 ### Tips
 
