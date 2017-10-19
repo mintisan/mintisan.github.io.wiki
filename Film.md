@@ -45,6 +45,7 @@
 - [BT 淘淘](http://www.bttaotao.com/)
 - [Rarbt](http://www.rarbt.com/)
 - [电影首发站](http://www.dysfz.cc/)
+- [百科798](http://www.baike789.com/)
 
 ## 在线
 - [Popcorn Time](https://browserpopcorn.xyz/)
