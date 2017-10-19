@@ -44,7 +44,7 @@
 - [btroom](http://www.btroom.com/)
 - [BT 淘淘](http://www.bttaotao.com/)
 - [Rarbt](http://www.rarbt.com/)
-- [电影首发站](http://www.dysfz.net/)
+- [电影首发站](http://www.dysfz.cc/)
 
 ## 在线
 - [Popcorn Time](https://browserpopcorn.xyz/)
