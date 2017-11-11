@@ -13,6 +13,7 @@
 
 
 ## 下载
+- [6V电影网](http://www.hao6v.com/)
 - [宅腐资源站](http://www.zhaifu.cc/)
 - [KAT](https://kickass.unblocked.la/)
 - [蓝影网](http://www.lanyingwang.com/)
