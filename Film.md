@@ -74,6 +74,7 @@
 - [Rarbg](http://rarbg.to/torrents.php)
 - [靠谱搜索](http://kaopu.so/)
 - [CiLiBaBa(原手撕包菜)](http://www.cilibaba.com/)
+- [bt 工厂](http://www.btgcso.org/)
 
 ## 论坛
 - [HD Time](http://hdtime.org/)
