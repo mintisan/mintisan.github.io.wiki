@@ -2,6 +2,7 @@
 ## 在线
 - [易简历](http://theme.my-resume.cn/)
 - [萌鹿简历](http://www.deercv.com/)
+- [冷熊简历](http://cv.ftqq.com/)
 - [FarBox](https://www.farbox.com/service/app/~resume)
 - [五百丁](http://500d.me/)
 - [VisualCV](https://www.visualcv.com/)
