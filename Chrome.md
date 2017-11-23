@@ -3,8 +3,9 @@
 - https://chrome.google.com/webstore/category/extensions?hl=zh-CN
 
 ## Download
-- [Chrome Extension Downloader](http://chrome-extension-downloader.com/)c
+- [Chrome Extension Downloader](http://chrome-extension-downloader.com/)
 - [Chrome 插件](http://chromecj.com/)
+- [Best of Chrome](http://bestofchrome.com/)
 
 ## Plugin
 - New Tab
