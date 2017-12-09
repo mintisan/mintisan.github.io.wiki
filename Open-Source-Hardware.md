@@ -44,6 +44,8 @@ From OS X: ping raspberrypi.local
 - [SS Pi](http://ss-pi.com/) :  a shadowsocks based router helping you to bypass the firewall.
 - [Lakka](http://www.lakka.tv/) : a lightweight Linux distribution that transforms a small computer into a full blown retrogaming console.
 - [Hass.io](https://home-assistant.io/hassio/installation/) : an open-source home automation platform running on Python 3. Track and control all devices at home and automate control. Perfect to run on a Raspberry Pi.
+- [Android Things](https://developer.android.com/things/index.html) : Build connected devices for a wide variety of consumer, retail, and industrial applications
+
 
 ### Projects
 
