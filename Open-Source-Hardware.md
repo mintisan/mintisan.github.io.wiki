@@ -42,6 +42,7 @@ From OS X: ping raspberrypi.local
 ### Image
 
 - [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
+- [SS Pi](http://ss-pi.com/) :  a shadowsocks based router helping you to bypass the firewall.
 
 ### Projects
 
