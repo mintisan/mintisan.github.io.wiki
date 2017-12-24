@@ -6,6 +6,10 @@
 > LaTeX is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents. LaTeX is available as free software.
 
 
+## 导航
+
+- [Latex 工作室](http://www.latexstudio.net/)
+
 
 
 ## 教程
@@ -22,5 +26,6 @@
 - [Sublime Text + ]()
 - [Atom + ]()
 - [Visual Studio Code + ]()
+
 
 
