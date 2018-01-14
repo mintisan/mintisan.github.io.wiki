@@ -117,11 +117,8 @@
 - [Assembler Simulator](http://schweigi.github.io/assembler-simulator/) : Simple 8-bit Assembler Simulator
 
 
-## OS
 
-- [Minoca OS](http://www.minocacorp.com/) : Minoca OS is a general purpose operating system designed specifically for feature-rich embedded devices. It's got all the high-level functionality that you've come to expect from an operating system, but offers it in a fraction of the memory footprint.
-
-
+## OS & FS & GUI: https://www.osrtos.com/
 
 
 
