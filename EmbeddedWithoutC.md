@@ -45,6 +45,10 @@
 
 - [Gobot](http://gobot.io/) : Gobot is a framework for robotics, physical computing, and the Internet of Things, written in the Go programming language
 
+## Rust
+
+- [Rust Embedded](http://www.rust-embedded.org/) : aims to be a resource for Rust programmers writing software for embedded devices.
+- [Blog][Embedded in Rust](http://blog.japaric.io/)
 
 ## Elixir
 
