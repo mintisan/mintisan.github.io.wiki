@@ -1,9 +1,4 @@
 
-
-## C++
-
-- [ARM mbed](https://www.mbed.com/zh-cn/) : ARM® mbed™ IoT 设备平台提供了操作系统、云服务、工具和开发人员体系，以便能够大规模创建和部署基于标准的商业 IoT 解决方案。
-
 ## JavaScript
 
 - [Espruino](http://www.espruino.com/): JavaScript on Board With Maps, Dynamic Arrays and Objects out of the box.
