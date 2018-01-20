@@ -34,7 +34,7 @@
 
 - [MicoPython](https://micropython.org/) : Python for microcontrollers
 - [pyMCU](http://www.pymcu.com/overview.html) : pyMCU was created with the idea of being a simple cost effective platform to interface between the computer and the physical world using python. 
-
+- [Zerynth](https://www.zerynth.com/) : a platform for developing embedded devices in Python using paradigms and features typical of personal computer (PC) and mobile programming. 
 
 ## Golang
 
