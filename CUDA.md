@@ -19,6 +19,10 @@
 - [CUDA从入门到精通](http://blog.csdn.net/column/details/hpc-gpu.html)
 - 风辰的 CUDA 入门教程
 - [ CUDA编程指南阅读笔记](http://blog.csdn.net/csgxy123/article/category/1500471)
+- [Interactive GPU Programming](http://dragan.rocks/articles/18/Interactive-GPU-Programming-1-Hello-CUDA)
+
+## Wrapper
+- [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
 
 ### Video
 
