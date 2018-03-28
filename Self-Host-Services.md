@@ -18,25 +18,27 @@
 - [Duet App](https://duetapp.com/) : A self-hosted alternative to Trello, Basecamp, and Freshbooks.
 - [Total.js Messenger](https://www.totaljs.com/messenger) : a small alternative to Slack. 
 
-## Chat Room
+## Chat Room.聊天室
 - [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
 
 ## IFFFT
 
 - [Trigger Happy](https://github.com/foxmask/django-th) : take the control of your data with this opensource clone of IFTTT, a bridge between your internet services
 
-## BBS
+## BBS.论坛
 
 - [Telescope](http://www.telescopeapp.org/) : The easiest way to launch your community
 
-## Bookmark
+## Bookmark.书签
 
 - [bookmarks.public](https://github.com/skx/bookmarks.public/): A template for self-hosted bookmarks using HTML & jQuery.
+- [Unmark](https://github.com/cdevroe/unmark) : An open source to do app for bookmarks.
 
-## RSS
+
+## RSS.
 - [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
 
-## Blog / Docs
+## Blog / Docs.博客
 - [Ghost](https://ghost.org/) : Ghost is a simple, powerful publishing platform that allows you to share your stories with the world.
 - [MkDocs](http://www.mkdocs.org/) : Project documentation with Markdown.
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki#) : DokuWiki is a simple to use and highly versatile Open Source wiki software that doesn't require a database. It is loved by users for its clean and readable syntax. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in access controls and authentication connectors make DokuWiki especially useful in the enterprise context and the large number of plugins contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
@@ -46,14 +48,14 @@
 - [Trunk](https://github.com/timdavies/trunk) : a simple, web-based notes app that stores notes as Markdown.
 - [Hackathon Starter](https://github.com/sahat/hackathon-starter) : A boilerplate for Node.js web applications.
 
-## Q & A
+## Q & A.问答
 - [paizaQA](https://github.com/gi-no/paizaqa) : paizaQA MEAN stack sample application
 - [Parrot](https://github.com/anthonynsimon/parrot): Self-hosted Localization Management Platform built with Go and Angular 2.
 
 
 
  
-## Media
+## Media.多媒体
 - [Ampache](http://ampache.org/) : A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
 - [Kodi](http://kodi.tv/) : Kodi® (formerly known as XBMC™) is an award-winning free and open source (GPL) software media center for playing videos, music, pictures, games, and more. Kodi runs on Linux, OS X, Windows, iOS, and Android, featuring a 10-foot user interface for use with televisions and remote controls. It allows users to play and view most videos, music, podcasts, and other digital media files from local and network storage media and the internet. Our forums and Wiki are bursting with knowledge and help for the new user right up to the application developer. We also have helpful Facebook, Google+, Twitter and Youtube pages.
 - [koel](http://koel.phanan.net/) : A personal music streaming server that works.
@@ -61,12 +63,12 @@
 
 
 
-## Storage
+## Storage.存储
 - [Seafile](http://seafile.com/home/)
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
 
-## Photo
+## Photo.照片
 - [Lychee](https://github.com/electerious/Lychee) : A great looking and easy-to-use photo-management-system you can run on your server, to manage and share photos.
 
 ## Git
@@ -81,11 +83,11 @@
 - [CoderVault](https://github.com/codervault/codervault) : An Open Source, Self-Hosted, Snippet Manager
 
 
-## Wiki
+## Wiki.百科
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)
 - [MDWiki](https://github.com/Dynalon/mdwiki/)
 - [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.
 - [PaperNIC](https://github.com/murat-cileli/papernic) : Open Source Document Management & Collaboration System
 
-## Torrent
+## Torrent.种子
 - [Cloud torrent](https://github.com/jpillora/cloud-torrent)
