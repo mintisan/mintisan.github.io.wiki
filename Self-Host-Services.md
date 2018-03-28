@@ -30,6 +30,7 @@
 
 ## BBS.论坛
 
+- [Discourse](https://github.com/discourse/discourse) : A platform for community discussion. Free, open, simple. 
 - [NodeBB Forum Software](https://github.com/NodeBB/NodeBB) : Node.js based forum software built for the modern web 
 - [Telescope](http://www.telescopeapp.org/) : The easiest way to launch your community
 
@@ -41,6 +42,9 @@
 
 ## RSS.聚合
 - [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
+- [Mailtrain](https://github.com/Mailtrain-org/mailtrain) : Mailtrain is a self hosted newsletter application built on Node.js (v7+) and MySQL (v5.5+ or MariaDB).
+
+
 
 ## Blog.博客
 - [Ghost](https://ghost.org/) : Ghost is a simple, powerful publishing platform that allows you to share your stories with the world.
@@ -75,6 +79,7 @@
 - [Seafile](https://github.com/haiwen/seafile) : File syncing and sharing software with file encryption and group sharing, emphasis on reliability and high performance.
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
+- [Syncthing](https://github.com/syncthing/syncthing) : Syncthing is a continuous file synchronization program.
 
 ## Music.音乐
 
@@ -106,3 +111,15 @@
 ## Torrent.种子
 
 - [Cloud torrent](https://github.com/jpillora/cloud-torrent)
+
+## Research.科研
+
+- [JupyterHub](https://github.com/jupyterhub/jupyterhub) : With JupyterHub you can create a multi-user Hub which spawns, manages, and proxies multiple instances of the single-user Jupyter notebook server.
+
+## Status.面板
+
+- [Cachet](https://github.com/CachetHQ/Cachet) : Cachet is a beautiful and powerful open source status page system.
+
+
+
+
