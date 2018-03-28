@@ -53,7 +53,8 @@
 - [Parrot](https://github.com/anthonynsimon/parrot): Self-hosted Localization Management Platform built with Go and Angular 2.
 
 
-
+## Book.电子书
+- [LibreRead](https://github.com/joyread/server) : Self-hosted Free(Libre) Ebook Reader 
  
 ## Media.多媒体
 - [Ampache](http://ampache.org/) : A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
