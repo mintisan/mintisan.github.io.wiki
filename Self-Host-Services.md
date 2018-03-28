@@ -24,7 +24,7 @@
 - [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) : Have your own Slack like online chat, built with Meteor. 
 
-## IFFFT
+## IFFFT.触发
 
 - [Trigger Happy](https://github.com/foxmask/django-th) : take the control of your data with this opensource clone of IFTTT, a bridge between your internet services
 
@@ -39,7 +39,7 @@
 - [Unmark](https://github.com/cdevroe/unmark) : An open source to do app for bookmarks.
 
 
-## RSS.
+## RSS.聚合
 - [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
 
 ## Blog.博客
@@ -76,22 +76,27 @@
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
 
+## Music.音乐
+
 ## Photo.照片
+
 - [Lychee](https://github.com/electerious/Lychee) : A great looking and easy-to-use photo-management-system you can run on your server, to manage and share photos.
 
 ## Git
+
 - [Gogs](https://github.com/gogits/gogs) : Gogs (Go Git Service) is a painless self-hosted Git service.
 - [Gerrit](https://www.gerritcodereview.com/) : Gerrit provides web based code review and repository management for the Git version control system.
 - [Gitlab](https://about.gitlab.com/) : GitLab is great for self-hosting both public and private Git projects. It has a robust permission system, supports merge requests, works well with continuous integration servers, and includes a per-project wiki and issue tracker. It's not as social as GitHub, but it's just as powerful. Tiny Tiny RSS (above) is hosted on GitLab.
 - [GitBucket](https://github.com/gitbucket/gitbucket) : A GitHub clone powered by Scala which has easy installation and high extensibilityg
 
-## Code
+## Code.代码
 
 - [Search Code](https://searchcode.com/)
 - [CoderVault](https://github.com/codervault/codervault) : An Open Source, Self-Hosted, Snippet Manager
 
 
 ## Wiki.百科
+
 - [SimpleWiki](https://github.com/xuqingfeng/SimpleWiki)
 - [MDWiki](https://github.com/Dynalon/mdwiki/)
 - [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.
@@ -99,4 +104,5 @@
 - [DokuWiki](https://www.dokuwiki.org/dokuwiki#) : DokuWiki is a simple to use and highly versatile Open Source wiki software that doesn't require a database. It is loved by users for its clean and readable syntax. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in access controls and authentication connectors make DokuWiki especially useful in the enterprise context and the large number of plugins contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 
 ## Torrent.种子
+
 - [Cloud torrent](https://github.com/jpillora/cloud-torrent)
