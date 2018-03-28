@@ -66,6 +66,8 @@
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
 
+## Photo
+- [Lychee](https://github.com/electerious/Lychee) : A great looking and easy-to-use photo-management-system you can run on your server, to manage and share photos.
 
 ## Git
 - [Gogs](https://github.com/gogits/gogs) : Gogs (Go Git Service) is a painless self-hosted Git service.
