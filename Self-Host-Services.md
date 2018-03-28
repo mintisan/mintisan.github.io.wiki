@@ -2,7 +2,8 @@
 ## 集合
 - [YunGost](https://yunohost.org/#/) : YunoHost is a server operating system aiming to make self-hosting accessible to everyone.
 - [Selfhosting](https://github.com/Kickball/awesome-selfhosted) : Selfhosting is the process of locally hosting and managing applications instead of renting from SaaS providers. This is a list of Free Software network services and web applications which can be hosted locally.
-- [Reddit](https://www.reddit.com/r/selfhosted)
+- [Reddit.selfhosted](https://www.reddit.com/r/selfhosted)
+- [SelfHostedServer](https://selfhostedserver.com/) : https://github.com/xuxiaodong/selfhosted-server
 
 ## Slack-like
 - [MatterMost](http://www.mattermost.org/) : Open source team communication across PC & phones, with archiving & search, in #golang, #reactJS
@@ -19,7 +20,9 @@
 - [Total.js Messenger](https://www.totaljs.com/messenger) : a small alternative to Slack. 
 
 ## Chat Room.聊天室
+
 - [TalkTalkTalk](https://github.com/josephernest/talktalktalk): an easy-installable small chat room, with chat history.
+- [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) : Have your own Slack like online chat, built with Meteor. 
 
 ## IFFFT
 
@@ -39,15 +42,18 @@
 ## RSS.
 - [Tiny Tiny RSS](https://tt-rss.org/gitlab/fox/tt-rss/wikis/home) : Google Reader's untimely demise spawned two popular feed aggregators, Feedly and Feedbin. Tiny Tiny RSS is a fantastic alternative. It supports content filtering, podcast aggregation, plugins, theming, and social media sharing. It's primarily a web app, but it also has an official Android client.
 
-## Blog / Docs.博客
+## Blog.博客
 - [Ghost](https://ghost.org/) : Ghost is a simple, powerful publishing platform that allows you to share your stories with the world.
-- [MkDocs](http://www.mkdocs.org/) : Project documentation with Markdown.
-- [DokuWiki](https://www.dokuwiki.org/dokuwiki#) : DokuWiki is a simple to use and highly versatile Open Source wiki software that doesn't require a database. It is loved by users for its clean and readable syntax. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in access controls and authentication connectors make DokuWiki especially useful in the enterprise context and the large number of plugins contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 - [Harp](http://harpjs.com/) : Static Site Server/Generator with built-in preprocessing
 - [Fenix](http://fenixwebserver.com/) : 使用 Node.js 开发的静态资源服务器 Fenix 
 - [lektor](https://www.getlektor.com/) : a flexible and powerful static content management system for building complex and beautiful websites out of flat files — for people who do not want to make a compromise between a CMS and a static blog engine.
-- [Trunk](https://github.com/timdavies/trunk) : a simple, web-based notes app that stores notes as Markdown.
 - [Hackathon Starter](https://github.com/sahat/hackathon-starter) : A boilerplate for Node.js web applications.
+
+## Docs.文档
+
+- [MkDocs](http://www.mkdocs.org/) : Project documentation with Markdown.
+- [Trunk](https://github.com/timdavies/trunk) : a simple, web-based notes app that stores notes as Markdown.
+- [HackMD](https://github.com/hackmdio/hackmd) : HackMD lets you create realtime collaborative markdown notes on all platforms.
 
 ## Q & A.问答
 - [paizaQA](https://github.com/gi-no/paizaqa) : paizaQA MEAN stack sample application
@@ -66,7 +72,7 @@
 
 
 ## Storage.存储
-- [Seafile](http://seafile.com/home/)
+- [Seafile](https://github.com/haiwen/seafile) : File syncing and sharing software with file encryption and group sharing, emphasis on reliability and high performance.
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
 
@@ -90,6 +96,7 @@
 - [MDWiki](https://github.com/Dynalon/mdwiki/)
 - [Gollum](https://github.com/gollum/gollum) : Gollum is a simple wiki system built on top of Git.
 - [PaperNIC](https://github.com/murat-cileli/papernic) : Open Source Document Management & Collaboration System
+- [DokuWiki](https://www.dokuwiki.org/dokuwiki#) : DokuWiki is a simple to use and highly versatile Open Source wiki software that doesn't require a database. It is loved by users for its clean and readable syntax. The ease of maintenance, backup and integration makes it an administrator's favorite. Built in access controls and authentication connectors make DokuWiki especially useful in the enterprise context and the large number of plugins contributed by its vibrant community allow for a broad range of use cases beyond a traditional wiki.
 
 ## Torrent.种子
 - [Cloud torrent](https://github.com/jpillora/cloud-torrent)
