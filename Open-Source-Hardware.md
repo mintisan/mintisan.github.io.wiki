@@ -47,7 +47,7 @@ From OS X: ping raspberrypi.local
 - [Android Things](https://developer.android.com/things/index.html) : Build connected devices for a wide variety of consumer, retail, and industrial applications
 - [HypriotOS](https://blog.hypriot.com/) : Docker can be even more useful on small devices than on big servers, like Raspberry Pi.
 - [Flint OS](https://flintos.io/) : a fast, simple and productive operating system built on open source Chromium OS
-
+- [gokrazy](https://gokrazy.org/) :  a pure-Go userland for your Raspberry Pi 3 appliances
 
 
 ### Projects
