@@ -39,6 +39,14 @@
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 - [Awesome C++](https://cpp.libhunt.com/) : A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things
 
+## Test
+
+- [Unicorn](https://github.com/vberlier/unicorn) : A magical unit testing framework for C.
+- [greatest](https://github.com/silentbicycle/greatest) : A testing system for C, contained in 1 header file.
+- [Unity Test API](https://github.com/ThrowTheSwitch/Unity) : Simple Unit Testing for C http://ThrowTheSwitch.org
+
+
+
 
 ## Faq
 
