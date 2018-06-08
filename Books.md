@@ -3,6 +3,7 @@
 ## 平台
 
 - [All IT Books](http://www.allitebooks.com/)
+- [allitebooks.in](http://www.allitebooks.in/)
 - [IT Books](http://it-ebooks.info/)
 - [Ebook-DL](http://ebook-dl.com/) : ALL EBOOKS IS COMPLETELY FREE
 - [BookDL(Wow! eBook)](http://bookdl.com/)
