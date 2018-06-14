@@ -27,6 +27,7 @@
 - [Readfree](http://readfree.me/)
 - [Freely available programming books](https://github.com/vhf/free-programming-books) : This list initially was a clone of [stackoverflow - List of Freely Available Programming Books by George Stocker.](http://web.archive.org/web/20130824154208/http://stackoverflow.com/a/392926) Now updated, with dead links gone and new content.
 - [Free Computer Science and Technology Books](https://www.bookfusion.com/books/free?category=Computers+%26+Technology)
+- [freeaibook](https://www.freeaibook.com/)
 
 
 
