@@ -39,6 +39,14 @@
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 - [Awesome C++](https://cpp.libhunt.com/) : A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things
 
+### Scientific Library
+- [GSL - GNU Scientific Library](https://www.gnu.org/software/gsl/) : a numerical library for C and C++ programmers.
+- [Netlib](http://www.netlib.org/) : a collection of mathematical software, papers, and databases.([LAPACK](http://www.netlib.org/lapack/index.html) — Linear Algebra PACKage & [BLAS](http://www.netlib.org/blas/) (Basic Linear Algebra Subprograms))
+- [GLib](https://developer.gnome.org/glib/) : GLib 为 C 语言编写的库和程序提供了核心应用程序组件。它提供了 GNOME 中使用的核心对象系统， main 循环的实现以及操作字符串和常用数据结构的一整套工具函数。
+- [Intel Math Kernel Library(MKL)](https://software.intel.com/mkl) : The Fastest and Most-Used Math Library for Intel®-Based Systems
+- [FFTW](http://www.fftw.org/) : a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data
+
+
 ## Test
 
 - [Unicorn](https://github.com/vberlier/unicorn) : A magical unit testing framework for C.
