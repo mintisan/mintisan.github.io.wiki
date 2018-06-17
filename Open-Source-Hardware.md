@@ -22,6 +22,7 @@
 - RaspMap v0.2 : http://raspmap.everpi.net/
 - 树莓派实验室：http://shumeipai.nxez.com/
 - 汉僧学报：http://henson.github.io/
+- 树莓派爱好者基地：http://www.amatfan.com/
 
 ### Tool
 
