@@ -30,8 +30,8 @@
 
 ## Library
 
-- [CONAN](https://www.conan.io/) : C/C++ package manager
-- [The GNU C Library (glibc)](https://www.gnu.org/software/libc/)
+- [The GNU C Library (glibc)](https://www.gnu.org/software/libc/) : the core libraries for the GNU system and GNU/Linux systems, as well as many other systems that use Linux as the kernel.
+- [uClibc-ng - Embedded C library](https://uclibc-ng.org/) : a small C library for developing embedded Linux systems
 - [Embedded GLIBC (EGLIBC) ](http://www.eglibc.org/home) : a variant of the GNU C Library (GLIBC) that was designed to work well on embedded systems. (Abandoned)
 - [Newlib](https://sourceware.org/newlib/) :  a C library intended for use on embedded systems. It is a conglomeration of several library parts, all under free software licenses that make them easily usable on embedded products.
 - [A list of open source C libraries](http://en.cppreference.com/w/c/links/libs)
