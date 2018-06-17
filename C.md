@@ -30,10 +30,16 @@
 
 ## Library
 
+### libc
+
 - [The GNU C Library (glibc)](https://www.gnu.org/software/libc/) : the core libraries for the GNU system and GNU/Linux systems, as well as many other systems that use Linux as the kernel.
 - [uClibc-ng - Embedded C library](https://uclibc-ng.org/) : a small C library for developing embedded Linux systems
 - [Embedded GLIBC (EGLIBC) ](http://www.eglibc.org/home) : a variant of the GNU C Library (GLIBC) that was designed to work well on embedded systems. (Abandoned)
 - [Newlib](https://sourceware.org/newlib/) :  a C library intended for use on embedded systems. It is a conglomeration of several library parts, all under free software licenses that make them easily usable on embedded products.
+
+### other
+- [CCAN](https://github.com/rustyrussell/ccan/) : The C Code Archive Network
+- [stb](https://github.com/nothings/stb) : stb single-file public domain libraries for C/C++
 - [A list of open source C libraries](http://en.cppreference.com/w/c/links/libs)
 - [C Reference](http://en.cppreference.com/w/c)
 - [Standard C 语言标准函数库速查](http://ganquan.info/standard-c/)
@@ -42,7 +48,6 @@
 - [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 - [Awesome C++](https://cpp.libhunt.com/) : A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things
-- [CCAN](https://github.com/rustyrussell/ccan/) : The C Code Archive Network
 
 ### Scientific Library
 - [GSL - GNU Scientific Library](https://www.gnu.org/software/gsl/) : a numerical library for C and C++ programmers.
@@ -110,8 +115,5 @@
 
 - [A Malloc Tutorial](http://www.inf.udec.cl/~leo/Malloc_tutorial.pdf)
 - [What is Garbage Collection?](https://plumbr.eu/blog/garbage-collection/what-is-garbage-collection)
-
-## Timeline
-
 
 
