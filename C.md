@@ -1,4 +1,8 @@
 
+## Package Manager
+- [CLibs](https://github.com/clibs/clib) : Package manager for the C programming language.
+
+
 ## Blog
 - [FABIEN SANGLARD'S WEBSITE](http://fabiensanglard.net/) : a C game programmer
 
@@ -38,6 +42,7 @@
 - [Scalable C](https://hintjens.gitbooks.io/scalable-c/content/preface.html)
 - [Cello](http://libcello.org/) :  a library that brings higher level programming to C.
 - [Awesome C++](https://cpp.libhunt.com/) : A curated list of awesome C/C++ frameworks, libraries, resources, and shiny things
+- [CCAN](https://github.com/rustyrussell/ccan/) : The C Code Archive Network
 
 ### Scientific Library
 - [GSL - GNU Scientific Library](https://www.gnu.org/software/gsl/) : a numerical library for C and C++ programmers.
