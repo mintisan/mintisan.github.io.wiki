@@ -1,7 +1,7 @@
 
 ## Package Manager
 - [CLibs](https://github.com/clibs/clib) : Package manager for the C programming language.
-
+- [conan](https://github.com/conan-io/conan) : The open-source C/C++ package manager 
 
 ## Blog
 - [FABIEN SANGLARD'S WEBSITE](http://fabiensanglard.net/) : a C game programmer
