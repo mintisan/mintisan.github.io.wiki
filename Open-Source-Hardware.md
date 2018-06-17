@@ -40,7 +40,7 @@ From OS X: ping raspberrypi.local
 ```
 
 ### Image
-
+- [收集集合](http://www.amatfan.com/pages/imgdown/)
 - [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
 - [SS Pi](http://ss-pi.com/) :  a shadowsocks based router helping you to bypass the firewall.
 - [Lakka](http://www.lakka.tv/) : a lightweight Linux distribution that transforms a small computer into a full blown retrogaming console.
