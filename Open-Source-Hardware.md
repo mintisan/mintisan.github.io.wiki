@@ -23,6 +23,7 @@
 - 树莓派实验室：http://shumeipai.nxez.com/
 - 汉僧学报：http://henson.github.io/
 - 树莓派爱好者基地：http://www.amatfan.com/
+- The Pi：https://thepi.io/
 
 ### Tool
 
