@@ -4,6 +4,10 @@
 - [LIL](http://runtimeterror.com/rep/lil/index) : LIL (short for Little Interpreted Language) is a small, highly dynamic scripting language designed to be easily embedded in existing applications. 
 - [picol](http://antirez.com/picol/picol.c.txt) : Tcl in ~ 500 lines of code.
 
+## Java
+
+- [uJ](http://dmitry.gr/?r=05.Projects&proj=12.%20uJ%20-%20a%20micro%20JVM) : a Java VM for microcontrollers
+
 ## JavaScript
 
 - [Espruino](http://www.espruino.com/): JavaScript on Board With Maps, Dynamic Arrays and Objects out of the box.
