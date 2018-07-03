@@ -1,6 +1,8 @@
 
 ## TCL
 - [PARTCL](https://github.com/zserge/partcl) :  a minimal Tcl interpreter
+- [LIL](http://runtimeterror.com/rep/lil/index) : LIL (short for Little Interpreted Language) is a small, highly dynamic scripting language designed to be easily embedded in existing applications. 
+- [picol](http://antirez.com/picol/picol.c.txt) : Tcl in ~ 500 lines of code.
 
 ## JavaScript
 
