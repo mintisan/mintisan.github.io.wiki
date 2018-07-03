@@ -9,6 +9,7 @@
 - [Espruino](http://www.espruino.com/): JavaScript on Board With Maps, Dynamic Arrays and Objects out of the box.
 - [mJS](https://github.com/cesanta/mjs):  designed for microcontrollers with limited resources. Main design goals are: small footprint and simple C/C++ interoperability. mJS implements a strict subset of ES6 (JavaScript version 6).
 - [v7](https://github.com/cesanta/v7) : [deprecated]Embedded JavaScript engine.
+- [MuJS](http://mujs.com/index.html) : a lightweight Javascript interpreter designed for embedding in other software to extend them with scripting capabilities.
 - [The Hybrid Group](http://hybridgroup.com/)
     - [Cylon.js](https://cylonjs.com/) : JavaScript Robotics, By Your Command
 - [Ruff](http://ruff.io/) : 现代 JavaScript 开发硬件
