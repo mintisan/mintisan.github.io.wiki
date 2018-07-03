@@ -70,4 +70,12 @@
 
 - [uLisp](http://www.ulisp.com/) : Lisp for the Arduino
 
+## Others
+
+- [Wren](https://github.com/munificent/wren) :  a small, fast, class-based concurrent scripting language
+- [Gravity](https://github.com/marcobambini/gravity) :  a powerful, dynamically typed, lightweight, embeddable programming language written in C without any external dependencies (except for stdlib). It is a class-based concurrent scripting language with modern Swift-like syntax.
+- [EmbedVM](http://www.clifford.at/embedvm/) : a small embeddable virtual machine for microcontrollers with a C-like language frontend. 
+- [MMBasic](http://mmbasic.com/) : A full featured BASIC interpreter for 32 bit microcontrollers
+- [Bitlash](https://github.com/billroy/bitlash) : a programmable command shell for arduino 
+
 
