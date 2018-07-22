@@ -43,6 +43,7 @@
 - [uClibc-ng - Embedded C library](https://uclibc-ng.org/) : a small C library for developing embedded Linux systems
 - [Embedded GLIBC (EGLIBC) ](http://www.eglibc.org/home) : a variant of the GNU C Library (GLIBC) that was designed to work well on embedded systems. (Abandoned)
 - [Newlib](https://sourceware.org/newlib/) :  a C library intended for use on embedded systems. It is a conglomeration of several library parts, all under free software licenses that make them easily usable on embedded products.
+- [Klib](https://github.com/attractivechaos/klib) : a standalone and lightweight C library distributed under MIT/X11 license. 
 
 ### other
 - [CCAN](https://github.com/rustyrussell/ccan/) : The C Code Archive Network
