@@ -11,12 +11,18 @@
 - [GigaDevice](http://www.gigadevice.com/index.html?locale=zh_CN)
 
 
+## 平台
+
+- [PlatformIO](http://platformio.org/) : PlatformIO is an open source ecosystem for IoT development. Cross-platform code builder. Continuous and IDE integration. Arduino and MBED compatible.
+- [Mbed OS](https://os.mbed.com/) : Mbed simplifies and speeds up the creation and deployment of IoT devices based on Arm microcontrollers.
+- [mynewt](https://mynewt.apache.org/) : An OS to build, deploy and securely manage billions of devices
+
+
 ## 开发环境
 
 - [MDK](http://www.keil.com/arm/mdk.asp)
 - [IAR](https://www.iar.com/iar-embedded-workbench/arm/)
 - [GCC ARM Embedded](https://launchpad.net/gcc-arm-embedded)
-- [PlatformIO](http://platformio.org/) : PlatformIO is an open source ecosystem for IoT development. Cross-platform code builder. Continuous and IDE integration. Arduino and MBED compatible.
 - [OpenEmbedded](http://openembedded.org/wiki/Main_Page) : OpenEmbedded offers a best-in-class cross-compile environment. It allows developers to create a complete Linux Distribution for embedded systems.
 - [CooCox](http://www.coocox.org/)
 - [emIDE](http://www.emide.org/)
