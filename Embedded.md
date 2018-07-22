@@ -120,6 +120,18 @@
 
 ## OS & FS & GUI: https://www.osrtos.com/
 
+### OS
+
+### FS
+
+- [FatFS](http://elm-chan.org/fsw/ff/00index_e.html) :  a generic FAT/exFAT filesystem module for small embedded systems.
+- [littlefs](https://github.com/ARMmbed/littlefs) : A little fail-safe filesystem designed for microcontrollers
+- [SPIFFS (SPI Flash File System)](https://github.com/pellepl/spiffs) : Wear-leveled SPI flash file system for embedded devices
+
+
+
+### NET
+
 ### GUI
 
 - [emWin](https://www.segger.com/products/user-interface/emwin/) : compatible with single-task and multitask environments with a proprietary operating system or with any commercial RTOS such as embOS.
