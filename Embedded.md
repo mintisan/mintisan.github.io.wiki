@@ -13,10 +13,11 @@
 
 ## 平台
 
+- [Arduino](https://www.arduino.cc/)
 - [PlatformIO](http://platformio.org/) : PlatformIO is an open source ecosystem for IoT development. Cross-platform code builder. Continuous and IDE integration. Arduino and MBED compatible.
 - [Mbed OS](https://os.mbed.com/) : Mbed simplifies and speeds up the creation and deployment of IoT devices based on Arm microcontrollers.
-- [mynewt](https://mynewt.apache.org/) : An OS to build, deploy and securely manage billions of devices
-
+- [Mynewt](https://mynewt.apache.org/) : An OS to build, deploy and securely manage billions of devices
+- [Zephyr](https://www.zephyrproject.org/) : a scalable real-time operating system (RTOS) supporting multiple hardware architectures, optimized for resource constrained devices, and built with security in mind.
 
 ## 开发环境
 
