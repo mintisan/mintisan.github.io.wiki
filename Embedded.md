@@ -120,6 +120,15 @@
 
 ## OS & FS & GUI: https://www.osrtos.com/
 
+### GUI
+
+- [emWin](https://www.segger.com/products/user-interface/emwin/) : compatible with single-task and multitask environments with a proprietary operating system or with any commercial RTOS such as embOS.
+- [MINIGUI](http://www.minigui.org/) : A mature and proven cross-platform GUI system for embedded and smart IoT devices.
+- [µGFX](https://ugfx.io/index) : a lightweight embedded library for displays and touchscreens providing everything required to build a fully featured embedded GUI.
+- [µGUI](http://embeddedlightning.com/ugui/) : a free and open source graphic library for embedded systems. It is platform-independent and can be easily ported to almost any microcontroller system.
+- [LittlevGL](https://littlevgl.com/) : a free and open-source graphics library providing everything you need to create embedded GUI with easy-to-use graphical elements, beautiful visual effects and low memory footprint.
+- [CGUI](http://cgui.sourceforge.net/) : a library that provides you with a set of C-functions to create GUI applications, i.e. windows and window controls like buttons, check-boxes, menus, input boxes etc.
+
 
 ## [Q & A](https://www.developeralerts.com/best-interview-questions-for-embedded-programmers/)
 
