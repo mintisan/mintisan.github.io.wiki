@@ -3,12 +3,12 @@
 - [CLibs](https://github.com/clibs/clib) : Package manager for the C programming language.
 - [conan](https://github.com/conan-io/conan) : The open-source C/C++ package manager 
 
-## Macro
+## Macro Improved
 
 - [RAII](https://github.com/Qqwy/raii_with)
 - [Template](http://blog.pkh.me/p/20-templating-in-c.html)
 - [Coroutine](https://github.com/mintisan/mintisan.github.io/wiki/C#coroutine)
-- [Hash Tables](https://github.com/troydhanson/uthash)
+- [Hash Tables for C Structure](https://github.com/troydhanson/uthash)
 
 ## Blog
 - [FABIEN SANGLARD'S WEBSITE](http://fabiensanglard.net/) : a C game programmer
