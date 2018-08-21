@@ -70,7 +70,7 @@
 - [Unicorn](https://github.com/vberlier/unicorn) : A magical unit testing framework for C.
 - [greatest](https://github.com/silentbicycle/greatest) : A testing system for C, contained in 1 header file.
 - [Unity Test API](https://github.com/ThrowTheSwitch/Unity) : Simple Unit Testing for C http://ThrowTheSwitch.org
-
+- [MinUnit](http://www.jera.com/techinfo/jtns/jtn002.html) : a minimal unit testing framework for C
 
 
 
