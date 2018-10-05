@@ -48,6 +48,7 @@
 - [Rarbt](http://www.rarbt.com/)
 - [电影首发站](http://www.dysfz.cc/)
 - [百科798](http://www.baike789.com/)
+- [搞清MP4吧](http://www.mp4ba.com)
 
 ## 在线
 - [Popcorn Time](https://browserpopcorn.xyz/)
@@ -235,7 +236,6 @@ HD- DVD和 Blu-Ray Rip、Re都是把原始的高清数据进行压缩和重编�
 举例说明：The.Messenger.The.Story.of.Joan.of.Arc.Blu-ray.RE.1080.x264.DD51.SiLUHD-001.mkv（圣女贞德，音频部分DD5.1）
 
 郑重声明：本站提供的所有影视作品均是在网上搜集，任何涉及商业盈利目的均不得使用，否则产生的一切后果将由您自己承担！本站将不对本站的任何内容负任何法律责任！该下载内容仅做宽带测试使用，请在下载后24小时内删除。请购买正版！如有侵权请邮件我们 admin@cangyunge.com
-
 
 
 
