@@ -12,6 +12,7 @@
 ## MF
 
 - [Memory Fragmentation, your worst nightmare](https://library.softwareverify.com/memory-fragmentation-your-worst-nightmare/)
+- [The Memory FragmentationProblem: Solved?](https://www.cs.tufts.edu/~nr/cs257/archive/paul-wilson/fragmentation.pdf)
 
 
 ## Xalloc
