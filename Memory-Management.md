@@ -9,6 +9,10 @@
 - [用 C 语言编写一个简单的垃圾回收器](http://blog.jobbole.com/77248/)
 - [推荐！可视化垃圾回收算法](http://blog.jobbole.com/77280/)
 
+## MF
+
+- [Memory Fragmentation, your worst nightmare](https://library.softwareverify.com/memory-fragmentation-your-worst-nightmare/)
+
 
 ## Xalloc
 - [实现和调试 Malloc、Free、Calloc 和 Realloc 的快速教程](http://blog.jobbole.com/82511/)
