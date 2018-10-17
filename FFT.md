@@ -13,3 +13,7 @@
 - [Generating Basic Signals – Gaussian Pulse and Power Spectral Density using FFT](http://www.gaussianwaves.com/2014/07/generating-basic-signals-gaussian-pulse-and-power-spectral-density-using-fft/)
 - [Chirp Signal – Frequency Sweeping – FFT and power spectral density](http://www.gaussianwaves.com/2014/07/chirp-signal-frequency-sweeping-fft-and-power-spectral-density/)
 - [Constructing the Auto Correlation Matrix using FFT](http://www.gaussianwaves.com/2015/05/auto-correlation-matrix-in-matlab/)
+
+## Library
+
+- [FFTW](http://www.fftw.org) : FFTW is a C subroutine library for computing the discrete Fourier transform (DFT) in one or more dimensions, of arbitrary input size, and of both real and complex data (as well as of even/odd data, i.e. the discrete cosine/sine transforms or DCT/DST). We believe that FFTW, which is free software, should become the FFT library of choice for most applications.
