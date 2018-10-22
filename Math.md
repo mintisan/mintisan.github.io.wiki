@@ -37,7 +37,9 @@
 
 ### 微积分
 
-- [Calculus Better Explained](https://betterexplained.com/calculus/)
+- [Calculus Better Explained](https://betterexplained.com/calculus/) : Learn the essential concepts using concrete analogies and vivid diagrams, not mechanical definitions. Calculus isn't a set of rules, it's a specific, practical viewpoint we can apply to everyday thinking.
+
+
 
 
 ### 概率论
