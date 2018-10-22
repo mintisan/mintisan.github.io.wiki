@@ -1,4 +1,23 @@
 
+## 教程
+
+
+### 线性代数
+
+- [Essence of linear algebra by 3Blue1Brown](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
+
+### 微积分
+
+- [Essence of Calculus by 3Blue1Brown](https://www.youtube.com/watch?v=WUvTyaaNkzM&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)
+- [Calculus Better Explained](https://betterexplained.com/calculus/) : Learn the essential concepts using concrete analogies and vivid diagrams, not mechanical definitions. Calculus isn't a set of rules, it's a specific, practical viewpoint we can apply to everyday thinking.
+
+
+
+
+### 概率论
+
+
+
 
 ## Visualizasion
 
@@ -27,21 +46,3 @@
 ## Paper
 
 - [**Fermat’s Library**](http://fermatslibrary.com/) : a platform for illuminating academic papers. 
-
-
-## 教程
-
-
-### 线性代数
-
-- [Essence of linear algebra by 3Blue1Brown](https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
-
-### 微积分
-
-- [Essence of Caculus by 3Blue1Brown](https://www.youtube.com/watch?v=WUvTyaaNkzM&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)
-- [Calculus Better Explained](https://betterexplained.com/calculus/) : Learn the essential concepts using concrete analogies and vivid diagrams, not mechanical definitions. Calculus isn't a set of rules, it's a specific, practical viewpoint we can apply to everyday thinking.
-
-
-
-
-### 概率论
