@@ -57,12 +57,15 @@ From OS X: ping raspberrypi.local
 - [FydeOS](https://github.com/FydeOS/chromium_os_for_raspberry_pi) : Build your Chromium OS for Raspberry Pi 3B/3B+
 - [gokrazy](https://gokrazy.org/) :  a pure-Go userland for your Raspberry Pi 3 appliances
 
-### Dev-Env
+### 开发环境
 
 - [PlatformIO]()
 - [Arduino]()
 - [ARM Mbed]()
 - [使用树莓派开发ESP32](https://blog.csdn.net/u011356594/article/details/80029045)
+
+### 岁月静好
+
 - [Shadowsocks]()
 - [ngrok]()
 - [frp]()
