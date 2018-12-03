@@ -41,6 +41,7 @@ From OS X: ping raspberrypi.local
 ```
 
 ### Image
+- [备份制作](https://medium.com/platformer-blog/creating-a-custom-raspbian-os-image-for-production-3fcb43ff3630)
 - [收集集合](http://www.amatfan.com/pages/imgdown/)
 - [Raspbian](http://www.raspbian.org/) : a free operating system based on Debian optimized for the Raspberry Pi hardware. 
 - [BerryLan](http://www.berrylan.org/) : Get your headless Raspbian into your WiFi without using the console
