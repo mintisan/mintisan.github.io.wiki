@@ -62,6 +62,7 @@ From OS X: ping raspberrypi.local
 - [PlatformIO]()
 - [Arduino]()
 - [ARM Mbed]()
+- [Risc-V]()
 - [使用树莓派开发ESP32](https://blog.csdn.net/u011356594/article/details/80029045)
 
 ### 岁月静好
