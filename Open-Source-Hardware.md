@@ -65,6 +65,10 @@ From OS X: ping raspberrypi.local
 - [Risc-V]()
 - [使用树莓派开发ESP32](https://blog.csdn.net/u011356594/article/details/80029045)
 
+#### Python 科学计算
+- [Open CV]()
+- [Jupyter Notebook]()
+
 ### 岁月静好
 
 - [Shadowsocks]()
