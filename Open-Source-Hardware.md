@@ -54,7 +54,7 @@ From OS X: ping raspberrypi.local
 - [Hass.io](https://home-assistant.io/hassio/installation/) : an open-source home automation platform running on Python 3. Track and control all devices at home and automate control. Perfect to run on a Raspberry Pi.
 - [Android Things](https://developer.android.com/things/index.html) : Build connected devices for a wide variety of consumer, retail, and industrial applications
 - [HypriotOS](https://blog.hypriot.com/) : Docker can be even more useful on small devices than on big servers, like Raspberry Pi.
-- [Flint OS](https://flintos.io/) : a fast, simple and productive operating system built on open source Chromium OS
+- [FydeOS](https://github.com/FydeOS/chromium_os_for_raspberry_pi) : Build your Chromium OS for Raspberry Pi 3B/3B+
 - [gokrazy](https://gokrazy.org/) :  a pure-Go userland for your Raspberry Pi 3 appliances
 
 
