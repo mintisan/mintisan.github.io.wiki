@@ -57,8 +57,16 @@ From OS X: ping raspberrypi.local
 - [FydeOS](https://github.com/FydeOS/chromium_os_for_raspberry_pi) : Build your Chromium OS for Raspberry Pi 3B/3B+
 - [gokrazy](https://gokrazy.org/) :  a pure-Go userland for your Raspberry Pi 3 appliances
 
+### 学习项目
+
+- [OS](https://github.com/s-matyukevich/raspberry-pi-os) : Learning operating system development using Linux kernel and Raspberry Pi
+- [ARM Assembler](https://thinkingeek.com/arm-assembler-raspberry-pi/) : ARM assembler in Raspberry Pi
+
+
+
 ### 开发环境
 
+- [ARM Gcc]()
 - [PlatformIO]()
 - [Arduino]()
 - [ARM Mbed]()
