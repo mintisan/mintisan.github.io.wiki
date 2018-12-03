@@ -61,7 +61,7 @@ From OS X: ping raspberrypi.local
 
 - [OS](https://github.com/s-matyukevich/raspberry-pi-os) : Learning operating system development using Linux kernel and Raspberry Pi
 - [ARM Assembler](https://thinkingeek.com/arm-assembler-raspberry-pi/) : ARM assembler in Raspberry Pi
-
+- [Computer Architecture](https://www.contrapositivediary.com/?p=3770) : Learning Computer Architecture with Raspberry Pi
 
 
 ### 开发环境
