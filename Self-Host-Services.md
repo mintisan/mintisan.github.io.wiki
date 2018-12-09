@@ -77,6 +77,7 @@
 
 ## Storage.存储
 - [Seafile](https://github.com/haiwen/seafile) : File syncing and sharing software with file encryption and group sharing, emphasis on reliability and high performance.
+- [NextCloud](https://nextcloud.com/) : Nextcloud is an open source, self-hosted file share and communication platform. Access & sync your files, contacts, calendars & communicate and collaborate ...
 - [ownCloud](https://owncloud.org/) : OwnCloud is a great replacement for Dropbox, Google Drive or Microsoft's OneDrive. OwnCloud doesn't just do file sync — it sports an entire ecosystem of add-on apps, including a feed reader, a calendar, and a contact database.
 - [File Run](http://www.filerun.com/) : Runs on any private Linux, Mac, Windows server or Web Hosting account
 - [Syncthing](https://github.com/syncthing/syncthing) : Syncthing is a continuous file synchronization program.
