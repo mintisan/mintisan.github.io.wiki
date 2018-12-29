@@ -67,6 +67,10 @@
 
 ## Test
 
+- [CUnit](http://cunit.sourceforge.net/) : CUnit is a lightweight system for writing, administering, and running unit tests in C.  It provides C programmers a basic testing functionality with a flexible variety of user interfaces.
+- [cmocka](https://cmocka.org/) : an elegant unit testing framework for C with support for mock objects. It only requires the standard C library, works on a range of computing platforms (including embedded) and with different compilers.
+- [µnit](https://nemequ.github.io/munit/) : µnit is a small and portable unit testing framework for C which includes pretty much everything you might expect from a C testing framework, plus a few pleasant surprises, wrapped in a nice API.
+- [Check](https://libcheck.github.io/check/) : Check is a unit testing framework for C. It features a simple interface for defining unit tests, putting little in the way of the developer. Tests are run in a separate address space, so both assertion failures and code errors that cause segmentation faults or other signals can be caught. Test results are reportable in the following: Subunit, TAP, XML, and a generic logging format.
 - [Unicorn](https://github.com/vberlier/unicorn) : A magical unit testing framework for C.
 - [greatest](https://github.com/silentbicycle/greatest) : A testing system for C, contained in 1 header file.
 - [Unity Test API](https://github.com/ThrowTheSwitch/Unity) : Simple Unit Testing for C http://ThrowTheSwitch.org
