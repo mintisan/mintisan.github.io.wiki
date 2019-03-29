@@ -9,6 +9,7 @@
 - [一年成为Emacs高手](https://github.com/redguardtoo/mastering-emacs-in-one-year-guide)
 - [Master Emacs in 21 Days](http://book.emacs-china.org/)
 - [EmacsWiki](https://emacswiki.org/)
+- [The Emacs Package Developer's Handbook](https://alphapapa.github.io/emacs-package-dev-handbook/)
 
 ## Blog
 
