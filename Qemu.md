@@ -9,4 +9,4 @@
 
 ## Images
 
-- https://www.qemu-advent-calendar.org/2018/#
+- [The QEMU Advent Calendar](https://www.qemu-advent-calendar.org/2018/#)
