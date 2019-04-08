@@ -45,3 +45,4 @@
 
 - [STM32/ARM Cortex-M3 HOWTO: Development under Ubuntu (Debian)](http://fun-tech.se/stm32/index.php)
 - [ARM University Program](https://www.arm.com/zh/support/university/index.php)
+- [Embedded Programming with the GNU Toolchain])(http://bravegnu.org/gnu-eprog/)
