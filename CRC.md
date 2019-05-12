@@ -33,12 +33,13 @@
 
 ## 漏检率
 
-CRC-16(x16+x15+x2+1) and CRC-CCITT(x16+x12+x5+1) catch all
+CRC-16(x16+x15+x2+1) and CRC-CCITT(x16+x12+x5+1) [catch all](http://www2.ece.ohio-state.edu/~klein/ece766/766-10n.ppt)
 - Single and double errors
 - Odd number of bit errors
 - Bursts of length 16 or less
 - 99.997% of 17-bit error bursts
 - 99.998% of 18-bit and longer error bursts
+
 
 
 ## 在线
