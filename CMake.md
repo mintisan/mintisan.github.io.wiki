@@ -18,3 +18,4 @@
 - [CMake 教程](https://www.jianshu.com/p/8df5b2aba316)
 - [简短的CMake教程](https://alexiachen.github.io/blog/2018/08/12/cmake-tutorial/)
 - [More-Modern-CMake](https://github.com/Bagira80/More-Modern-CMake)
+- [An Introduction to Modern CMake](https://cliutils.gitlab.io/modern-cmake/)
