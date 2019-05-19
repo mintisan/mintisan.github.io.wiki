@@ -10,6 +10,7 @@
 
 ## Tutorial
 
+- [Awesome CMake](https://github.com/onqtam/awesome-cmake)
 - [Cmake 实践](http://file.ncnynl.com/ros/CMake%20Practice.pdf)
 - [cmake-tutorial](https://cmake.org/cmake-tutorial/)
 - [CMake-tutorial-CN](https://github.com/Campanula/CMake-tutorial)
