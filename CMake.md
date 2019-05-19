@@ -1,0 +1,20 @@
+## Homepage
+- https://cmake.org
+
+
+## Books
+
+- [Mastering CMake](https://www.kitware.com/what-we-offer/#books)
+- [**Professional CMake: A Practical Guide**](https://crascit.com/professional-cmake/)
+- [CMake Cookbook](https://github.com/dev-cafe/cmake-cookbook)
+
+## Tutorial
+
+- [Cmake 实践](http://file.ncnynl.com/ros/CMake%20Practice.pdf)
+- [cmake-tutorial](https://cmake.org/cmake-tutorial/)
+- [CMake-tutorial-CN](https://github.com/Campanula/CMake-tutorial)
+- [Quick CMake Tutorial by Jetbrains](https://www.jetbrains.com/help/clion/quick-cmake-tutorial.html)
+- [CMake Primer by LLVM](https://llvm.org/docs/CMakePrimer.html)
+- [CMake 教程](https://www.jianshu.com/p/8df5b2aba316)
+- [简短的CMake教程](https://alexiachen.github.io/blog/2018/08/12/cmake-tutorial/)
+- [More-Modern-CMake](https://github.com/Bagira80/More-Modern-CMake)
