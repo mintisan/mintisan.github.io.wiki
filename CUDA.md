@@ -21,6 +21,7 @@
 - [ CUDA编程指南阅读笔记](http://blog.csdn.net/csgxy123/article/category/1500471)
 - [Interactive GPU Programming](http://dragan.rocks/articles/18/Interactive-GPU-Programming-1-Hello-CUDA)
 - [CUDA编程入门极简教程](https://zhuanlan.zhihu.com/p/34587739)
+- [GPU编程自学](https://blog.csdn.net/shuzfan/article/details/76602565)
 
 ## Wrapper
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
