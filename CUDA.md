@@ -27,6 +27,10 @@
 ## Wrapper
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
 
+## Plugins
+
+- [vscode-cudacpp](https://marketplace.visualstudio.com/items?itemName=kriegalex.vscode-cudacpp)
+
 ### Video
 
 - [Intro to Parallel Programming CUDA - Udacity 458](https://www.youtube.com/playlist?list=PLGvfHSgImk4aweyWlhBXNF6XISY3um82_) : https://classroom.udacity.com/courses/cs344
