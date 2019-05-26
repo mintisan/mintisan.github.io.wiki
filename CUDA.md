@@ -31,6 +31,9 @@
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
 - [managedCuda](https://github.com/kunzmi/managedCuda) : ManagedCuda aims an easy integration of NVidia's CUDA in .net applications written in C#, Visual Basic or any other .net language.
 - [Hybridizer Essentials](http://www.altimesh.com/hybridizer-essentials/) : a compiler targeting NVidia GPU from C# code or binary. It supports various advanced features of C#, such as Parallel.
+- [Halide](https://github.com/halide/Halide) : a language for fast, portable computation on images and tensors
+- [Alea GPU](http://www.aleagpu.com) : You develop your GPU code with the .NET language and tools you already know. The Alea GPU runtime system efficiently handles execution on the GPU and all the memory management.
+
 
 ## Plugins
 
