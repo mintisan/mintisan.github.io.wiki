@@ -21,6 +21,7 @@
 - [ CUDA编程指南阅读笔记](http://blog.csdn.net/csgxy123/article/category/1500471)
 - [Interactive GPU Programming](http://dragan.rocks/articles/18/Interactive-GPU-Programming-1-Hello-CUDA)
 - [CUDA编程入门极简教程](https://zhuanlan.zhihu.com/p/34587739)
+- [GPU编程](https://blog.csdn.net/canhui_wang/article/category/8100604)
 - [GPU编程自学](https://blog.csdn.net/shuzfan/article/details/76602565)
 - [Tips for Working with CUDA Compute Platform](https://www.apriorit.com/dev-blog/444-tips-of-working-with-cuda)
 - [Getting started with CUDA (using VS2017)](https://www.elemarjr.com/en/2018/03/getting-tarted-with-cuda-using-vs2017/)
