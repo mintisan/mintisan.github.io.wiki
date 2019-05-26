@@ -22,6 +22,7 @@
 - [Interactive GPU Programming](http://dragan.rocks/articles/18/Interactive-GPU-Programming-1-Hello-CUDA)
 - [CUDA编程入门极简教程](https://zhuanlan.zhihu.com/p/34587739)
 - [GPU编程自学](https://blog.csdn.net/shuzfan/article/details/76602565)
+- [Tips for Working with CUDA Compute Platform](https://www.apriorit.com/dev-blog/444-tips-of-working-with-cuda)
 
 ## Wrapper
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
