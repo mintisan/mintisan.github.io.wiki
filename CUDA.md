@@ -24,7 +24,7 @@
 - [GPU编程自学](https://blog.csdn.net/shuzfan/article/details/76602565)
 - [Tips for Working with CUDA Compute Platform](https://www.apriorit.com/dev-blog/444-tips-of-working-with-cuda)
 - [Getting started with CUDA (using VS2017)](https://www.elemarjr.com/en/2018/03/getting-tarted-with-cuda-using-vs2017/)
-- [CUDA Tutorial](http://www.ieap.uni-kiel.de/et/people/kruse/tutorials/cuda/collection/tutorial00.pdf)
+- [CUDA Tutorial](http://www.ieap.uni-kiel.de/et/people/kruse/tutorials/cuda/collection/)
 
 ## Wrapper
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
