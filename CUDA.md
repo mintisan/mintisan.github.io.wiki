@@ -25,6 +25,7 @@
 - [Tips for Working with CUDA Compute Platform](https://www.apriorit.com/dev-blog/444-tips-of-working-with-cuda)
 - [Getting started with CUDA (using VS2017)](https://www.elemarjr.com/en/2018/03/getting-tarted-with-cuda-using-vs2017/)
 - [CUDA Tutorial](http://www.ieap.uni-kiel.de/et/people/kruse/tutorials/cuda/collection/)
+- [An Even Easier Introduction to CUDA](https://devblogs.nvidia.com/even-easier-introduction-cuda/)
 
 ## Wrapper
 - [ClojureCUDA](http://clojurecuda.uncomplicate.org/)
