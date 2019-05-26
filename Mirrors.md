@@ -1,4 +1,13 @@
 
+## Mirrors
+
+- USTC : http://mirrors.ustc.edu.cn/
+- 清华 : https://mirrors.tuna.tsinghua.edu.cn/
+- 搜狐：http://mirrors.sohu.com/
+- 网易：http://mirrors.163.com/
+- 阿里云：http://mirrors.aliyun.com/
+- 东软： http://mirrors.neusoft.edu.cn/
+
 ## Homebrew
 
 原版
