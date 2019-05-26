@@ -3,6 +3,7 @@
 
 - USTC : http://mirrors.ustc.edu.cn/
 - 清华 : https://mirrors.tuna.tsinghua.edu.cn/
+- 浙大 ：http://mirrors.zju.edu.cn/
 - 搜狐：http://mirrors.sohu.com/
 - 网易：http://mirrors.163.com/
 - 阿里云：http://mirrors.aliyun.com/
@@ -85,6 +86,7 @@ trusted-host = https://pypi.tuna.tsinghua.edu.cn
 
 ## npm
 
+- 淘宝：https://npm.taobao.org/
 
 ## [Raspberry Pi](https://www.raspbian.org/RaspbianMirrors)
 
