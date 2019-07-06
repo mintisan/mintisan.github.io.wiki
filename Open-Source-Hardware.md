@@ -69,10 +69,12 @@ From OS X: ping raspberrypi.local
 - [ARM Assembler](https://thinkingeek.com/arm-assembler-raspberry-pi/) : ARM assembler in Raspberry Pi
 - [Computer Architecture](https://www.contrapositivediary.com/?p=3770) : Learning Computer Architecture with Raspberry Pi
 
+### Server
+- [GitLab](https://about.gitlab.com/install/#raspberry-pi-2) : [Raspberry Pi GITLab Server: Version Control on your Pi](https://pimylifeup.com/raspberry-pi-gitlab/)
+
 
 ### 开发环境
 
-- [Raspberry Pi GITLab Server: Version Control on your Pi](https://pimylifeup.com/raspberry-pi-gitlab/)
 - [ARM Gcc]()
 - [PlatformIO]()
 - [Arduino]()
