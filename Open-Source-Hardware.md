@@ -59,6 +59,8 @@ From OS X: ping raspberrypi.local
 - [HypriotOS](https://blog.hypriot.com/) : Docker can be even more useful on small devices than on big servers, like Raspberry Pi.
 - [FydeOS](https://github.com/FydeOS/chromium_os_for_raspberry_pi) : Build your Chromium OS for Raspberry Pi 3B/3B+
 - [gokrazy](https://gokrazy.org/) :  a pure-Go userland for your Raspberry Pi 3 appliances
+- [motioneyeos](https://github.com/ccrisan/motioneyeos) : A Video Surveillance OS For Single-board Computers
+
 
 ### 学习项目
 
