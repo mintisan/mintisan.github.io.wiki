@@ -25,6 +25,7 @@
 - 树莓派爱好者基地：http://www.amatfan.com/
 - The Pi：https://thepi.io/
 - Raspberry Valley : https://raspberry-valley.azurewebsites.net/
+- PiMyLifeUp : https://pimylifeup.com
 
 ### Tool
 
@@ -71,6 +72,7 @@ From OS X: ping raspberrypi.local
 
 ### 开发环境
 
+- [Raspberry Pi GITLab Server: Version Control on your Pi](https://pimylifeup.com/raspberry-pi-gitlab/)
 - [ARM Gcc]()
 - [PlatformIO]()
 - [Arduino]()
