@@ -24,6 +24,7 @@
 - 汉僧学报：http://henson.github.io/
 - 树莓派爱好者基地：http://www.amatfan.com/
 - The Pi：https://thepi.io/
+- Raspberry Valley : https://raspberry-valley.azurewebsites.net/
 
 ### Tool
 
