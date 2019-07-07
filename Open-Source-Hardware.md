@@ -70,7 +70,16 @@ From OS X: ping raspberrypi.local
 - [Computer Architecture](https://www.contrapositivediary.com/?p=3770) : Learning Computer Architecture with Raspberry Pi
 
 ### Server
+
 - [GitLab](https://about.gitlab.com/install/#raspberry-pi-2) : [Raspberry Pi GITLab Server: Version Control on your Pi](https://pimylifeup.com/raspberry-pi-gitlab/)
+- VPN
+- FTP
+- HTTP
+- SMB
+- DataBase
+- NAS
+- Media(Music/Video)
+- Documents
 
 
 ### 开发环境
