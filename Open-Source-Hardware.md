@@ -72,7 +72,7 @@ From OS X: ping raspberrypi.local
 ### Server
 
 - [GitLab](https://about.gitlab.com/install/#raspberry-pi-2) : [Raspberry Pi GITLab Server: Version Control on your Pi](https://pimylifeup.com/raspberry-pi-gitlab/)
-- VPN
+- VPN : http://www.pivpn.io/
 - Shadowsocks
 - FTP
 - HTTP
