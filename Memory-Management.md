@@ -14,6 +14,9 @@
 - [Memory Fragmentation, your worst nightmare](https://library.softwareverify.com/memory-fragmentation-your-worst-nightmare/)
 - [The Memory FragmentationProblem: Solved?](https://www.cs.tufts.edu/~nr/cs257/archive/paul-wilson/fragmentation.pdf)
 
+## MC
+- [Memory Checking](https://btorpey.github.io/blog/2019/07/14/memory-checking/)
+
 
 ## Xalloc
 - [实现和调试 Malloc、Free、Calloc 和 Realloc 的快速教程](http://blog.jobbole.com/82511/)
