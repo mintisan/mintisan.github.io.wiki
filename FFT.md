@@ -16,6 +16,11 @@
 - [Chirp Signal – Frequency Sweeping – FFT and power spectral density](http://www.gaussianwaves.com/2014/07/chirp-signal-frequency-sweeping-fft-and-power-spectral-density/)
 - [Constructing the Auto Correlation Matrix using FFT](http://www.gaussianwaves.com/2015/05/auto-correlation-matrix-in-matlab/)
 
+
+## Paper
+
+- [An algorithm for the machine calculation of complex Fourier series](https://www.eit.lth.se/fileadmin/eit/courses/eit085f/Cooley_Tukey_An_Algorithm_for_the_Machine_Calculation_of_Complex_Fourier_Series_Math_of_Comp_1965.pdf)
+
 ## Example
 
 - [Fast Fourier transform](https://rosettacode.org/wiki/Fast_Fourier_transform) : Calculate the   FFT   (Fast Fourier Transform)   of an input sequence.
