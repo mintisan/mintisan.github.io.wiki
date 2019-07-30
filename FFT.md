@@ -1,4 +1,8 @@
+## Q
 
+- 变换(Transform) -> 傅里叶变换(Fourier Transform) -> 傅里叶级数(Fourier Series) -> 傅里叶快速变换(Fast Fourier Transform)
+- FFT 和 DFT 有啥区别？
+- FFT 目前的主流实现方式有哪些(Cooley-Tukey algorithm)？速度最快的方式？代码空间最省的方式？
 
 ## Tutorial
 
