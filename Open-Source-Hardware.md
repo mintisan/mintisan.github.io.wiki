@@ -43,6 +43,10 @@ From Linux: ping raspberrypi
 From Windows: ping raspberrypi
 From OS X: ping raspberrypi.local
 ```
+2. Look CPU Temperature
+```
+/opt/vc/bin/vcgencmd measure_temp
+```
 
 ### Image
 - [备份制作](https://medium.com/platformer-blog/creating-a-custom-raspbian-os-image-for-production-3fcb43ff3630)
