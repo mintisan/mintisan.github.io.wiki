@@ -49,7 +49,13 @@ From OS X: ping raspberrypi.local
 ```
 3. ExFat
 ```
-sudo apt-get install exfat-fuse exfat-utils
+sudo apt-get install exfat-fuse exfat-utils -y
+```
+4. Disk R/W Speed
+```
+sudo apt-get install hdparm -y
+sudo hdparm -Tt /dev/mmcblk0
+sudo hdparm -Tt /dev/sda1
 ```
 
 ### Image
