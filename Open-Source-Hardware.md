@@ -47,6 +47,10 @@ From OS X: ping raspberrypi.local
 ```
 /opt/vc/bin/vcgencmd measure_temp
 ```
+3. ExFat
+```
+sudo apt-get install exfat-fuse exfat-utils
+```
 
 ### Image
 - [备份制作](https://medium.com/platformer-blog/creating-a-custom-raspbian-os-image-for-production-3fcb43ff3630)
