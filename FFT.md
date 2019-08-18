@@ -10,6 +10,7 @@
 - [What Makes a Fourier Transform Fast?](https://www.algorithm-archive.org/contents/cooley_tukey/cooley_tukey.html)
 - http://www.katjaas.nl/fourier/fourier.html
 - [FFT Tutorial](http://www.ele.uri.edu/~hansenj/projects/ele436/fft.pdf)
+- [Fast Fourier Transform and MATLAB Implementation](https://www.utdallas.edu/~dlm/3350%20comm%20sys/FFTandMatLab-wanjun%20huang.pdf)
 - [Cooley–Tukey FFT algorithm Wikipedea](https://www.wikiwand.com/en/Cooley%E2%80%93Tukey_FFT_algorithm)
 - [Fast Fourier Transform and MATLAB Implementation](https://www.utdallas.edu/~dlm/3350%20comm%20sys/FFTandMatLab-wanjun%20huang.pdf)
 - [How to Interpret FFT results – complex DFT, frequency bins and FFTShift](http://www.gaussianwaves.com/2015/11/interpreting-fft-results-complex-dft-frequency-bins-and-fftshift/)
