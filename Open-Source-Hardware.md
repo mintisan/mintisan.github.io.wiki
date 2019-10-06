@@ -83,10 +83,10 @@ sudo hdparm -Tt /dev/sda1
 ##### 硬件
 
 1. 128GB 的 TF 卡，现在一个 G 不到一块钱，大概100块
-2. 树莓派3B（不是B+）无套餐版本大概220块
-3. 游戏手柄，如万通，有线大概60块，无线版本大概180块
-4. NESPI CASE+，淘宝无套餐版本90块
-5. HDMI 线，USB Micro-B 线，20来块钱
+2. 树莓派 3B 或者 3B+ 无套餐版本大概220块
+3. 游戏手柄一对，如万通，有线大概 140 块，无线版本大概 180 块
+4. NESPI CASE+，淘宝无套餐版本 90 块
+5. HDMI 线，USB Micro-B 线，20 来块钱
 
 总共：100+220+180*2+90+20 = 790
 
@@ -95,13 +95,13 @@ sudo hdparm -Tt /dev/sda1
 1. 下载 [[128gb] RetroRama Rampage v2 (RetroPie 4.4 Stretch) 9-2-18-James](https://www.arcadepunks.com/retro-pi-downloads-page/)
     1. 百度接=链接: https://pan.baidu.com/s/1v68-m6EqLpZmzl6hAO-RJA 提取码: 8taq 
     2. 下载大概需要好几天，好几天，种子或者百度云盘都可以，不要用迅雷！！！会限速到0！！！
-2. 用 [balenaEtcher](https://www.balena.io/etcher/) 烧录，烧录加验证估计需要10多分钟
+2. 用 [balenaEtcher](https://www.balena.io/etcher/) 烧录，烧录加验证估计需要 30 多分钟
 
 
 ##### 设置
-
-1. 插入TF和手柄，上电启动
-2. 设置按键，设置方向/A/B/X/Y/Start/Select + HotKey
+1. 按照说明把树莓派装入 NESPI CASE+ 
+2. 插入 TF卡 和手柄，电源线和视频线，上电启动
+3. 设置按键，设置方向/A/B/X/Y/Start/Select + HotKey
     1. 其他可以用已经设置过的键+长按2秒跳过
     2. A 确认，B 返回，Select 投币，Start 启动游戏
     3. RetroRama 中的 A/B 键是相反的，在设置中互换下
