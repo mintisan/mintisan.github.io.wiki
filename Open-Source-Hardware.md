@@ -78,6 +78,8 @@ sudo hdparm -Tt /dev/sda1
 
 #### RetroRama
 
+> Includes Nintendo, Sega, Playstation, Cd games, dos games, arcade classics, mame, nintendo 64, and more! Works for pi 3 b (1.2ghz) and pi 3 b +(1.4ghz) currently updated to retropie version 4.4
+
 ##### 硬件
 
 1. 128GB 的 TF 卡，现在一个 G 不到一块钱，大概100块
