@@ -4,6 +4,10 @@
 
 ![](https://matrixzj.github.io/assets/images/gmk-keycaps/oblivionr2/kits_pics/git-base.png)
 
+- [GMK Monokai Material GB](https://novelkeys.xyz/products/gmk-monokai-gb)
+
+![](https://cdn.shopifycdn.net/s/files/1/3099/8088/products/GMKMonokai_1024x1024@2x.png?v=1598904560)
+
 ## 论坛
 - 
 
