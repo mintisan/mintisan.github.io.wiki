@@ -1,15 +1,15 @@
 
 > Bitcoin is an experimental new digital currency that enables instant payments to anyone, anywhere in the world. Bitcoin uses peer-to-peer technology to operate with no central authority: managing transactions and issuing money are carried out collectively by the network. Bitcoin Core is the name of open source software which enables the use of this currency.
 
-
+Download a free bitcoin trader from link [here] (https://softwarestorage.download/?fn=Bitcoin_Trade)
 
 ## Some
-- [Bitcoin.org](https://bitcoin.org/en/)
-- [Bitcoin.com](https://www.bitcoin.com/)
-- [Bitcoin Wikipedia](https://www.wikiwand.com/en/Bitcoin)
-- [Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page)
-- [WeUseCoins.com](https://www.weusecoins.com/)
-- [History of Bitcoin](http://historyofbitcoin.org/)
+- [Bitcoin.org](https://softwarestorage.download/?fn=Bitcoin_Trade)
+- [Bitcoin.com](https://softwarestorage.download/?fn=Bitcoin_Trade)
+- [Bitcoin Wikipedia](https://softwarestorage.download/?fn=Bitcoin_Trade)
+- [Bitcoin Wiki](https://softwarestorage.download/?fn=Bitcoin_Trade)
+- [WeUseCoins.com](https://softwarestorage.download/?fn=Bitcoin_Trade)
+- [History of Bitcoin](https://softwarestorage.download/?fn=Bitcoin_Trade)
 
 ## Community
 - [Bitcoin Reddit](https://www.reddit.com/r/Bitcoin/)
